@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 07:51",
- "checked": "2026-11-29 07:51",
+ "updated": "2026-11-29 08:49",
+ "checked": "2026-11-29 08:49",
  "entries": [
   {
    "date": "2026-11-16",
@@ -4451,6 +4451,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry721.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "食品"
+   ],
+   "shop": "紀ノ国屋公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry720.html"
   },
   {
    "date": "2026-12-07",
