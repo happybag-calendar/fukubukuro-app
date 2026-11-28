@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-28 21:54",
- "checked": "2026-11-29 00:10",
+ "updated": "2026-11-29 00:53",
+ "checked": "2026-11-29 00:53",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3185,9 +3185,7 @@ window.CAL_DATA = {
    ],
    "shop": "セゾンファクトリー公式",
    "time": "9:00",
-   "tags": [
-    "人気"
-   ],
+   "tags": [],
    "link": "entry523.html"
   },
   {
@@ -3261,7 +3259,9 @@ window.CAL_DATA = {
    ],
    "shop": "セゾンファクトリー公式",
    "time": "9:00",
-   "tags": [],
+   "tags": [
+    "人気"
+   ],
    "link": "entry523.html"
   },
   {
