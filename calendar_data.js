@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 10:16",
- "checked": "2026-11-29 10:16",
+ "updated": "2026-11-29 11:21",
+ "checked": "2026-11-29 11:21",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3275,6 +3275,16 @@ window.CAL_DATA = {
   {
    "date": "2026-11-29",
    "genres": [
+    "レディース"
+   ],
+   "shop": "andST公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry161.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
     "その他"
    ],
    "shop": "天龍プロジェクト",
@@ -4323,6 +4333,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "レディース"
    ],
    "shop": "ナチュラルファッションのecoloco",
@@ -4483,6 +4503,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry683.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-05",
