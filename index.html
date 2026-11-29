@@ -203,7 +203,7 @@ function renderDay(){
   rows.forEach(function(r){
     var li=document.createElement("li"), a=document.createElement("a");
     a.className="item"; a.href=BASE+r.link; a.target="_blank"; a.rel="noopener";
-    var t=document.createElement("span"); t.className="time"; t.textContent=r.time||(r.genres.indexOf("予告")>=0?"":"終日");
+    var t=document.createElement("span"); t.className="time";t.textContent=r.time||(r.genres.indexOf("予告")>=0?"予告":"終日");if(!r.time&&r.genres.indexOf("予告")>=0)t.style.color="var(--gold)";
     var b=document.createElement("span"); b.className="body";
     var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;
     var tg=document.createElement("span"); tg.className="tags";
