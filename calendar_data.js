@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 18:53",
- "checked": "2026-11-29 18:57",
+ "updated": "2026-11-29 19:56",
+ "checked": "2026-11-29 19:56",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3863,6 +3863,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry818.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "ワインのイズミセ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry941.html"
   },
   {
    "date": "2026-12-01",
