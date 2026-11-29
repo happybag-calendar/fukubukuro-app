@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 15:03",
- "checked": "2026-11-29 16:18",
+ "updated": "2026-11-29 16:51",
+ "checked": "2026-11-29 16:51",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3348,6 +3348,18 @@ window.CAL_DATA = {
    "link": "entry711.html"
   },
   {
+   "date": "2026-11-29",
+   "genres": [
+    "予告"
+   ],
+   "shop": "大日本プロレス",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1011.html"
+  },
+  {
    "date": "2026-11-30",
    "genres": [
     "食品",
@@ -3673,6 +3685,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry128.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "団体"
+   ],
+   "shop": "大日本プロレス公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1011.html"
   },
   {
    "date": "2026-12-01",
@@ -4243,10 +4265,10 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
-    "食品"
+    "ご当地"
    ],
    "shop": "ご当地福袋一覧",
-   "time": "20:00",
+   "time": "",
    "tags": [],
    "link": "entry1029.html"
   },
@@ -4467,10 +4489,10 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
-    "食品"
+    "ご当地"
    ],
    "shop": "ご当地福袋一覧",
-   "time": "20:00",
+   "time": "",
    "tags": [],
    "link": "entry1029.html"
   },
@@ -4547,6 +4569,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1003.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "ご当地"
+   ],
+   "shop": "ご当地福袋一覧",
+   "time": "",
+   "tags": [],
+   "link": "entry1029.html"
   },
   {
    "date": "2026-12-06",
