@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 11:21",
- "checked": "2026-11-29 11:21",
+ "updated": "2026-11-29 13:01",
+ "checked": "2026-11-29 13:01",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3251,6 +3251,17 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry974.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
+    "再入荷",
+    "レディース"
+   ],
+   "shop": "パルクローゼット",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry418.html"
   },
   {
    "date": "2026-11-29",
