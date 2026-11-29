@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 20:54",
- "checked": "2026-11-29 20:54",
+ "updated": "2026-11-29 22:05",
+ "checked": "2026-11-29 22:05",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1355,6 +1355,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "F i.n.t（フィント）",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry74.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
+    "予告"
+   ],
    "shop": "リンツチョコレート",
    "time": "",
    "tags": [
@@ -1558,6 +1570,16 @@ window.CAL_DATA = {
    "time": "18:00",
    "tags": [],
    "link": "entry334.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "F i.n.t（フィント）",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry74.html"
   },
   {
    "date": "2026-12-01",
