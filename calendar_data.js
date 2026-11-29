@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 17:23",
- "checked": "2026-11-29 17:56",
+ "updated": "2026-11-29 18:53",
+ "checked": "2026-11-29 18:53",
  "entries": [
   {
    "date": "2026-11-16",
@@ -2324,6 +2324,16 @@ window.CAL_DATA = {
   {
    "date": "2026-11-24",
    "genres": [
+    "下着"
+   ],
+   "shop": "GUNZE公式通販",
+   "time": "13:00",
+   "tags": [],
+   "link": "entry106.html"
+  },
+  {
+   "date": "2026-11-24",
+   "genres": [
     "その他"
    ],
    "shop": "公益財団法人日本バレーボール協会(JVA)",
@@ -3334,6 +3344,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry553.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "GUNZE公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry106.html"
   },
   {
    "date": "2026-11-29",
