@@ -8,7 +8,7 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "11月30日",
-  text: "本日は”0”につく日　楽天・YAHOO",
+  text: "本日は”0”のつく日　楽天・YAHOO",
   links: {
     "楽天・YAHOO": "entry625.html",
   },
