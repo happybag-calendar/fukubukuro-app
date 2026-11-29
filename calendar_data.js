@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 16:51",
- "checked": "2026-11-29 16:51",
+ "updated": "2026-11-29 17:23",
+ "checked": "2026-11-29 17:23",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3360,6 +3360,18 @@ window.CAL_DATA = {
    "link": "entry1011.html"
   },
   {
+   "date": "2026-11-29",
+   "genres": [
+    "予告"
+   ],
+   "shop": "リンツチョコレート",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry678.html"
+  },
+  {
    "date": "2026-11-30",
    "genres": [
     "食品",
@@ -3953,6 +3965,16 @@ window.CAL_DATA = {
    "time": "11:00",
    "tags": [],
    "link": "entry608.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "食品"
+   ],
+   "shop": "リンツチョコレート",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry678.html"
   },
   {
    "date": "2026-12-02",
