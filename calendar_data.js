@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 13:01",
- "checked": "2026-11-29 14:11",
+ "updated": "2026-11-29 15:03",
+ "checked": "2026-11-29 15:03",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3350,6 +3350,19 @@ window.CAL_DATA = {
   {
    "date": "2026-11-30",
    "genres": [
+    "食品",
+    "注目"
+   ],
+   "shop": "1973年創業浜松ハム",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1066.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
@@ -3388,18 +3401,6 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry901.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "1973年創業浜松ハム",
-   "time": "0:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry1066.html"
   },
   {
    "date": "2026-11-30",
