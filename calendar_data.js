@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 08:49",
- "checked": "2026-11-29 08:49",
+ "updated": "2026-11-29 10:16",
+ "checked": "2026-11-29 10:16",
  "entries": [
   {
    "date": "2026-11-16",
@@ -3255,6 +3255,16 @@ window.CAL_DATA = {
   {
    "date": "2026-11-29",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "大丸松坂屋公式",
+   "time": "",
+   "tags": [],
+   "link": "entry134.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
     "食品"
    ],
    "shop": "セゾンファクトリー公式",
@@ -3303,6 +3313,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry553.html"
+  },
+  {
+   "date": "2026-11-29",
+   "genres": [
+    "予告"
+   ],
+   "shop": "グランプラスチョコレート",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry711.html"
   },
   {
    "date": "2026-11-30",
@@ -3383,6 +3405,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
+    "旅"
+   ],
+   "shop": "楽天トラベル",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
@@ -3446,6 +3478,16 @@ window.CAL_DATA = {
     "レディース"
    ],
    "shop": "JR名古屋高島屋公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "天満屋百貨店公式",
    "time": "10:00",
    "tags": [],
    "link": "#4"
@@ -3639,6 +3681,18 @@ window.CAL_DATA = {
    "time": "11:00",
    "tags": [],
    "link": "entry604.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "グランプラスチョコレート",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry711.html"
   },
   {
    "date": "2026-12-01",
@@ -4357,6 +4411,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1067.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "チモトコーヒー",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1020.html"
   },
   {
    "date": "2026-12-04",
