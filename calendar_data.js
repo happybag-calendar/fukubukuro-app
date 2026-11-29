@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-29 22:05",
- "checked": "2026-11-30 06:54",
+ "updated": "2026-11-30 07:54",
+ "checked": "2026-11-30 07:54",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1319,16 +1319,6 @@ window.CAL_DATA = {
   {
    "date": "2026-11-29",
    "genres": [
-    "開催中"
-   ],
-   "shop": "GUNZE公式通販",
-   "time": "",
-   "tags": [],
-   "link": "entry106.html"
-  },
-  {
-   "date": "2026-11-29",
-   "genres": [
     "予告"
    ],
    "shop": "グランプラスチョコレート",
@@ -1450,6 +1440,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry558.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "GUNZE公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry106.html"
   },
   {
    "date": "2026-12-01",
