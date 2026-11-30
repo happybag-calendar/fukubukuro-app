@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 12:27",
- "checked": "2026-11-30 12:27",
+ "updated": "2026-11-30 13:14",
+ "checked": "2026-11-30 13:14",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1497,6 +1497,28 @@ window.CAL_DATA = {
    "link": "entry530.html"
   },
   {
+   "date": "2026-11-30",
+   "genres": [
+    "予告"
+   ],
+   "shop": "Soup Stock Tokyo",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry485.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "Beisia（ベイシア）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry211.html"
+  },
+  {
    "date": "2026-12-01",
    "genres": [
     "旅",
@@ -2255,6 +2277,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "Soup Stock Tokyo",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry485.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "食品"
+   ],
    "shop": "おやつカルパスのヤガイ",
    "time": "20:00",
    "tags": [
@@ -2805,6 +2837,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "Soup Stock Tokyo",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry485.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "食品"
+   ],
    "shop": "名古屋調味料のイチビキ公式楽天市場店",
    "time": "20:00",
    "tags": [],
@@ -2839,6 +2881,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry210.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "Mac-House楽天市場店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry589.html"
   },
   {
    "date": "2026-12-11",
@@ -2889,6 +2941,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry183.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "食品"
+   ],
+   "shop": "Soup Stock Tokyo",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry485.html"
   },
   {
    "date": "2026-12-19",
