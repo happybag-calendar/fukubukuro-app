@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 00:14",
- "checked": "2026-12-01 00:14",
+ "updated": "2026-12-01 01:15",
+ "checked": "2026-12-01 01:15",
  "entries": [
   {
    "date": "2026-12-01",
@@ -90,7 +90,7 @@ window.CAL_DATA = {
     "総合"
    ],
    "shop": "京王百貨店公式",
-   "time": "",
+   "time": "10:00",
    "tags": [],
    "link": "entry39.html"
   },
@@ -110,7 +110,7 @@ window.CAL_DATA = {
     "ファッション"
    ],
    "shop": "マルイ公式通販",
-   "time": "",
+   "time": "0:00",
    "tags": [],
    "link": "entry83.html"
   },
@@ -436,7 +436,7 @@ window.CAL_DATA = {
     "食品"
    ],
    "shop": "ユーラク製菓ブラックサンダー",
-   "time": "",
+   "time": "12:30",
    "tags": [],
    "link": "entry877.html"
   },
