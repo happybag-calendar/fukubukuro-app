@@ -1,200 +1,7 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 22:03",
- "checked": "2026-11-30 22:26",
+ "updated": "2026-12-01 00:14",
+ "checked": "2026-12-01 00:14",
  "entries": [
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "アマノフーズ公式",
-   "time": "12:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry593.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "玩具"
-   ],
-   "shop": "フィギアのあみあみ公式",
-   "time": "18:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry248.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品",
-    "注目"
-   ],
-   "shop": "1973年創業浜松ハム",
-   "time": "0:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry1066.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "タイカレーでおなじみのヤマモリ公式",
-   "time": "18:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry836.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "楽天 Lucky Bag Store",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry62.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "ヤマザキパン公式楽天市場店",
-   "time": "14:00",
-   "tags": [],
-   "link": "entry928.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "チロルチョコ公式",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry1049.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "おやつカルパスのヤガイ",
-   "time": "0:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry901.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "おつまみメーカーの神戸伍魚福",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry1033.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "食品"
-   ],
-   "shop": "新潟米の加藤製菓",
-   "time": "8:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry558.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "レディース"
-   ],
-   "shop": "Shoplist公式通販",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry295.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "サイバーマンデー"
-   ],
-   "shop": "アウトドアのミレー公式",
-   "time": "",
-   "tags": [],
-   "link": "entry819.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "予告"
-   ],
-   "shop": "ジェラートピケ",
-   "time": "",
-   "tags": [
-    "予告"
-   ],
-   "link": "entry27.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "予告"
-   ],
-   "shop": "名古屋土産・名古屋フランス公式",
-   "time": "",
-   "tags": [
-    "予告"
-   ],
-   "link": "entry530.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "予告"
-   ],
-   "shop": "Soup Stock Tokyo",
-   "time": "",
-   "tags": [
-    "予告"
-   ],
-   "link": "entry485.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "予告"
-   ],
-   "shop": "UHA味覚糖公式",
-   "time": "",
-   "tags": [
-    "予告"
-   ],
-   "link": "entry700.html"
-  },
-  {
-   "date": "2026-11-30",
-   "genres": [
-    "予告"
-   ],
-   "shop": "旅行カバンのACE公式",
-   "time": "",
-   "tags": [
-    "予告"
-   ],
-   "link": "entry168.html"
-  },
   {
    "date": "2026-12-01",
    "genres": [
@@ -205,16 +12,6 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry208.html"
-  },
-  {
-   "date": "2026-12-01",
-   "genres": [
-    "食品"
-   ],
-   "shop": "Beisia（ベイシア）",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry211.html"
   },
   {
    "date": "2026-12-01",
@@ -616,6 +413,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "タマチャンショップ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry776.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
    "shop": "ステラおばさんのクッキー",
    "time": "12:00",
    "tags": [
@@ -664,6 +471,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry593.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "Beisia（ベイシア）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry211.html"
   },
   {
    "date": "2026-12-01",
@@ -959,6 +776,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry498.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "総合"
+   ],
+   "shop": "アイリスオーヤマ公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry752.html"
   },
   {
    "date": "2026-12-03",
