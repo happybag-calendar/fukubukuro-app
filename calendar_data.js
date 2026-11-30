@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 19:29",
- "checked": "2026-11-30 19:29",
+ "updated": "2026-11-30 19:32",
+ "checked": "2026-11-30 19:32",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1374,6 +1374,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry678.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
+    "食品"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2026-11-30",
@@ -3177,6 +3187,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry878.html"
+  },
+  {
+   "date": "2027-01-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry593.html"
   }
  ]
 };
