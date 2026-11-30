@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 12:08",
- "checked": "2026-11-30 12:08",
+ "updated": "2026-11-30 12:27",
+ "checked": "2026-11-30 12:27",
  "entries": [
   {
    "date": "2026-11-21",
@@ -2789,6 +2789,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry13.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "カフェ"
+   ],
+   "shop": "PEANUTS Cafe",
+   "time": "12:00",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-10",
