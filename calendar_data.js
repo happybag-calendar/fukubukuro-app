@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 01:15",
- "checked": "2026-12-01 07:04",
+ "updated": "2026-12-01 08:18",
+ "checked": "2026-12-01 08:18",
  "entries": [
   {
    "date": "2026-12-01",
@@ -567,6 +567,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
     "アプリ"
    ],
    "shop": "やよい軒公式",
@@ -646,6 +656,18 @@ window.CAL_DATA = {
    "time": "7:00",
    "tags": [],
    "link": "#4"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ロマンス小杉",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry865.html"
   },
   {
    "date": "2026-12-02",
@@ -1300,6 +1322,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry279.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "寝具"
+   ],
+   "shop": "ロマンス小杉",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry865.html"
   },
   {
    "date": "2026-12-04",
