@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 07:54",
- "checked": "2026-11-30 08:52",
+ "updated": "2026-11-30 10:15",
+ "checked": "2026-11-30 10:15",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1452,9 +1452,22 @@ window.CAL_DATA = {
    "link": "entry106.html"
   },
   {
+   "date": "2026-11-30",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ジェラートピケ",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry27.html"
+  },
+  {
    "date": "2026-12-01",
    "genres": [
-    "旅"
+    "旅",
+    "注目"
    ],
    "shop": "楽天トラベル",
    "time": "10:00",
@@ -1464,7 +1477,8 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
-    "コスメ"
+    "コスメ",
+    "注目"
    ],
    "shop": "アットコスメ公式通販",
    "time": "12:00",
@@ -1610,6 +1624,18 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry564.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "下着"
+   ],
+   "shop": "メンズ下着のasian closet",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry921.html"
   },
   {
    "date": "2026-12-01",
