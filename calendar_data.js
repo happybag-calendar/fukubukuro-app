@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 18:36",
- "checked": "2026-11-30 18:36",
+ "updated": "2026-11-30 18:52",
+ "checked": "2026-11-30 18:52",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1374,6 +1374,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry678.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
+    "玩具"
+   ],
+   "shop": "フィギアのあみあみ公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry248.html"
   },
   {
    "date": "2026-11-30",
