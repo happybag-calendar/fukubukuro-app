@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 10:15",
- "checked": "2026-11-30 10:23",
+ "updated": "2026-11-30 12:08",
+ "checked": "2026-11-30 12:08",
  "entries": [
   {
    "date": "2026-11-21",
@@ -978,6 +978,17 @@ window.CAL_DATA = {
   {
    "date": "2026-11-27",
    "genres": [
+    "コスメ",
+    "日用品"
+   ],
+   "shop": "DHC公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry197.html"
+  },
+  {
+   "date": "2026-11-27",
+   "genres": [
     "食品"
    ],
    "shop": "世界のオーダーチーズ公式",
@@ -1444,12 +1455,22 @@ window.CAL_DATA = {
   {
    "date": "2026-11-30",
    "genres": [
-    "開催中"
+    "レディース"
    ],
-   "shop": "GUNZE公式通販",
+   "shop": "Shoplist公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry295.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
+    "サイバーマンデー"
+   ],
+   "shop": "アウトドアのミレー公式",
    "time": "",
    "tags": [],
-   "link": "entry106.html"
+   "link": "entry819.html"
   },
   {
    "date": "2026-11-30",
@@ -1462,6 +1483,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry27.html"
+  },
+  {
+   "date": "2026-11-30",
+   "genres": [
+    "予告"
+   ],
+   "shop": "名古屋土産・名古屋フランス公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry530.html"
   },
   {
    "date": "2026-12-01",
@@ -1798,6 +1831,28 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry711.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "名古屋土産・名古屋フランス公式",
+   "time": "",
+   "tags": [],
+   "link": "entry530.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ステラおばさんのクッキー",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry501.html"
   },
   {
    "date": "2026-12-01",
@@ -2899,6 +2954,28 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry556.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "カプリチョーザ",
+   "time": "",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "ビアードパパ",
+   "time": "",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2027-01-02",
