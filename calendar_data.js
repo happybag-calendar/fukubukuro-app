@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 19:32",
- "checked": "2026-11-30 19:32",
+ "updated": "2026-11-30 20:59",
+ "checked": "2026-11-30 20:59",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1382,7 +1382,9 @@ window.CAL_DATA = {
    ],
    "shop": "アマノフーズ公式",
    "time": "12:00",
-   "tags": [],
+   "tags": [
+    "速報"
+   ],
    "link": "entry593.html"
   },
   {
@@ -1771,6 +1773,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
+    "子供服"
+   ],
+   "shop": "ピカデリーサーカス",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry701.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
     "ファッション"
    ],
    "shop": "近沢レース",
@@ -1951,6 +1963,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry711.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "野菜をMOTTO",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry728.html"
   },
   {
    "date": "2026-12-01",
@@ -2169,6 +2191,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry860.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "店舗",
+    "コンビニ"
+   ],
+   "shop": "LAWSON（ローソン）",
+   "time": "7:00",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-02",
