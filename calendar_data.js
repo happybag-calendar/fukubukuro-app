@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 17:52",
- "checked": "2026-11-30 17:52",
+ "updated": "2026-11-30 18:19",
+ "checked": "2026-11-30 18:19",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1521,6 +1521,18 @@ window.CAL_DATA = {
    "link": "entry700.html"
   },
   {
+   "date": "2026-11-30",
+   "genres": [
+    "予告"
+   ],
+   "shop": "旅行カバンのACE公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry168.html"
+  },
+  {
    "date": "2026-12-01",
    "genres": [
     "旅",
@@ -2993,6 +3005,17 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry356.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "雑貨",
+    "注目"
+   ],
+   "shop": "旅行カバンのACE公式",
+   "time": "",
+   "tags": [],
+   "link": "entry168.html"
   },
   {
    "date": "2026-12-16",
