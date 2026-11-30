@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 18:52",
- "checked": "2026-11-30 18:52",
+ "updated": "2026-11-30 19:29",
+ "checked": "2026-11-30 19:29",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1381,7 +1381,7 @@ window.CAL_DATA = {
     "玩具"
    ],
    "shop": "フィギアのあみあみ公式",
-   "time": "",
+   "time": "18:00",
    "tags": [
     "速報"
    ],
@@ -1607,6 +1607,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry700.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "日本相撲協会公式SUMALL",
+   "time": "",
+   "tags": [],
+   "link": "entry1011.html"
   },
   {
    "date": "2026-12-01",
