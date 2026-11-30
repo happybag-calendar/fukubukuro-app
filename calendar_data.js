@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 15:23",
- "checked": "2026-11-30 15:23",
+ "updated": "2026-11-30 17:52",
+ "checked": "2026-11-30 17:52",
  "entries": [
   {
    "date": "2026-11-21",
@@ -1509,14 +1509,16 @@ window.CAL_DATA = {
    "link": "entry485.html"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-11-30",
    "genres": [
-    "食品"
+    "予告"
    ],
-   "shop": "Beisia（ベイシア）",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry211.html"
+   "shop": "UHA味覚糖公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry700.html"
   },
   {
    "date": "2026-12-01",
@@ -1532,6 +1534,26 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
+    "食品"
+   ],
+   "shop": "Beisia（ベイシア）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry211.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "全国農協JAタウン",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry751.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
     "コスメ",
     "注目"
    ],
@@ -1539,6 +1561,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry312.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "UHA味覚糖公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry700.html"
   },
   {
    "date": "2026-12-01",
@@ -1629,6 +1661,16 @@ window.CAL_DATA = {
    "time": "13:00",
    "tags": [],
    "link": "entry16.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "JR東日本JREモール",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry758.html"
   },
   {
    "date": "2026-12-01",
@@ -1885,6 +1927,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry877.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "猿田彦珈琲",
+   "time": "",
+   "tags": [],
+   "link": "entry498.html"
   },
   {
    "date": "2026-12-01",
