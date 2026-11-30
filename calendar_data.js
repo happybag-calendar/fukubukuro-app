@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 08:18",
- "checked": "2026-12-01 08:18",
+ "updated": "2026-12-01 08:32",
+ "checked": "2026-12-01 08:32",
  "entries": [
   {
    "date": "2026-12-01",
@@ -670,6 +670,18 @@ window.CAL_DATA = {
    "link": "entry865.html"
   },
   {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
+   "shop": "白いくまでお馴染み柔軟剤のファーファ",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1069.html"
+  },
+  {
    "date": "2026-12-02",
    "genres": [
     "食品"
@@ -1188,6 +1200,16 @@ window.CAL_DATA = {
    "time": "12:30",
    "tags": [],
    "link": "entry977.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "白いくまでお馴染み柔軟剤のファーファ",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1069.html"
   },
   {
    "date": "2026-12-04",
