@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-11-30 13:14",
- "checked": "2026-11-30 13:23",
+ "updated": "2026-11-30 15:23",
+ "checked": "2026-11-30 15:23",
  "entries": [
   {
    "date": "2026-11-21",
@@ -2251,6 +2251,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1056.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "ノリタケ公式楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry756.html"
   },
   {
    "date": "2026-12-03",
