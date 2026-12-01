@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 06:41",
- "checked": "2026-12-02 06:59",
+ "updated": "2026-12-02 08:50",
+ "checked": "2026-12-02 08:50",
  "entries": [
   {
    "date": "2026-12-01",
@@ -918,6 +918,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "お口の恋人LOTTE公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry84.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "食品"
+   ],
    "shop": "UHA味覚糖公式",
    "time": "0:00",
    "tags": [
@@ -1094,6 +1104,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry498.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-03",
