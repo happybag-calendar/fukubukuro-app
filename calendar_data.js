@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 18:47",
- "checked": "2026-12-01 18:47",
+ "updated": "2026-12-01 19:07",
+ "checked": "2026-12-01 19:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -16,6 +16,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-01",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "ヒマラヤスポーツ公式",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry783.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
     "家電"
    ],
    "shop": "ノジマ電気公式通販",
@@ -25,6 +35,30 @@ window.CAL_DATA = {
     "抽選"
    ],
    "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "シャープ公式通販COCORO STORE",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry881.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "大型スーパーチェーンアピタ・ピアゴ",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1028.html"
   },
   {
    "date": "2026-12-01",
@@ -1801,6 +1835,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry485.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "総合"
+   ],
+   "shop": "大型スーパーチェーンアピタ・ピアゴ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1028.html"
   },
   {
    "date": "2026-12-19",
