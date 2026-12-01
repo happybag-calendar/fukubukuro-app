@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 10:48",
- "checked": "2026-12-01 10:50",
+ "updated": "2026-12-01 11:33",
+ "checked": "2026-12-01 11:33",
  "entries": [
   {
    "date": "2026-12-01",
@@ -18,10 +18,24 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
-   "shop": "エバラ食品公式　10時速報！",
-   "time": "",
-   "tags": [],
+   "shop": "エバラ食品公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
    "link": "entry706.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "シャトレーゼ公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry709.html"
   },
   {
    "date": "2026-12-01",
@@ -175,6 +189,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
   },
   {
    "date": "2026-12-01",
