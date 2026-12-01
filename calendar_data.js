@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 14:01",
- "checked": "2026-12-01 14:01",
+ "updated": "2026-12-01 15:25",
+ "checked": "2026-12-01 15:25",
  "entries": [
   {
    "date": "2026-12-01",
@@ -61,18 +61,6 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry709.html"
-  },
-  {
-   "date": "2026-12-01",
-   "genres": [
-    "スポーツ"
-   ],
-   "shop": "DANCE WITH DRAGON公式",
-   "time": "",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry427.html"
   },
   {
    "date": "2026-12-01",
@@ -406,6 +394,40 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry128.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "アウトドアのナチュラム公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry243.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "DANCE WITH DRAGON公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry427.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "メガスポーツ公式",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry182.html"
   },
   {
    "date": "2026-12-01",
@@ -1353,6 +1375,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1040.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ロイヤルホストデリ",
+   "time": "",
+   "tags": [],
+   "link": "entry803.html"
   },
   {
    "date": "2026-12-04",
