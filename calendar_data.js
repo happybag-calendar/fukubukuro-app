@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 12:15",
- "checked": "2026-12-01 12:15",
+ "updated": "2026-12-01 12:56",
+ "checked": "2026-12-01 12:56",
  "entries": [
   {
    "date": "2026-12-01",
@@ -12,6 +12,18 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "ホビー"
+   ],
+   "shop": "つくるんです公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry440.html"
   },
   {
    "date": "2026-12-01",
@@ -959,6 +971,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry741.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "下着"
+   ],
+   "shop": "エメフィール公式",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry549.html"
   },
   {
    "date": "2026-12-03",
