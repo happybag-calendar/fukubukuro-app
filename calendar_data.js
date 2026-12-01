@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 00:20",
- "checked": "2026-12-02 05:04",
+ "updated": "2026-12-02 06:41",
+ "checked": "2026-12-02 06:41",
  "entries": [
   {
    "date": "2026-12-01",
@@ -912,6 +912,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "食品"
+   ],
+   "shop": "UHA味覚糖公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry700.html"
   },
   {
    "date": "2026-12-02",
