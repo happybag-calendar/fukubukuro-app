@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 21:45",
- "checked": "2026-12-01 22:04",
+ "updated": "2026-12-02 00:20",
+ "checked": "2026-12-02 00:20",
  "entries": [
   {
    "date": "2026-12-01",
@@ -894,6 +894,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "高級シャツメーカー山喜・CHOYA",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1024.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
    "shop": "サンデーマウンテン公式",
    "time": "",
    "tags": [
@@ -954,12 +966,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
+    "レディース"
+   ],
+   "shop": "お洒落ウォーカー",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry553.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
     "ファッション"
    ],
    "shop": "calif公式通販",
    "time": "12:00",
    "tags": [],
    "link": "entry252.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ピカデリーサーカス",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry701.html"
   },
   {
    "date": "2026-12-02",
@@ -1054,6 +1086,26 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "家電"
+   ],
+   "shop": "シャークニンジャ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "メンズ"
+   ],
+   "shop": "高級シャツメーカー山喜・CHOYA",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1024.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "総合"
    ],
    "shop": "アイリスオーヤマ公式",
@@ -1144,12 +1196,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "サイクリング用品のGORIX",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry207.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "下着"
    ],
    "shop": "エメフィール公式",
    "time": "14:00",
    "tags": [],
    "link": "entry549.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "食品"
+   ],
+   "shop": "TastyTable FOOD",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry951.html"
   },
   {
    "date": "2026-12-03",
@@ -1318,6 +1390,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry917.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "食品"
+   ],
+   "shop": "北海道土産の岡田商店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1019.html"
   },
   {
    "date": "2026-12-03",
@@ -1718,6 +1800,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry721.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "食品"
+   ],
+   "shop": "松屋グループ",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry31.html"
   },
   {
    "date": "2026-12-07",
