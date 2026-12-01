@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 08:32",
- "checked": "2026-12-01 09:51",
+ "updated": "2026-12-01 10:48",
+ "checked": "2026-12-01 10:48",
  "entries": [
   {
    "date": "2026-12-01",
@@ -12,6 +12,28 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "エバラ食品公式　10時速報！",
+   "time": "",
+   "tags": [],
+   "link": "entry706.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "DANCE WITH DRAGON公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry427.html"
   },
   {
    "date": "2026-12-01",
