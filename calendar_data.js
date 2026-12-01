@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 19:07",
- "checked": "2026-12-01 19:07",
+ "updated": "2026-12-01 19:35",
+ "checked": "2026-12-01 19:35",
  "entries": [
   {
    "date": "2026-12-01",
@@ -842,6 +842,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry995.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天 Lucky Bag Store",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry62.html"
   },
   {
    "date": "2026-12-02",
