@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 20:02",
- "checked": "2026-12-01 20:02",
+ "updated": "2026-12-01 20:44",
+ "checked": "2026-12-01 20:44",
  "entries": [
   {
    "date": "2026-12-01",
@@ -34,6 +34,18 @@ window.CAL_DATA = {
    "time": "17:00",
    "tags": [],
    "link": "entry783.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "スポーツ自転車専門店ワイズロード",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry953.html"
   },
   {
    "date": "2026-12-01",
@@ -281,6 +293,16 @@ window.CAL_DATA = {
    "time": "18:00",
    "tags": [],
    "link": "entry334.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "マイクグレイ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry774.html"
   },
   {
    "date": "2026-12-01",
