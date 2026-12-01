@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 11:33",
- "checked": "2026-12-01 11:33",
+ "updated": "2026-12-01 11:50",
+ "checked": "2026-12-01 11:50",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1535,6 +1535,18 @@ window.CAL_DATA = {
    "shop": "PEANUTS Cafe",
    "time": "12:00",
    "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "食品"
+   ],
+   "shop": "蜂蜜のラベイユ公式",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
    "link": "#4"
   },
   {
