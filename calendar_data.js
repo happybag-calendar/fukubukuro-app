@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 12:56",
- "checked": "2026-12-01 13:05",
+ "updated": "2026-12-01 14:01",
+ "checked": "2026-12-01 14:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -464,6 +464,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "食べるお茶でお馴染みDAYLILY公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry876.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
    "shop": "野菜をMOTTO",
    "time": "0:00",
    "tags": [],
@@ -751,6 +761,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1069.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
+   "shop": "1秒タオルのホットマン",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry995.html"
   },
   {
    "date": "2026-12-02",
@@ -1281,6 +1303,16 @@ window.CAL_DATA = {
    "time": "12:30",
    "tags": [],
    "link": "entry977.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "1秒タオルのホットマン",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry995.html"
   },
   {
    "date": "2026-12-04",
