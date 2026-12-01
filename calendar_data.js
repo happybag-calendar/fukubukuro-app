@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 20:44",
- "checked": "2026-12-01 20:44",
+ "updated": "2026-12-01 21:20",
+ "checked": "2026-12-01 21:20",
  "entries": [
   {
    "date": "2026-12-01",
@@ -878,6 +878,18 @@ window.CAL_DATA = {
    "link": "entry995.html"
   },
   {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
+   "shop": "サンデーマウンテン公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry747.html"
+  },
+  {
    "date": "2026-12-02",
    "genres": [
     "ファッション"
@@ -1386,6 +1398,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry17.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "サンデーマウンテン公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry747.html"
   },
   {
    "date": "2026-12-04",
