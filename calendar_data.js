@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 15:25",
- "checked": "2026-12-01 15:25",
+ "updated": "2026-12-01 18:47",
+ "checked": "2026-12-01 18:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -12,6 +12,19 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ノジマ電気公式通販",
+   "time": "",
+   "tags": [
+    "速報",
+    "抽選"
+   ],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-01",
@@ -795,6 +808,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry995.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグチームの福袋（FC東京オフィシャル））",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2026-12-02",
