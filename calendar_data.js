@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-01 21:20",
- "checked": "2026-12-01 21:20",
+ "updated": "2026-12-01 21:45",
+ "checked": "2026-12-01 21:45",
  "entries": [
   {
    "date": "2026-12-01",
@@ -846,6 +846,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "ルミネtheよしもと",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "予告"
+   ],
    "shop": "ロマンス小杉",
    "time": "",
    "tags": [
@@ -888,6 +900,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "食品"
+   ],
+   "shop": "リンツチョコレート",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry678.html"
   },
   {
    "date": "2026-12-02",
@@ -948,16 +970,6 @@ window.CAL_DATA = {
    "time": "11:00",
    "tags": [],
    "link": "entry608.html"
-  },
-  {
-   "date": "2026-12-02",
-   "genres": [
-    "食品"
-   ],
-   "shop": "リンツチョコレート",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry678.html"
   },
   {
    "date": "2026-12-02",
@@ -1628,6 +1640,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "ORBIS公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry127.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "TIRTIR（ティルティル）",
    "time": "20:00",
    "tags": [],
@@ -1674,6 +1696,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry1029.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "その他"
+   ],
+   "shop": "ルミネtheよしもと",
+   "time": "11:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry1011.html"
   },
   {
    "date": "2026-12-06",
