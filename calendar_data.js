@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 19:39",
- "checked": "2026-12-02 19:39",
+ "updated": "2026-12-02 20:47",
+ "checked": "2026-12-02 20:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1015,6 +1015,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
+    "総合"
+   ],
+   "shop": "イトーヨーカドー公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry413.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
     "レディース"
    ],
    "shop": "お洒落ウォーカー",
@@ -1151,6 +1161,18 @@ window.CAL_DATA = {
    "time": "6:00",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ZUMBA公式LABODY",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1071.html"
   },
   {
    "date": "2026-12-03",
@@ -1597,6 +1619,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "ZUMBA公式LABODY",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1071.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "レディース"
    ],
    "shop": "ナチュラルファッションのecoloco",
@@ -1952,6 +1984,16 @@ window.CAL_DATA = {
    "time": "9:00",
    "tags": [],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "AEON公式イオンスタイル",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry228.html"
   },
   {
    "date": "2026-12-07",
