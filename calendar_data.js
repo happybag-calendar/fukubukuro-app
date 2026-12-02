@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 12:57",
- "checked": "2026-12-02 13:27",
+ "updated": "2026-12-02 16:20",
+ "checked": "2026-12-02 16:20",
  "entries": [
   {
    "date": "2026-12-01",
@@ -293,6 +293,16 @@ window.CAL_DATA = {
    "time": "18:00",
    "tags": [],
    "link": "entry334.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ゴールデンベア公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1070.html"
   },
   {
    "date": "2026-12-01",
@@ -916,6 +926,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
+    "子供服"
+   ],
+   "shop": "MARKEY'S",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry664.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
     "キッチン"
    ],
    "shop": "ツヴィリング公式",
@@ -1128,6 +1150,18 @@ window.CAL_DATA = {
    "time": "6:00",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "MARKEY'S",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry664.html"
   },
   {
    "date": "2026-12-03",
@@ -1804,6 +1838,17 @@ window.CAL_DATA = {
    "link": "entry683.html"
   },
   {
+   "date": "2026-12-04",
+   "genres": [
+    "元金担保",
+    "店舗"
+   ],
+   "shop": "イオンイーハート四六時中",
+   "time": "",
+   "tags": [],
+   "link": "entry878.html"
+  },
+  {
    "date": "2026-12-05",
    "genres": [
     "ファッション"
@@ -2135,6 +2180,17 @@ window.CAL_DATA = {
    "link": "#4"
   },
   {
+   "date": "2026-12-21",
+   "genres": [
+    "元金担保型",
+    "お薦め"
+   ],
+   "shop": "大阪王将公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry543.html"
+  },
+  {
    "date": "2026-12-22",
    "genres": [
     "食品"
@@ -2238,6 +2294,17 @@ window.CAL_DATA = {
     "元金担保型"
    ],
    "shop": "ステーキハウス　ブロンコビリー",
+   "time": "",
+   "tags": [],
+   "link": "entry878.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "ブロンコビリーグループ　かつ雅",
    "time": "",
    "tags": [],
    "link": "entry878.html"
