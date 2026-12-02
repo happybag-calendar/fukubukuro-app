@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 20:47",
- "checked": "2026-12-02 20:47",
+ "updated": "2026-12-02 21:09",
+ "checked": "2026-12-02 21:09",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1209,6 +1209,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "食品"
+   ],
+   "shop": "横浜大飯店",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1064.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "総合"
    ],
    "shop": "アイリスオーヤマ公式",
@@ -1553,18 +1565,6 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry726.html"
-  },
-  {
-   "date": "2026-12-03",
-   "genres": [
-    "食品"
-   ],
-   "shop": "横浜大飯店",
-   "time": "20:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry1064.html"
   },
   {
    "date": "2026-12-03",
