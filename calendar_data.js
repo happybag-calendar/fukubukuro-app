@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 21:09",
- "checked": "2026-12-02 21:09",
+ "updated": "2026-12-02 22:03",
+ "checked": "2026-12-02 22:03",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1185,6 +1185,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry664.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "家電"
+   ],
+   "shop": "UGREEN公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-03",
