@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 16:20",
- "checked": "2026-12-02 16:25",
+ "updated": "2026-12-02 18:34",
+ "checked": "2026-12-02 18:34",
  "entries": [
   {
    "date": "2026-12-01",
@@ -955,7 +955,8 @@ window.CAL_DATA = {
    "shop": "お口の恋人LOTTE公式",
    "time": "10:00",
    "tags": [
-    "速報"
+    "速報",
+    "人気"
    ],
    "link": "entry84.html"
   },
@@ -990,16 +991,6 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
-  },
-  {
-   "date": "2026-12-02",
-   "genres": [
-    "スポーツ"
-   ],
-   "shop": "Jリーグチームの福袋（FC東京オフィシャル））",
-   "time": "17:00",
-   "tags": [],
-   "link": "entry241.html"
   },
   {
    "date": "2026-12-02",
@@ -1054,22 +1045,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
-    "食品"
-   ],
-   "shop": "一蘭ラーメン",
-   "time": "11:00",
-   "tags": [],
-   "link": "entry608.html"
-  },
-  {
-   "date": "2026-12-02",
-   "genres": [
     "ファッション雑貨"
    ],
    "shop": "フェイラー公式",
    "time": "12:00",
    "tags": [],
    "link": "entry578.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ミキハウス公式楽天ショップ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry329.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグチームの福袋（FC東京オフィシャル））",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2026-12-02",
@@ -1114,12 +1115,12 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
-    "子供服"
+    "食品"
    ],
-   "shop": "ミキハウス公式楽天ショップ",
-   "time": "10:00",
+   "shop": "一蘭ラーメン",
+   "time": "11:00",
    "tags": [],
-   "link": "entry329.html"
+   "link": "entry608.html"
   },
   {
    "date": "2026-12-02",
@@ -1526,6 +1527,16 @@ window.CAL_DATA = {
    "genres": [
     "子供服"
    ],
+   "shop": "ベルメゾンママ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry358.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "子供服"
+   ],
    "shop": "ピカデリーサーカス",
    "time": "20:00",
    "tags": [],
@@ -1572,6 +1583,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry412.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天 Lucky Bag Store",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry62.html"
   },
   {
    "date": "2026-12-04",
@@ -1702,6 +1723,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry803.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "足立音右衛門",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry462.html"
   },
   {
    "date": "2026-12-04",
