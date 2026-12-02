@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 11:13",
- "checked": "2026-12-02 11:13",
+ "updated": "2026-12-02 12:57",
+ "checked": "2026-12-02 12:57",
  "entries": [
   {
    "date": "2026-12-01",
@@ -916,6 +916,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-02",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "ツヴィリング公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry755.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
     "食品"
    ],
    "shop": "お口の恋人LOTTE公式",
@@ -1480,6 +1492,16 @@ window.CAL_DATA = {
    "genres": [
     "子供服"
    ],
+   "shop": "ピカデリーサーカス",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry701.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "子供服"
+   ],
    "shop": "キャサリンコテージ",
    "time": "20:00",
    "tags": [],
@@ -1930,6 +1952,26 @@ window.CAL_DATA = {
    "link": "#4"
   },
   {
+   "date": "2026-12-09",
+   "genres": [
+    "元金担保型"
+   ],
+   "shop": "サーティーワン",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "オススメ"
+   ],
+   "shop": "モモGと読者様のオススメ福袋",
+   "time": "",
+   "tags": [],
+   "link": "entry483.html"
+  },
+  {
    "date": "2026-12-10",
    "genres": [
     "食品"
@@ -2146,6 +2188,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "#4"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "大戸屋の新春福袋",
+   "time": "",
+   "tags": [],
+   "link": "entry767.html"
   },
   {
    "date": "2027-01-01",
