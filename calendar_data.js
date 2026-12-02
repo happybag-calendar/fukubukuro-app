@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 08:50",
- "checked": "2026-12-02 08:54",
+ "updated": "2026-12-02 11:13",
+ "checked": "2026-12-02 11:13",
  "entries": [
   {
    "date": "2026-12-01",
@@ -920,7 +920,9 @@ window.CAL_DATA = {
    ],
    "shop": "お口の恋人LOTTE公式",
    "time": "10:00",
-   "tags": [],
+   "tags": [
+    "速報"
+   ],
    "link": "entry84.html"
   },
   {
@@ -1194,6 +1196,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "ホーユーヘアケア",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1037.html"
   },
   {
    "date": "2026-12-03",
