@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 21:58",
- "checked": "2026-12-03 21:58",
+ "updated": "2026-12-04 08:54",
+ "checked": "2026-12-04 08:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1196,14 +1196,12 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
-    "下着"
+    "総合"
    ],
-   "shop": "tu-hacci公式通販",
-   "time": "18:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry811.html"
+   "shop": "大丸松坂屋百貨店",
+   "time": "",
+   "tags": [],
+   "link": "entry134.html"
   },
   {
    "date": "2026-12-03",
@@ -1457,6 +1455,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry664.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "下着"
+   ],
+   "shop": "tu-hacci公式通販",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry811.html"
   },
   {
    "date": "2026-12-03",
@@ -1790,6 +1800,17 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "雑貨",
+    "注目"
+   ],
+   "shop": "カミオジャパン公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry1073.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
@@ -2044,6 +2065,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "着物"
    ],
    "shop": "utatane公式通販",
@@ -2113,6 +2144,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry878.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "ここなら未だ買える"
+   ],
+   "shop": "ルミネ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry18.html"
   },
   {
    "date": "2026-12-05",
@@ -2281,6 +2322,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry13.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-09",
@@ -2603,6 +2654,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2027-01-01",
