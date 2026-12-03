@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 16:36",
- "checked": "2026-12-03 16:36",
+ "updated": "2026-12-03 19:47",
+ "checked": "2026-12-03 19:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -353,6 +353,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry701.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "子供"
+   ],
+   "shop": "コンビ公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry354.html"
   },
   {
    "date": "2026-12-01",
@@ -1177,6 +1187,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "飲料"
+   ],
+   "shop": "UCC上島珈琲",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1059.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "食品"
    ],
    "shop": "ロッテ公式楽天市場店",
@@ -1186,18 +1208,6 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry84.html"
-  },
-  {
-   "date": "2026-12-03",
-   "genres": [
-    "子供服"
-   ],
-   "shop": "MARKEY'S",
-   "time": "12:00",
-   "tags": [
-    "人気"
-   ],
-   "link": "entry664.html"
   },
   {
    "date": "2026-12-03",
@@ -1404,6 +1414,18 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry207.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "MARKEY'S",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry664.html"
   },
   {
    "date": "2026-12-03",
@@ -1766,6 +1788,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "アプリ"
+   ],
+   "shop": "100円ショップのワッツ公式",
+   "time": "10:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry925.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "キッチン"
    ],
    "shop": "プロキッチン",
@@ -1862,6 +1896,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry462.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "AEONのマックスバリュ東海",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1074.html"
   },
   {
    "date": "2026-12-04",
@@ -2063,6 +2107,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-06",
    "genres": [
+    "Jリーグ"
+   ],
+   "shop": "徳島ヴォルティス 公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
     "その他"
    ],
    "shop": "ルミネtheよしもと",
@@ -2165,6 +2219,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry13.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "可愛い嘘のカワウソ",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1017.html"
   },
   {
    "date": "2026-12-09",
