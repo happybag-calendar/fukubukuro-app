@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 09:00",
- "checked": "2026-12-03 09:00",
+ "updated": "2026-12-03 10:20",
+ "checked": "2026-12-03 10:20",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1177,6 +1177,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "食品"
+   ],
+   "shop": "ロッテ公式楽天市場店",
+   "time": "10:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry84.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "子供服"
    ],
    "shop": "MARKEY'S",
@@ -1185,6 +1198,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry664.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "スーパースポーツゼビオ",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry382.html"
   },
   {
    "date": "2026-12-03",
@@ -1244,9 +1269,29 @@ window.CAL_DATA = {
     "百貨店"
    ],
    "shop": "東武百貨店公式",
-   "time": "",
+   "time": "10:00",
    "tags": [],
    "link": "entry409.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ",
+   "time": "",
+   "tags": [],
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンワード公式",
+   "time": "",
+   "tags": [],
+   "link": "entry140.html"
   },
   {
    "date": "2026-12-03",
