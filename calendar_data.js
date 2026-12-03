@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-02 22:03",
- "checked": "2026-12-03 07:02",
+ "updated": "2026-12-03 09:00",
+ "checked": "2026-12-03 09:00",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1251,6 +1251,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "アンドST公式",
+   "time": "",
+   "tags": [],
+   "link": "entry161.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "コスメ"
    ],
    "shop": "基礎化粧品",
@@ -1617,6 +1627,16 @@ window.CAL_DATA = {
    "link": "entry1029.html"
   },
   {
+   "date": "2026-12-03",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
    "date": "2026-12-04",
    "genres": [
     "スポーツ"
@@ -1889,6 +1909,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry865.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "江原道公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry893.html"
   },
   {
    "date": "2026-12-04",
