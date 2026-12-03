@@ -8,9 +8,9 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "12月3日",
-  text: "12月3日の見どころは朝の6時に伊藤久右衛門、即完売したMARKEY'Sが12時から再販、充電器などでご存知UGREENが20時に開催されます",
+  text: "12月3日　朝10時にLOTTE楽天市場店、即完売したMARKEY'Sが12時から再販、充電器などでご存知UGREENが20時に開催されます",
   links: {
-    "伊藤久右衛門": "entry522.html",
+    "LOTTE": "entry84.html",
     "MARKEY'S": "entry664.html",
     "UGREEN": "entry151.html"
   },
