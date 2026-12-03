@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 10:49",
- "checked": "2026-12-03 10:49",
+ "updated": "2026-12-03 11:27",
+ "checked": "2026-12-03 11:27",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1902,6 +1902,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1020.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "アマノフーズの福袋一覧",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2026-12-04",
