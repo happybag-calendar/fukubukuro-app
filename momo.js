@@ -7,12 +7,14 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月3日",
-  text: "12月3日　朝10時にLOTTE楽天市場店、即完売したMARKEY'Sが12時から再販、充電器などでご存知UGREENが20時に開催されます",
+  date: "12月4日",
+  text: "12月4日　注目の福袋は何と言っても店舗でイオンイーハート四六時中！通販では10時から1秒タオルのホットマン、20時からGOLFウエアのキスオンザグリーン、ZUMBA公式LABODY、ナチュラルファッションのecolocoです^^",
   links: {
-    "LOTTE": "entry84.html",
-    "MARKEY'S": "entry664.html",
-    "UGREEN": "entry151.html"
+    "イオンイーハート四六時中": "entry878.html",
+    "ホットマン": "entry995.html",
+    "GOLFウエアのキスオンザグリーン": "entry441.html",
+    "ZUMBA公式LABODY": "entry1071.html",
+    "ナチュラルファッションのecoloco": "entry851.html"
   },
   link: ""
 };
