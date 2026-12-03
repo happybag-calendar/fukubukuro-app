@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 11:27",
- "checked": "2026-12-03 14:16",
+ "updated": "2026-12-03 16:36",
+ "checked": "2026-12-03 16:36",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1682,6 +1682,18 @@ window.CAL_DATA = {
    "link": "entry521.html"
   },
   {
+   "date": "2026-12-03",
+   "genres": [
+    "予告"
+   ],
+   "shop": "タリーズコーヒー",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1072.html"
+  },
+  {
    "date": "2026-12-04",
    "genres": [
     "スポーツ"
@@ -2239,6 +2251,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "飲料"
+   ],
+   "shop": "タリーズコーヒー",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry1072.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "日用品"
    ],
    "shop": "ACTUS公式通販",
@@ -2357,6 +2379,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry543.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "元金担保型",
+    "店舗",
+    "お薦め"
+   ],
+   "shop": "ラーメン魁力屋",
+   "time": "",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-22",
