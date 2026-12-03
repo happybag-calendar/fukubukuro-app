@@ -1,17 +1,16 @@
 window.CAL_DATA = {
- "updated": "2026-12-03 19:47",
- "checked": "2026-12-03 19:47",
+ "updated": "2026-12-03 21:58",
+ "checked": "2026-12-03 21:58",
  "entries": [
   {
    "date": "2026-12-01",
    "genres": [
-    "旅",
-    "注目"
+    "雑貨"
    ],
-   "shop": "楽天トラベル",
-   "time": "10:00",
+   "shop": "スマホカバーのHamee公式",
+   "time": "",
    "tags": [],
-   "link": "entry208.html"
+   "link": "entry642.html"
   },
   {
    "date": "2026-12-01",
@@ -251,6 +250,16 @@ window.CAL_DATA = {
    ],
    "shop": "天満屋百貨店公式",
    "time": "10:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "福屋百貨店公式",
+   "time": "10:30",
    "tags": [],
    "link": "#4"
   },
@@ -1187,6 +1196,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "下着"
+   ],
+   "shop": "tu-hacci公式通販",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry811.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "飲料"
    ],
    "shop": "UCC上島珈琲",
@@ -1364,6 +1385,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry911.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "UCHINOタオル",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry484.html"
   },
   {
    "date": "2026-12-03",
@@ -1718,6 +1749,17 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "旅",
+    "注目"
+   ],
+   "shop": "楽天トラベル",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "スポーツ"
    ],
    "shop": "GOLFウエアのキスオンザグリーン",
@@ -1846,6 +1888,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry556.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "スマホ"
+   ],
+   "shop": "スマホカバーのHamee公式通販",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry642.html"
   },
   {
    "date": "2026-12-04",
@@ -2213,6 +2265,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "レディース"
+   ],
+   "shop": "ナチュラン公式",
+   "time": "",
+   "tags": [],
+   "link": "entry60.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "総合"
    ],
    "shop": "高島屋百貨店",
@@ -2414,6 +2476,16 @@ window.CAL_DATA = {
    "link": "entry485.html"
   },
   {
+   "date": "2026-12-17",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "読者様からのお薦め",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry483.html"
+  },
+  {
    "date": "2026-12-18",
    "genres": [
     "総合"
@@ -2467,6 +2539,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1033.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "下着"
+   ],
+   "shop": "tu-hacci公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry811.html"
   },
   {
    "date": "2026-12-23",
