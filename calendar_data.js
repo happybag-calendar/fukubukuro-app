@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 11:13",
- "checked": "2026-12-04 11:13",
+ "updated": "2026-12-04 13:39",
+ "checked": "2026-12-04 13:39",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1770,6 +1770,41 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "レディース"
+   ],
+   "shop": "Pierrot（ピエロ）公式",
+   "time": "17:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry133.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "家電"
+   ],
+   "shop": "XPRICE",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "集英社HAPPY PLUS公式",
+   "time": "11:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry48.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "元金担保型"
    ],
    "shop": "スエヒロレストラン",
@@ -1790,6 +1825,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry108.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "ゼンリンMap Design GALLERY",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1076.html"
   },
   {
    "date": "2026-12-04",
@@ -2160,6 +2207,28 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry893.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "SILK THE RICH",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1077.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "24ｈコスメ楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry411.html"
   },
   {
    "date": "2026-12-04",
@@ -2542,6 +2611,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "ゼンリンMap Design GALLERY",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry1076.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "ファッション"
    ],
    "shop": "Mac-House楽天市場店",
@@ -2558,6 +2637,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry87.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "マクドナルドハッピーセット",
+   "time": "",
+   "tags": [],
+   "link": "entry674.html"
   },
   {
    "date": "2026-12-14",
