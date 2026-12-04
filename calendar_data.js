@@ -1,7 +1,17 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 16:19",
- "checked": "2026-12-04 16:19",
+ "updated": "2026-12-04 20:25",
+ "checked": "2026-12-04 20:25",
  "entries": [
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "クイーンズ伊勢丹公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry619.html"
+  },
   {
    "date": "2026-12-01",
    "genres": [
@@ -1196,6 +1206,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-03",
    "genres": [
+    "寝具"
+   ],
+   "shop": "昭和西川公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry187.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
     "総合"
    ],
    "shop": "大丸松坂屋百貨店",
@@ -1819,31 +1839,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
-    "雑貨"
-   ],
-   "shop": "ゼンリンMap Design GALLERY",
-   "time": "10:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry1076.html"
-  },
-  {
-   "date": "2026-12-04",
-   "genres": [
-    "飲料",
-    "注目"
-   ],
-   "shop": "フレーバーティの霧ト晴レ公式",
-   "time": "10:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry1075.html"
-  },
-  {
-   "date": "2026-12-04",
-   "genres": [
     "スポーツ"
    ],
    "shop": "GOLFウエアのキスオンザグリーン",
@@ -1870,6 +1865,31 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry851.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "ゼンリンMap Design GALLERY",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1076.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "飲料",
+    "注目"
+   ],
+   "shop": "フレーバーティの霧ト晴レ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1075.html"
   },
   {
    "date": "2026-12-04",
@@ -2029,6 +2049,19 @@ window.CAL_DATA = {
    "genres": [
     "スポーツ"
    ],
+   "shop": "MYPROTEIN公式",
+   "time": "",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry1009.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "スポーツ"
+   ],
    "shop": "MIZOGUCHISPORTS",
    "time": "20:00",
    "tags": [],
@@ -2151,6 +2184,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry836.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
    "shop": "老舗の匠 製麺処 桔梗庵",
    "time": "20:00",
    "tags": [],
@@ -2197,6 +2240,26 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry529.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ピーチジョン公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry101.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "下着"
+   ],
+   "shop": "福助公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry95.html"
   },
   {
    "date": "2026-12-04",
@@ -2273,6 +2336,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "家電"
+   ],
+   "shop": "面白家電のサンコー公式",
+   "time": "16:00",
+   "tags": [],
+   "link": "entry276.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "元金担保",
     "店舗"
    ],
@@ -2326,6 +2399,26 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1063.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "総合"
+   ],
+   "shop": "東急百貨店公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry15.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "食品"
+   ],
+   "shop": "三越伊勢丹百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry619.html"
   },
   {
    "date": "2026-12-05",
@@ -2430,6 +2523,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry228.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ミキハウス公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry329.html"
   },
   {
    "date": "2026-12-07",
@@ -2954,6 +3057,17 @@ window.CAL_DATA = {
    "tags": [
     "人気"
    ],
+   "link": "#4"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "とんかつ和幸",
+   "time": "",
+   "tags": [],
    "link": "#4"
   },
   {
