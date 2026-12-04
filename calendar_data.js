@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 20:25",
- "checked": "2026-12-04 20:25",
+ "updated": "2026-12-04 22:53",
+ "checked": "2026-12-04 22:53",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2070,6 +2070,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "BODYMAKER公式",
+   "time": "",
+   "tags": [],
+   "link": "entry150.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "健康"
    ],
    "shop": "ティーライフ公式",
@@ -2393,12 +2403,36 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "ニールズヤードレメディース",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry110.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "予告"
+   ],
    "shop": "IITTALA公式通販",
    "time": "",
    "tags": [
     "予告"
    ],
    "link": "entry1063.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "食品"
+   ],
+   "shop": "KIOSK東京お土産HANAGATAYA",
+   "time": "9:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry215.html"
   },
   {
    "date": "2026-12-05",
@@ -2429,16 +2463,6 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
-  },
-  {
-   "date": "2026-12-05",
-   "genres": [
-    "食品"
-   ],
-   "shop": "KIOSK東京お土産HANAGATAYA",
-   "time": "9:00",
-   "tags": [],
-   "link": "entry215.html"
   },
   {
    "date": "2026-12-05",
@@ -2680,6 +2704,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry483.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ニールズヤードレメディース",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry110.html"
   },
   {
    "date": "2026-12-10",
@@ -2972,6 +3008,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "#4"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ニールズヤードレメディース",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry110.html"
   },
   {
    "date": "2026-12-28",
