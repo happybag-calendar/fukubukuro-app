@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 13:39",
- "checked": "2026-12-04 13:39",
+ "updated": "2026-12-04 14:44",
+ "checked": "2026-12-04 14:44",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1783,16 +1783,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
-    "家電"
-   ],
-   "shop": "XPRICE",
-   "time": "20:00",
-   "tags": [],
-   "link": "entry151.html"
-  },
-  {
-   "date": "2026-12-04",
-   "genres": [
     "ファッション"
    ],
    "shop": "集英社HAPPY PLUS公式",
@@ -2007,6 +1997,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "フジドリームエアラインFDAオンライン",
+   "time": "12:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "スマホ"
    ],
    "shop": "スマホカバーのHamee公式通販",
@@ -2115,6 +2115,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1067.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "酒くじ一覧",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry715.html"
   },
   {
    "date": "2026-12-04",
@@ -2249,6 +2259,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry683.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "家電"
+   ],
+   "shop": "XPRICE",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-04",
@@ -2443,6 +2463,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1014.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "酒くじ一覧",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry715.html"
   },
   {
    "date": "2026-12-08",
@@ -2888,6 +2918,18 @@ window.CAL_DATA = {
    "shop": "ドムドムバーガー",
    "time": "",
    "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "とんかつ新宿さぼてん",
+   "time": "",
+   "tags": [
+    "人気"
+   ],
    "link": "#4"
   },
   {
