@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 08:54",
- "checked": "2026-12-04 08:54",
+ "updated": "2026-12-04 10:18",
+ "checked": "2026-12-04 10:18",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1770,6 +1770,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "飲料",
+    "注目"
+   ],
+   "shop": "フレーバーティの霧ト晴レ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1075.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "スポーツ"
    ],
    "shop": "GOLFウエアのキスオンザグリーン",
@@ -2150,10 +2163,34 @@ window.CAL_DATA = {
    "genres": [
     "ここなら未だ買える"
    ],
-   "shop": "ルミネ公式通販",
+   "shop": "大丸松坂屋百貨店",
    "time": "",
    "tags": [],
-   "link": "entry18.html"
+   "link": "entry134.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "予告"
+   ],
+   "shop": "おやつのへや",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1014.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "予告"
+   ],
+   "shop": "パーフェクトワンの新日本製薬",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry307.html"
   },
   {
    "date": "2026-12-05",
@@ -2222,6 +2259,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-06",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "新日本製薬",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry307.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
     "食品"
    ],
    "shop": "カステラの長崎心泉堂",
@@ -2280,6 +2327,19 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry764.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "予告"
+   ],
+   "shop": "おやつのへや",
+   "time": "20:00",
+   "tags": [
+    "人気",
+    "予告"
+   ],
+   "link": "entry1014.html"
   },
   {
    "date": "2026-12-08",
