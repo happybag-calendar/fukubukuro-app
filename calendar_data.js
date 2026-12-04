@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 10:18",
- "checked": "2026-12-04 10:18",
+ "updated": "2026-12-04 10:43",
+ "checked": "2026-12-04 10:43",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1770,6 +1770,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "飲料"
+   ],
+   "shop": "英国紅茶ロンドンティールーム",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry108.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "飲料",
     "注目"
    ],
@@ -1830,6 +1840,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
+   "shop": "大丸松坂屋百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry134.html"
   },
   {
    "date": "2026-12-04",
