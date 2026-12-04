@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 14:44",
- "checked": "2026-12-04 14:44",
+ "updated": "2026-12-04 16:19",
+ "checked": "2026-12-04 16:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2316,6 +2316,18 @@ window.CAL_DATA = {
    "link": "entry307.html"
   },
   {
+   "date": "2026-12-04",
+   "genres": [
+    "予告"
+   ],
+   "shop": "IITTALA公式通販",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1063.html"
+  },
+  {
    "date": "2026-12-05",
    "genres": [
     "ファッション"
@@ -2824,6 +2836,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
+   "shop": "IITTALA公式通販",
+   "time": "10:00",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1063.html"
   },
   {
    "date": "2026-12-25",
