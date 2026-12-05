@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-05 19:47",
- "checked": "2026-12-05 19:47",
+ "updated": "2026-12-05 23:18",
+ "checked": "2026-12-05 23:18",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1810,6 +1810,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "家電"
+   ],
+   "shop": "エディオン公式",
+   "time": "",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "レディース"
    ],
    "shop": "Pierrot（ピエロ）公式",
@@ -2495,13 +2507,14 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
-    "雑貨"
+    "その他"
    ],
    "shop": "コクヨ公式通販",
    "time": "0:00",
    "tags": [
     "速報",
-    "人気"
+    "人気",
+    "抽選"
    ],
    "link": "entry1081.html"
   },
