@@ -1,7 +1,17 @@
 window.CAL_DATA = {
- "updated": "2026-12-05 23:18",
- "checked": "2026-12-06 06:46",
+ "updated": "2026-12-06 08:13",
+ "checked": "2026-12-06 08:13",
  "entries": [
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "郵便局のネットショップ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry171.html"
+  },
   {
    "date": "2026-12-01",
    "genres": [
@@ -212,6 +222,26 @@ window.CAL_DATA = {
    "time": "9:00",
    "tags": [],
    "link": "entry650.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "トキハ百貨店",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "藤崎百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-01",
@@ -1060,6 +1090,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry413.html"
+  },
+  {
+   "date": "2026-12-02",
+   "genres": [
+    "総合"
+   ],
+   "shop": "遠鉄百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-02",
@@ -2635,16 +2675,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
-    "開催中"
-   ],
-   "shop": "福袋お節と百貨店お節",
-   "time": "",
-   "tags": [],
-   "link": "category3/entry551.html"
-  },
-  {
-   "date": "2026-12-05",
-   "genres": [
     "予告"
    ],
    "shop": "AKOMEYA TOKYO",
@@ -2653,6 +2683,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry640.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "食品"
+   ],
+   "shop": "カステラの長崎心泉堂",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry721.html"
   },
   {
    "date": "2026-12-06",
@@ -2691,20 +2731,30 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
-   "shop": "カステラの長崎心泉堂",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry721.html"
-  },
-  {
-   "date": "2026-12-06",
-   "genres": [
-    "食品"
-   ],
    "shop": "松屋グループ",
    "time": "9:00",
    "tags": [],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "福袋お節と百貨店お節",
+   "time": "",
+   "tags": [],
+   "link": "category3/entry551.html"
   },
   {
    "date": "2026-12-07",
@@ -2715,6 +2765,18 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry228.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "下着"
+   ],
+   "shop": "メンズ下着のasian closet",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry921.html"
   },
   {
    "date": "2026-12-07",
