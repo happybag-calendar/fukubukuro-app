@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-04 22:53",
- "checked": "2026-12-05 08:52",
+ "updated": "2026-12-05 16:37",
+ "checked": "2026-12-05 16:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -11,6 +11,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry619.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "伊藤ハムの感動を創る米久",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry815.html"
   },
   {
    "date": "2026-12-01",
@@ -1337,6 +1347,16 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
+   "shop": "ルミネ公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry18.html"
+  },
+  {
+   "date": "2026-12-03",
+   "genres": [
+    "ファッション"
+   ],
    "shop": "オンワード公式",
    "time": "",
    "tags": [],
@@ -1997,6 +2017,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "ニッセン公式",
+   "time": "",
+   "tags": [],
+   "link": "entry174.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "日用品"
    ],
    "shop": "姫路流通センター",
@@ -2184,6 +2214,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "京つけもの西利",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry817.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "食品"
+   ],
    "shop": "アマノフーズの福袋一覧",
    "time": "20:00",
    "tags": [],
@@ -2270,6 +2310,26 @@ window.CAL_DATA = {
    "time": "11:00",
    "tags": [],
    "link": "entry95.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "マイケル・コース公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry149.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "アクシーズファム",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry680.html"
   },
   {
    "date": "2026-12-04",
@@ -2377,6 +2437,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "ノベルティ（気分は福袋）"
+   ],
+   "shop": "バッグのIBIZA公式",
+   "time": "",
+   "tags": [],
+   "link": "entry791.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "予告"
    ],
    "shop": "おやつのへや",
@@ -2437,6 +2507,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
+    "ロス対策"
+   ],
+   "shop": "Kuradashi公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
     "総合"
    ],
    "shop": "東急百貨店公式",
@@ -2467,6 +2547,26 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "オンワード公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry140.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
     "食品"
    ],
    "shop": "宮崎県都城市公式通販",
@@ -2479,12 +2579,54 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
-    "ご当地"
+    "食品"
    ],
-   "shop": "ご当地福袋一覧",
+   "shop": "タイカレーのヤマモリ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry836.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "ノベルティ（気分は福袋）"
+   ],
+   "shop": "サッカーショップKAMO",
    "time": "",
    "tags": [],
-   "link": "entry1029.html"
+   "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "福袋お節と百貨店お節",
+   "time": "",
+   "tags": [],
+   "link": "category3/entry551.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
+    "予告"
+   ],
+   "shop": "AKOMEYA TOKYO",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry640.html"
   },
   {
    "date": "2026-12-06",
@@ -2593,13 +2735,12 @@ window.CAL_DATA = {
   {
    "date": "2026-12-07",
    "genres": [
-    "予告"
+    "食品"
    ],
-   "shop": "おやつのへや",
+   "shop": "おやつの部屋",
    "time": "20:00",
    "tags": [
-    "人気",
-    "予告"
+    "人気"
    ],
    "link": "entry1014.html"
   },
@@ -2628,12 +2769,32 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "新潟米の加藤製菓",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry558.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "食品"
+   ],
    "shop": "イベリコ屋",
    "time": "9:00",
    "tags": [
     "人気"
    ],
    "link": "entry736.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ルミネ公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry18.html"
   },
   {
    "date": "2026-12-09",
@@ -2720,6 +2881,28 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "シニアの服ニコニコの森",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1078.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "食品"
+   ],
+   "shop": "AKOMEYA TOKYO",
+   "time": "15:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry640.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "食品"
    ],
    "shop": "蜂蜜のラベイユ公式",
@@ -2768,6 +2951,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry946.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "SVOLME公式楽天市場店",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1079.html"
   },
   {
    "date": "2026-12-11",
@@ -2828,6 +3021,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "施設の福袋"
+   ],
+   "shop": "JR東日本ホテルズ東京ステーションホテル",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1011.html"
   },
   {
    "date": "2026-12-14",
