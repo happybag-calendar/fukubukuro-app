@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-05 16:37",
- "checked": "2026-12-05 16:37",
+ "updated": "2026-12-05 19:47",
+ "checked": "2026-12-05 19:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2495,6 +2495,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-05",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "コクヨ公式通販",
+   "time": "0:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry1081.html"
+  },
+  {
+   "date": "2026-12-05",
+   "genres": [
     "食品"
    ],
    "shop": "KIOSK東京お土産HANAGATAYA",
@@ -3263,6 +3276,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry556.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "わかさま陶芸公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1080.html"
   },
   {
    "date": "2027-01-01",
