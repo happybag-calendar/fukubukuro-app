@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-06 10:27",
- "checked": "2026-12-06 10:27",
+ "updated": "2026-12-06 11:25",
+ "checked": "2026-12-06 11:25",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2683,6 +2683,40 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry640.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "好日山荘公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry491.html"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "耐熱容器ガラスのIWAKI公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
+  },
+  {
+   "date": "2026-12-06",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "JENNI（衣料メーカークロスプラス）",
+   "time": "",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry583.html"
   },
   {
    "date": "2026-12-06",
