@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-06 12:55",
- "checked": "2026-12-06 12:55",
+ "updated": "2026-12-06 21:47",
+ "checked": "2026-12-06 21:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -494,6 +494,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry907.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "付録付き本の宝島",
+   "time": "",
+   "tags": [],
+   "link": "entry562.html"
   },
   {
    "date": "2026-12-01",
@@ -2901,6 +2911,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1014.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "食品"
+   ],
+   "shop": "学校給食の福袋一覧",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry924.html"
   },
   {
    "date": "2026-12-07",
