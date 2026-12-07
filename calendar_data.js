@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 18:09",
- "checked": "2026-12-07 18:09",
+ "updated": "2026-12-07 18:14",
+ "checked": "2026-12-07 18:14",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2825,6 +2825,18 @@ window.CAL_DATA = {
    "time": "9:00",
    "tags": [],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "ペット"
+   ],
+   "shop": "ペット用品専門店チャーム公式",
+   "time": "14:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1084.html"
   },
   {
    "date": "2026-12-07",
