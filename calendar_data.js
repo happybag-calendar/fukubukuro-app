@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 11:33",
- "checked": "2026-12-07 11:33",
+ "updated": "2026-12-07 12:05",
+ "checked": "2026-12-07 12:05",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2888,7 +2888,7 @@ window.CAL_DATA = {
    "shop": "AEON公式イオンスタイル",
    "time": "12:00",
    "tags": [],
-   "link": "entry228.html"
+   "link": "entry37.html"
   },
   {
    "date": "2026-12-07",
@@ -2965,6 +2965,18 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry715.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ゼンショーのなか卯",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry595.html"
   },
   {
    "date": "2026-12-07",
