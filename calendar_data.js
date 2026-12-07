@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 12:58",
- "checked": "2026-12-07 12:58",
+ "updated": "2026-12-07 16:32",
+ "checked": "2026-12-07 16:32",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2825,6 +2825,19 @@ window.CAL_DATA = {
    "time": "9:00",
    "tags": [],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "下着"
+   ],
+   "shop": "RAVIJOUR（ラヴィジュール）",
+   "time": "10:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry135.html"
   },
   {
    "date": "2026-12-07",
