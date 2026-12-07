@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 18:14",
- "checked": "2026-12-07 18:14",
+ "updated": "2026-12-07 22:50",
+ "checked": "2026-12-07 22:50",
  "entries": [
   {
    "date": "2026-12-01",
@@ -352,6 +352,16 @@ window.CAL_DATA = {
    "time": "18:00",
    "tags": [],
    "link": "entry334.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "エイデンアンドアネイ　0時",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry262.html"
   },
   {
    "date": "2026-12-01",
@@ -2829,6 +2839,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-07",
    "genres": [
+    "食品"
+   ],
+   "shop": "紀ノ国屋公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry720.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
     "ペット"
    ],
    "shop": "ペット用品専門店チャーム公式",
@@ -2869,6 +2889,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "京王百貨店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry39.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "食品"
+   ],
    "shop": "大山乳業白バラ公式",
    "time": "10:00",
    "tags": [
@@ -2887,16 +2917,6 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry1029.html"
-  },
-  {
-   "date": "2026-12-07",
-   "genres": [
-    "食品"
-   ],
-   "shop": "紀ノ国屋公式",
-   "time": "20:00",
-   "tags": [],
-   "link": "entry720.html"
   },
   {
    "date": "2026-12-07",
@@ -3007,16 +3027,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-07",
    "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-07",
-   "genres": [
     "予告"
    ],
    "shop": "ゼンショーのなか卯",
@@ -3025,6 +3035,30 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "予告"
+   ],
+   "shop": "コウペンちゃんはなまるストア",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1017.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "予告"
+   ],
+   "shop": "blossom39",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1085.html"
   },
   {
    "date": "2026-12-07",
@@ -3096,6 +3130,16 @@ window.CAL_DATA = {
    "link": "entry736.html"
   },
   {
+   "date": "2026-12-08",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
+  },
+  {
    "date": "2026-12-09",
    "genres": [
     "ファッション"
@@ -3108,12 +3152,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "コウペンちゃんはなまるストア",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1017.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "レディース"
    ],
    "shop": "ナチュラン公式",
    "time": "",
    "tags": [],
    "link": "entry60.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "エイデンアンドアネイ　0時",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry262.html"
   },
   {
    "date": "2026-12-09",
@@ -3508,6 +3572,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "ベビー"
+   ],
+   "shop": "blossom39",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry1085.html"
   },
   {
    "date": "2026-12-25",
