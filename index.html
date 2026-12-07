@@ -58,7 +58,11 @@ h2{font-size:20px;margin:0}
 ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .item{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;color:inherit;min-height:56px}
 .item:hover{border-color:var(--red)}
-.time{flex:none;width:3.6em;font-weight:700;font-variant-numeric:tabular-nums;color:var(--red)}
+.time{flex:none;width:72px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--red)}
+.time.news{background:var(--red);color:var(--red-fg);border-radius:6px;text-align:center;padding:4px 0;display:flex;flex-direction:column;line-height:1.2}
+.time.news small{font-size:12px;font-weight:500}
+.time.unknown{color:var(--mute);font-size:14px}
+.time.open{color:#1f7a3a;font-size:15px}
 .body{min-width:0;display:flex;flex-direction:column;gap:2px}
 .shop{font-weight:700;overflow-wrap:anywhere}
 .tags{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
@@ -197,17 +201,28 @@ function renderDay(){
   var p=sel.split("-").map(Number), dt=new Date(p[0],p[1]-1,p[2]);
   $("dayTitle").textContent=sel===todayKey?"本日の日程":p[1]+"月"+p[2]+"日の日程";
   $("daySub").textContent=p[1]+"月"+p[2]+"日("+DOW[dt.getDay()]+")";
-  var rows=byDay(sel).filter(ok).sort(function(a,b){return (a.time||"99:99").localeCompare(b.time||"99:99",undefined,{numeric:true})});
+  // 速報は一番上。そのあとは時間の早い順(時間不明・予告は最後)
+  var isNews=function(r){return r.tags.indexOf("速報")>=0};
+  var isOpen=function(r){return r.genres.indexOf("開催中")>=0||r.tags.indexOf("開催中")>=0};
+  var rows=byDay(sel).filter(ok).sort(function(a,b){
+    var na=isNews(a)?0:1, nb=isNews(b)?0:1; if(na!==nb)return na-nb;
+    var oa=isOpen(a)&&!a.time?1:0, ob=isOpen(b)&&!b.time?1:0;
+    if(!a.time&&!b.time&&oa!==ob)return oa-ob;
+    return (a.time||"99:99").localeCompare(b.time||"99:99",undefined,{numeric:true})});
   var ul=$("list"); ul.innerHTML="";
   if(!rows.length){var li=document.createElement("li");li.className="empty";li.textContent="この日の福袋の予定は、まだありません。";ul.appendChild(li);return;}
   rows.forEach(function(r){
     var li=document.createElement("li"), a=document.createElement("a");
     a.className="item"; a.href=BASE+r.link; a.target="_blank"; a.rel="noopener";
-    var t=document.createElement("span"); t.className="time";t.textContent=r.time||(r.genres.indexOf("予告")>=0?"予告":"終日");if(!r.time&&r.genres.indexOf("予告")>=0)t.style.color="var(--gold)";
+    var t=document.createElement("span"); t.className="time";if(isNews(r)){t.textContent="速報";t.classList.add("news");if(r.time){var tm=document.createElement("small");tm.textContent=r.time;t.appendChild(tm);}}
+    else if(r.time){t.textContent=r.time;}
+    else if(r.genres.indexOf("予告")>=0){t.textContent="予告";t.style.color="var(--gold)";}
+    else if(isOpen(r)){t.textContent="開催中";t.classList.add("open");}
+    else{t.textContent="時間不明";t.classList.add("unknown");}
     var b=document.createElement("span"); b.className="body";
     var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;
     var tg=document.createElement("span"); tg.className="tags";
-    r.genres.concat(r.tags.filter(function(t){return r.genres.indexOf(t)<0})).forEach(function(x){var e=document.createElement("span");e.className="tag";e.textContent=x;e.style.color=r.genres.indexOf(x)>=0?color(x):"var(--red)";tg.appendChild(e);});
+    r.genres.concat(r.tags.filter(function(t){return r.genres.indexOf(t)<0&&t!=="速報"})).filter(function(x){return !(x==="開催中"&&!r.time&&!isNews(r))}).forEach(function(x){var e=document.createElement("span");e.className="tag";e.textContent=x;e.style.color=r.genres.indexOf(x)>=0?color(x):"var(--red)";tg.appendChild(e);});
     b.appendChild(s); b.appendChild(tg); a.appendChild(t); a.appendChild(b); li.appendChild(a); ul.appendChild(li);
   });
 }
