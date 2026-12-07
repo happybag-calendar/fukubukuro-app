@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 16:32",
- "checked": "2026-12-07 16:32",
+ "updated": "2026-12-07 18:09",
+ "checked": "2026-12-07 18:09",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2847,6 +2847,7 @@ window.CAL_DATA = {
    "shop": "ヨドバシカメラ",
    "time": "11:00",
    "tags": [
+    "速報",
     "抽選"
    ],
    "link": "entry151.html"
@@ -2990,6 +2991,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry715.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
   },
   {
    "date": "2026-12-07",
