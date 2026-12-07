@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 09:14",
- "checked": "2026-12-07 09:26",
+ "updated": "2026-12-07 10:51",
+ "checked": "2026-12-07 10:51",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2835,6 +2835,26 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry720.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "食品"
+   ],
+   "shop": "大丸松坂屋",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry134.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "レザーバッグのBARCOS公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry753.html"
   },
   {
    "date": "2026-12-07",
