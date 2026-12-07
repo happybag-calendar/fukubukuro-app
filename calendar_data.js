@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 10:58",
- "checked": "2026-12-07 10:58",
+ "updated": "2026-12-07 11:33",
+ "checked": "2026-12-07 11:33",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2841,6 +2841,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-07",
    "genres": [
+    "御当地"
+   ],
+   "shop": "御当地福袋一覧",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1029.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
     "食品"
    ],
    "shop": "紀ノ国屋公式",
@@ -2953,6 +2965,18 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry715.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
+    "予告"
+   ],
+   "shop": "無印良品",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry92.html"
   },
   {
    "date": "2026-12-08",
@@ -3305,6 +3329,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry183.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "なか卯の福袋2027",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry595.html"
   },
   {
    "date": "2026-12-17",
