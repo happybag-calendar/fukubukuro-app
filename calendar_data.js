@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-07 12:24",
- "checked": "2026-12-07 12:24",
+ "updated": "2026-12-07 12:58",
+ "checked": "2026-12-07 12:58",
  "entries": [
   {
    "date": "2026-12-01",
@@ -2829,6 +2829,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-07",
    "genres": [
+    "その他"
+   ],
+   "shop": "ヨドバシカメラ",
+   "time": "11:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-07",
+   "genres": [
     "食品"
    ],
    "shop": "大山乳業白バラ公式",
@@ -3472,6 +3484,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1063.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "UCC上島珈琲",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1059.html"
   },
   {
    "date": "2026-12-25",
