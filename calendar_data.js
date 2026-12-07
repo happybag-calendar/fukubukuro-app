@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-06 21:47",
- "checked": "2026-12-07 06:49",
+ "updated": "2026-12-07 09:14",
+ "checked": "2026-12-07 09:14",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1921,6 +1921,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-04",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "花西子（フローラシス）公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1082.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
     "スポーツ"
    ],
    "shop": "GOLFウエアのキスオンザグリーン",
@@ -2817,24 +2827,14 @@ window.CAL_DATA = {
    "link": "entry31.html"
   },
   {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "genres": [
-    "開催中"
+    "食品"
    ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
+   "shop": "紀ノ国屋公式",
+   "time": "20:00",
    "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-06",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "福袋お節と百貨店お節",
-   "time": "",
-   "tags": [],
-   "link": "category3/entry551.html"
+   "link": "entry720.html"
   },
   {
    "date": "2026-12-07",
@@ -2867,16 +2867,6 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry329.html"
-  },
-  {
-   "date": "2026-12-07",
-   "genres": [
-    "食品"
-   ],
-   "shop": "紀ノ国屋公式",
-   "time": "20:00",
-   "tags": [],
-   "link": "entry720.html"
   },
   {
    "date": "2026-12-07",
@@ -2931,6 +2921,19 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry715.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "アプリ"
+   ],
+   "shop": "山形屋百貨店",
+   "time": "10:00",
+   "tags": [
+    "人気",
+    "抽選"
+   ],
+   "link": "#4"
   },
   {
    "date": "2026-12-08",
@@ -3055,6 +3058,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry110.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "花西子（フローラシス）公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1082.html"
   },
   {
    "date": "2026-12-10",
