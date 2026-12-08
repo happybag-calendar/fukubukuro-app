@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 12:11",
- "checked": "2026-12-08 12:11",
+ "updated": "2026-12-08 12:40",
+ "checked": "2026-12-08 12:40",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3071,6 +3071,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry92.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "食品"
+   ],
+   "shop": "京都祇園辻利公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry847.html"
   },
   {
    "date": "2026-12-08",
