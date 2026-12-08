@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 21:34",
- "checked": "2026-12-08 21:34",
+ "updated": "2026-12-08 21:44",
+ "checked": "2026-12-08 21:44",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3425,8 +3425,8 @@ window.CAL_DATA = {
    "genres": [
     "オススメ"
    ],
-   "shop": "モモGと読者様のオススメ福袋",
-   "time": "",
+   "shop": "モモGと読者様のオススメ福袋（文庫屋大関福袋））",
+   "time": "19:00",
    "tags": [],
    "link": "entry483.html"
   },
