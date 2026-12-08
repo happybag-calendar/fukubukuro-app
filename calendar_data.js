@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 06:48",
- "checked": "2026-12-09 06:48",
+ "updated": "2026-12-09 08:36",
+ "checked": "2026-12-09 08:36",
  "entries": [
   {
    "date": "2026-12-01",
@@ -136,7 +136,7 @@ window.CAL_DATA = {
     "速報",
     "抽選"
    ],
-   "link": "#4"
+   "link": "https://www.warnerbrosanimationstore.com/tomandjerry/item/tag/HAPPYBAG2027"
   },
   {
    "date": "2026-12-01",
@@ -231,7 +231,7 @@ window.CAL_DATA = {
    "shop": "トキハ百貨店",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.tokiwa-portal.com/shop/r/r1087/"
   },
   {
    "date": "2026-12-01",
@@ -241,7 +241,7 @@ window.CAL_DATA = {
    "shop": "藤崎百貨店公式",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://fujisaki-online.jp/goods/list.html?cid=fukubukuro"
   },
   {
    "date": "2026-12-01",
@@ -291,7 +291,7 @@ window.CAL_DATA = {
    "shop": "JR名古屋高島屋公式",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://shop.jr-takashimaya.co.jp/cp.html?fkey=27fukubukuro_cptop"
   },
   {
    "date": "2026-12-01",
@@ -301,7 +301,7 @@ window.CAL_DATA = {
    "shop": "天満屋百貨店公式",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://web.tenmaya.co.jp/netshop/disp/CSfDispListPage_004.jsp?dispNo=001003010004"
   },
   {
    "date": "2026-12-01",
@@ -311,7 +311,7 @@ window.CAL_DATA = {
    "shop": "福屋百貨店公式",
    "time": "10:30",
    "tags": [],
-   "link": "#4"
+   "link": "https://shop.fukuya-dept.co.jp/cp.html?fkey=sp_luckybag"
   },
   {
    "date": "2026-12-01",
@@ -553,7 +553,7 @@ window.CAL_DATA = {
    "shop": "ミニオンズモール",
    "time": "12:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.minions-mall.com/item/detail/1214/A"
   },
   {
    "date": "2026-12-01",
@@ -865,7 +865,7 @@ window.CAL_DATA = {
    "shop": "やよい軒公式",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://apps.apple.com/jp/app/%E3%82%84%E3%82%88%E3%81%84%E8%BB%92%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA-%E3%82%AF%E3%83%BC%E3%83%9D%E3%83%B3%E3%81%A7%E3%81%8A%E5%BE%97%E3%81%AB%E5%A4%96%E9%A3%9F/id1435578241"
   },
   {
    "date": "2026-12-01",
@@ -885,7 +885,7 @@ window.CAL_DATA = {
    "shop": "ヴィ・ド・フランス（VIE DE FRANCE）",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.viedefrance.co.jp/%e3%80%8e%e6%96%b0%e6%98%a5%e7%a6%8f%e8%a2%8b2027%e3%80%8f%ef%bd%9e2026%e5%b9%b412%e6%9c%881%e6%97%a5%e3%82%88%e3%82%8a%e4%ba%88%e7%b4%84%e9%96%8b%e5%a7%8b%ef%bc%81%ef%bd%9e/"
   },
   {
    "date": "2026-12-01",
@@ -895,7 +895,7 @@ window.CAL_DATA = {
    "shop": "銚子丸公式",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://appli.choushimaru.co.jp/ec/2027winterfukubukuro"
   },
   {
    "date": "2026-12-01",
@@ -916,7 +916,7 @@ window.CAL_DATA = {
    "shop": "天下一品ラーメン",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.tenkaippin.co.jp/55th/"
   },
   {
    "date": "2026-12-01",
@@ -1099,7 +1099,7 @@ window.CAL_DATA = {
    "shop": "JR京都伊勢丹オンラインストア",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://isetan.mistore.jp/kyoto/shops/fukubukuro/index.html?rid=2b54fa0ef282416cb90558f99c602a68"
   },
   {
    "date": "2026-12-02",
@@ -1119,7 +1119,7 @@ window.CAL_DATA = {
    "shop": "遠鉄百貨店公式",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://net-endepa.entetsu.co.jp/web/kojin/PG010MainPage?pageNo=1"
   },
   {
    "date": "2026-12-02",
@@ -2134,7 +2134,7 @@ window.CAL_DATA = {
    "shop": "フジドリームエアラインFDAオンライン",
    "time": "12:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://shop.fujidream.co.jp/view/category/ct84"
   },
   {
    "date": "2026-12-04",
@@ -2746,7 +2746,7 @@ window.CAL_DATA = {
    "shop": "耐熱容器ガラスのIWAKI公式",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://igc.co.jp/shop/e/esaimatsu/"
   },
   {
    "date": "2026-12-06",
@@ -2904,7 +2904,7 @@ window.CAL_DATA = {
    "tags": [
     "速報"
    ],
-   "link": "#4"
+   "link": "https://shirobarastore.jp/special-contents/20261207/"
   },
   {
    "date": "2026-12-07",
@@ -3178,7 +3178,7 @@ window.CAL_DATA = {
     "人気",
     "抽選"
    ],
-   "link": "#4"
+   "link": "https://www.yamakataya.co.jp/blogs/kagoshima-event/yumehukubukuro2027"
   },
   {
    "date": "2026-12-08",
@@ -3388,7 +3388,7 @@ window.CAL_DATA = {
    "shop": "PEANUTS Cafe",
    "time": "12:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://online.peanutscafe.jp/"
   },
   {
    "date": "2026-12-09",
@@ -3398,7 +3398,7 @@ window.CAL_DATA = {
    "shop": "サーティーワン",
    "time": "10:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.br31.jp/contents/topics/261209_01.html"
   },
   {
    "date": "2026-12-09",
@@ -3439,6 +3439,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry1083.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "予告"
+   ],
+   "shop": "平田牧場公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry789.html"
   },
   {
    "date": "2026-12-10",
@@ -3504,7 +3516,7 @@ window.CAL_DATA = {
    "tags": [
     "人気"
    ],
-   "link": "#4"
+   "link": "https://shop.labeille.jp/collections/fukubako"
   },
   {
    "date": "2026-12-10",
@@ -3585,6 +3597,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1086.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "食品"
+   ],
+   "shop": "平田牧場公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry789.html"
   },
   {
    "date": "2026-12-11",
@@ -3756,7 +3778,7 @@ window.CAL_DATA = {
    "shop": "サンシャイン水族館",
    "time": "12:00",
    "tags": [],
-   "link": "#4"
+   "link": "https://onlineshop.sunshinecity.jp/shopdetail/000000000577/"
   },
   {
    "date": "2026-12-21",
@@ -3779,7 +3801,7 @@ window.CAL_DATA = {
    "shop": "ラーメン魁力屋",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://www.kairikiya.co.jp/"
   },
   {
    "date": "2026-12-22",
@@ -3888,7 +3910,7 @@ window.CAL_DATA = {
    "shop": "上高地あずさ珈琲",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://azusacoffee.food-kr.com/"
   },
   {
    "date": "2026-12-26",
@@ -3982,7 +4004,7 @@ window.CAL_DATA = {
    "shop": "ドムドムバーガー",
    "time": "",
    "tags": [],
-   "link": "#4"
+   "link": "https://domdomhamburger.com/topics/7960.html"
   },
   {
    "date": "2027-01-01",
