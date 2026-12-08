@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 12:40",
- "checked": "2026-12-08 12:40",
+ "updated": "2026-12-08 13:19",
+ "checked": "2026-12-08 13:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3075,6 +3075,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-08",
    "genres": [
+    "子供服"
+   ],
+   "shop": "丸高衣料こどもの森公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry328.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
     "食品"
    ],
    "shop": "京都祇園辻利公式",
@@ -3204,6 +3216,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "PNX SPORTSバドミントン公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1086.html"
   },
   {
    "date": "2026-12-09",
@@ -3420,6 +3442,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1079.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "PNX SPORTSバドミントン公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1086.html"
   },
   {
    "date": "2026-12-11",
