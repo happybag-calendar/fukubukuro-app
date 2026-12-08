@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 10:17",
- "checked": "2026-12-08 10:17",
+ "updated": "2026-12-08 12:11",
+ "checked": "2026-12-08 12:11",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3098,6 +3098,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-08",
    "genres": [
+    "ロス対策"
+   ],
+   "shop": "Kuradashi公式通販",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
     "食品"
    ],
    "shop": "ステラおばさんのクッキー",
@@ -3132,6 +3142,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-08",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
     "故郷"
    ],
    "shop": "ふるさと納税で福袋",
@@ -3148,6 +3168,30 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry1083.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "予告"
+   ],
+   "shop": "サンデーマウンテン公式本店",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "予告"
+   ],
+   "shop": "すき家",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry595.html"
   },
   {
    "date": "2026-12-09",
@@ -3344,6 +3388,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry946.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "サンデーマウンテン公式本店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry747.html"
   },
   {
    "date": "2026-12-11",
@@ -3580,6 +3634,16 @@ window.CAL_DATA = {
    ],
    "shop": "ゼッテリア",
    "time": "",
+   "tags": [],
+   "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "元金担保型"
+   ],
+   "shop": "すき家",
+   "time": "10:00",
    "tags": [],
    "link": "entry595.html"
   },
