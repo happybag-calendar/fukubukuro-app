@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 17:41",
- "checked": "2026-12-08 17:42",
+ "updated": "2026-12-08 18:29",
+ "checked": "2026-12-08 18:29",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3118,6 +3118,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry1088.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "ペット"
+   ],
+   "shop": "POCHI（ポチの幸せ）",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1089.html"
   },
   {
    "date": "2026-12-08",
