@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 18:29",
- "checked": "2026-12-08 18:29",
+ "updated": "2026-12-08 21:34",
+ "checked": "2026-12-08 21:34",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3267,6 +3267,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-08",
    "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
     "予告"
    ],
    "shop": "サンデーマウンテン公式本店",
@@ -3275,6 +3285,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "予告"
+   ],
+   "shop": "TOKYOlife",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry192.html"
   },
   {
    "date": "2026-12-08",
@@ -3411,6 +3433,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "食品"
+   ],
+   "shop": "ひかり味噌",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry950.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "コスメ"
    ],
    "shop": "ニールズヤードレメディース",
@@ -3513,6 +3545,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "TOKYOlife",
+   "time": "21:00",
+   "tags": [],
+   "link": "entry192.html"
   },
   {
    "date": "2026-12-11",
@@ -3807,6 +3849,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "コスメ",
+    "60％お得",
+    "50％お得",
+    "40％お得"
+   ],
+   "shop": "スカルプシャンプーのモンゴ流",
+   "time": "15:00",
+   "tags": [],
+   "link": "entry1090.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "元金担保型"
    ],
    "shop": "CoCo壱番屋",
@@ -3972,6 +4027,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry593.html"
+  },
+  {
+   "date": "2027-01-05",
+   "genres": [
+    "健康"
+   ],
+   "shop": "ファイテン公式通販",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry71.html"
   }
  ]
 };
