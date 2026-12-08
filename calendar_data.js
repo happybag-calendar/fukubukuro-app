@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 13:19",
- "checked": "2026-12-08 13:19",
+ "updated": "2026-12-08 13:23",
+ "checked": "2026-12-08 13:23",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3071,6 +3071,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry92.html"
+  },
+  {
+   "date": "2026-12-08",
+   "genres": [
+    "食品"
+   ],
+   "shop": "カルビー公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1087.html"
   },
   {
    "date": "2026-12-08",
