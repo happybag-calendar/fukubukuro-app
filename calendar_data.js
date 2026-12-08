@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-08 21:44",
- "checked": "2026-12-09 01:37",
+ "updated": "2026-12-09 06:48",
+ "checked": "2026-12-09 06:48",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3257,26 +3257,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-08",
    "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-08",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-08",
-   "genres": [
     "予告"
    ],
    "shop": "サンデーマウンテン公式本店",
@@ -3313,6 +3293,36 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "総合"
+   ],
+   "shop": "高島屋百貨店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry13.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ルミネ公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry18.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "Jリーグ"
    ],
    "shop": "大分トリニータ公式",
@@ -3329,16 +3339,6 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1086.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "ルミネ公式通販",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry18.html"
   },
   {
    "date": "2026-12-09",
@@ -3369,26 +3369,6 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry262.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
-    "総合"
-   ],
-   "shop": "高島屋百貨店",
-   "time": "",
-   "tags": [],
-   "link": "entry13.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "マルイ公式通販",
-   "time": "",
-   "tags": [],
-   "link": "entry83.html"
   },
   {
    "date": "2026-12-09",
@@ -3429,6 +3409,36 @@ window.CAL_DATA = {
    "time": "19:00",
    "tags": [],
    "link": "entry483.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
   },
   {
    "date": "2026-12-10",
