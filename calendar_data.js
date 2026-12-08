@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 08:36",
- "checked": "2026-12-09 08:36",
+ "updated": "2026-12-09 08:37",
+ "checked": "2026-12-09 08:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3289,6 +3289,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "BUYMA公式　0時",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://www.buyma.com/contents/lucky-bag/"
   },
   {
    "date": "2026-12-09",
