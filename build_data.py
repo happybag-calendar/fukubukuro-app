@@ -82,7 +82,7 @@ def parse(html, today):
         if not genres:
             continue
         # お店のリンク: 福袋カレンダーの記事ページ(entry○○.html)があればそれ。
-        # 無くて、お店のHPへ直接リンクしている行も、拾う(アプリでは、福袋カレンダーのトップへ案内する)
+        # 無くて、お店のHPへ直接リンクしている行も、拾う(アプリでも、そのリンク先へそのまま飛ばす)
         link = el.find("a", href=re.compile(r"entry\d+\.html"))
         direct = link is None
         if direct:
@@ -106,7 +106,16 @@ def parse(html, today):
                     tags.append(w)
         if not genres:   # ジャンルが無く【予告】だけのものは、まだ販売前なので「予告」に分ける
             genres = ["予告"] if "予告" in tags else ["その他"]
-        href = "#4" if direct else link["href"].replace("./", "")   # 直接リンクの行は、お店のHPではなく、福袋カレンダーの日程へ
+        if direct:   # 直接リンクの行は、そのリンク先(お店のHPなど)へそのまま飛ばす
+            href = link["href"].strip() if link is not None else "#4"
+            if href.startswith("//"):
+                href = "https:" + href
+            elif not href or href.startswith(("javascript:", "#")):
+                href = "#4"   # 使えないリンクのときだけ、福袋カレンダーの日程へ
+            elif not href.startswith(("http://", "https://")):
+                href = href.replace("./", "")
+        else:
+            href = link["href"].replace("./", "")
         y = guess_year(month, today)
         item = {"date": f"{y}-{month:02d}-{day:02d}", "genres": genres, "shop": shop,
                 "time": time, "tags": tags, "link": href}

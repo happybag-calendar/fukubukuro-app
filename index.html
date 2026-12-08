@@ -216,7 +216,7 @@ function renderDay(){
   if(!rows.length){var li=document.createElement("li");li.className="empty";li.textContent="この日の福袋の予定は、まだありません。";ul.appendChild(li);return;}
   rows.forEach(function(r){
     var li=document.createElement("li"), a=document.createElement("a");
-    a.className="item"; a.href=BASE+r.link; a.target="_blank"; a.rel="noopener";
+    a.className="item"; a.href=/^https?:/.test(r.link)?r.link:BASE+r.link; a.target="_blank"; a.rel=/^https?:/.test(r.link)?"nofollow sponsored noopener":"noopener";
     var t=document.createElement("span"); t.className="time";if(isNews(r)){t.textContent="速報";t.classList.add("news");if(r.time){var tm=document.createElement("small");tm.textContent=r.time;t.appendChild(tm);}}
     else if(r.time){t.textContent=r.time;}
     else if(r.genres.indexOf("予告")>=0){t.textContent="予告";t.style.color="var(--gold)";}
