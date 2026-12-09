@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 11:12",
- "checked": "2026-12-09 11:12",
+ "updated": "2026-12-09 11:23",
+ "checked": "2026-12-09 11:23",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3525,6 +3525,18 @@ window.CAL_DATA = {
    "link": "entry789.html"
   },
   {
+   "date": "2026-12-09",
+   "genres": [
+    "予告"
+   ],
+   "shop": "はま寿司",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry595.html"
+  },
+  {
    "date": "2026-12-10",
    "genres": [
     "食品"
@@ -3789,6 +3801,18 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry356.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "その他"
+   ],
+   "shop": "はま寿司",
+   "time": "10:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry595.html"
   },
   {
    "date": "2026-12-16",
