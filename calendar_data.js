@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 11:40",
- "checked": "2026-12-09 11:40",
+ "updated": "2026-12-09 20:08",
+ "checked": "2026-12-09 20:08",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3293,6 +3293,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "レディース"
+   ],
+   "shop": "しまむらグループ",
+   "time": "15:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry650.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "家電"
    ],
    "shop": "ELECOM（エレコム）公式",
@@ -3301,6 +3313,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "食品"
+   ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry836.html"
   },
   {
    "date": "2026-12-09",
@@ -3549,6 +3573,48 @@ window.CAL_DATA = {
    "link": "entry595.html"
   },
   {
+   "date": "2026-12-09",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ノーザンホースパーク",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "Suicaのペンギン",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ロッテ銀座コージーコーナー楽天市場店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry84.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "Re:EDIT（リエディ）",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry362.html"
+  },
+  {
    "date": "2026-12-10",
    "genres": [
     "食品"
@@ -3633,6 +3699,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry996.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "元金担保型"
+   ],
+   "shop": "家族亭公式",
+   "time": "1:00",
+   "tags": [],
+   "link": "https://kazokutei.co.jp/pages/online-takeout-ordering"
   },
   {
    "date": "2026-12-10",
@@ -3767,6 +3843,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-12",
    "genres": [
+    "団体"
+   ],
+   "shop": "ノーザンホースパーク",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
     "雑貨"
    ],
    "shop": "アルプスの少女ハイジ公式",
@@ -3787,6 +3873,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "食品"
+   ],
+   "shop": "ハーゲンダッツのタカナシミルク",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry949.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "店舗"
    ],
    "shop": "デニーズ公式",
@@ -3803,6 +3899,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry607.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "Suicaのペンギン",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry758.html"
   },
   {
    "date": "2026-12-15",
@@ -3836,6 +3942,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry168.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "Suicaのペンギン",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry758.html"
   },
   {
    "date": "2026-12-16",
@@ -3897,6 +4013,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://onlineshop.sunshinecity.jp/shopdetail/000000000577/"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "メンズ"
+   ],
+   "shop": "大きいサイズのサカゼン楽天市場店",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry157.html"
   },
   {
    "date": "2026-12-21",
@@ -4039,6 +4165,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry110.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "クロスプラスのfor/c（フォーシー）",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry154.html"
   },
   {
    "date": "2026-12-28",
