@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 11:23",
- "checked": "2026-12-09 11:23",
+ "updated": "2026-12-09 11:30",
+ "checked": "2026-12-09 11:30",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3441,6 +3441,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry262.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "JREモール公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry758.html"
   },
   {
    "date": "2026-12-09",
