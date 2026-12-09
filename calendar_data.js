@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 11:30",
- "checked": "2026-12-09 11:30",
+ "updated": "2026-12-09 11:31",
+ "checked": "2026-12-09 11:31",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3447,7 +3447,7 @@ window.CAL_DATA = {
    "genres": [
     "雑貨"
    ],
-   "shop": "JREモール公式",
+   "shop": "JREモール公式Suicaのペンギン",
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
