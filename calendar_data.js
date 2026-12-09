@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 08:37",
- "checked": "2026-12-09 08:37",
+ "updated": "2026-12-09 10:58",
+ "checked": "2026-12-09 10:58",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3293,6 +3293,54 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "OZIO化粧品",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry109.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "食品"
+   ],
+   "shop": "老舗はちみつ専門店「松治郎の舗」",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry957.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "食品"
+   ],
+   "shop": "オーガニックのビオセボン",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1091.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "食品"
+   ],
+   "shop": "大丸松坂屋百貨店公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry134.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "ファッション"
    ],
    "shop": "BUYMA公式　0時",
@@ -3679,6 +3727,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "アルプスの少女ハイジ公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "https://heidi-club.jp/?pid=195047276"
   },
   {
    "date": "2026-12-12",
