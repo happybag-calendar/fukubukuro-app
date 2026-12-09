@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 01:29",
- "checked": "2026-12-10 01:29",
+ "updated": "2026-12-10 07:40",
+ "checked": "2026-12-10 07:40",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3599,6 +3599,30 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "クリニーク公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry97.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "タリーズコーヒー",
+   "time": "11:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1072.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "雑貨"
    ],
    "shop": "Suicaのペンギン",
@@ -3745,22 +3769,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
-    "開催中"
+    "故郷"
    ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
    "tags": [],
-   "link": "entry633.html"
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-10",
    "genres": [
     "開催中"
    ],
-   "shop": "眼鏡のOWNDAYS公式",
+   "shop": "貝印公式KAIストア本店",
    "time": "",
    "tags": [],
-   "link": "entry1083.html"
+   "link": "entry633.html"
   },
   {
    "date": "2026-12-11",
