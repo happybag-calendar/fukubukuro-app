@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 21:08",
- "checked": "2026-12-09 22:31",
+ "updated": "2026-12-10 01:29",
+ "checked": "2026-12-10 01:29",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3553,26 +3553,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
     "予告"
    ],
    "shop": "平田牧場公式",
@@ -3761,6 +3741,26 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry946.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
   },
   {
    "date": "2026-12-11",
