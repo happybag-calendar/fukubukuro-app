@@ -7,14 +7,13 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月9日",
-  text: "12月9日 10時にサーティワンアイスクリーム、12時PEANUTS Cafe、\n18時にグレイ・パーカー・サービスからコウペンちゃん福袋、可愛い嘘のカワウソ福袋、\n19時に文庫屋大関の福袋などがあります",
+  date: "12月10日",
+  text: "12月10日”0”のつく日楽天・YAHOO！\nAM1時頃から家族亭、12時にニールズヤードレメディース、Suicaのペンギン、\n15時にAKOMEYA TOKYOなどがあります。",
   links: {
-    "サーティワンアイスクリーム": "https://www.br31.jp/contents/topics/261209_01.html",
-    "PEANUTS Cafe": "https://online.peanutscafe.jp/",
-    "グレイ・パーカー・サービス": "entry1017.html",
-    "可愛い嘘のカワウソ": "entry1017.html",
-    "文庫屋大関": "entry483.html"
+    "家族亭": "https://kazokutei.co.jp/pages/online-takeout-ordering",
+    "ニールズヤードレメディース": "entry110.html",
+    "Suicaのペンギン": "entry758.html",
+    "AKOMEYA TOKYO": "entry640.html"
   },
   link: ""
 };
