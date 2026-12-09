@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 20:08",
- "checked": "2026-12-09 20:08",
+ "updated": "2026-12-09 20:35",
+ "checked": "2026-12-09 20:35",
  "entries": [
   {
    "date": "2026-12-01",
@@ -11,6 +11,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry171.html"
+  },
+  {
+   "date": "2026-12-01",
+   "genres": [
+    "メンズ"
+   ],
+   "shop": "メンズ雑誌BITTER公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry51.html"
   },
   {
    "date": "2026-12-01",
@@ -3289,6 +3299,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "RIEDEL公式",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry50.html"
   },
   {
    "date": "2026-12-09",
