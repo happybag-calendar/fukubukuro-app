@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 11:31",
- "checked": "2026-12-09 11:33",
+ "updated": "2026-12-09 11:40",
+ "checked": "2026-12-09 11:40",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3329,6 +3329,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-09",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "Suicaのペンギン",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
     "食品"
    ],
    "shop": "オーガニックのビオセボン",
@@ -3441,16 +3453,6 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry262.html"
-  },
-  {
-   "date": "2026-12-09",
-   "genres": [
-    "雑貨"
-   ],
-   "shop": "JREモール公式Suicaのペンギン",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry758.html"
   },
   {
    "date": "2026-12-09",
