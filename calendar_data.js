@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 10:58",
- "checked": "2026-12-09 10:58",
+ "updated": "2026-12-09 11:12",
+ "checked": "2026-12-09 11:12",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3289,6 +3289,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-09",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ELECOM（エレコム）公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-09",
