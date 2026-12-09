@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-09 20:35",
- "checked": "2026-12-09 20:35",
+ "updated": "2026-12-09 21:08",
+ "checked": "2026-12-09 21:08",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3605,6 +3605,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "パクとモグ公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry879.html"
   },
   {
    "date": "2026-12-10",
