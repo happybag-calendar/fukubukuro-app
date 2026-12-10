@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 10:42",
- "checked": "2026-12-10 10:42",
+ "updated": "2026-12-10 10:57",
+ "checked": "2026-12-10 10:57",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3589,6 +3589,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "好日山荘公式通販",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry491.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "コスメ"
    ],
    "shop": "ドクターシーラボ公式",
@@ -4081,6 +4093,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry1028.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "食品"
+   ],
+   "shop": "パンの木村屋總本店",
+   "time": "12:00",
+   "tags": [],
+   "link": "https://kimuraya-net.jp/products/ksl000207"
   },
   {
    "date": "2026-12-19",
