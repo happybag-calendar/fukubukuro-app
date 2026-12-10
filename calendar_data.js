@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 16:56",
- "checked": "2026-12-10 16:56",
+ "updated": "2026-12-10 20:38",
+ "checked": "2026-12-10 20:38",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3589,6 +3589,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "子供服"
+   ],
+   "shop": "OJICO公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry506.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "スポーツ"
    ],
    "shop": "好日山荘公式通販",
@@ -3887,6 +3899,36 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry747.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "サンフレッチェ広島公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "ヴァンフォーレ甲府公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "千葉ロッテマリーンズ",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry242.html"
   },
   {
    "date": "2026-12-11",
