@@ -7,13 +7,16 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月10日",
-  text: "12月10日”0”のつく日楽天・YAHOO！\nAM1時頃から家族亭、12時にニールズヤードレメディース、Suicaのペンギン、\n15時にAKOMEYA TOKYOなどがあります。",
+  date: "12月11日",
+  text: "12月11日 10時にジェラートピケ、ACTUS、11時にタリーズコーヒー、\n12時にゼンリンMap Design GALLERY、18時にタカキュー、\n20時に平田牧場、21時にTOKYOlifeなどがあります。",
   links: {
-    "家族亭": "https://kazokutei.co.jp/pages/online-takeout-ordering",
-    "ニールズヤードレメディース": "entry110.html",
-    "Suicaのペンギン": "entry758.html",
-    "AKOMEYA TOKYO": "entry640.html"
+    "ジェラートピケ": "entry27.html",
+    "ACTUS": "entry210.html",
+    "タリーズコーヒー": "entry1072.html",
+    "ゼンリンMap Design GALLERY": "entry1076.html",
+    "タカキュー": "entry78.html",
+    "平田牧場": "entry789.html",
+    "TOKYOlife": "entry192.html"
   },
   link: ""
 };
