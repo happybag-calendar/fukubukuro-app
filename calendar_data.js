@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 15:48",
- "checked": "2026-12-10 15:48",
+ "updated": "2026-12-10 16:56",
+ "checked": "2026-12-10 16:56",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3667,6 +3667,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "その他"
+   ],
+   "shop": "ケルセン公式",
+   "time": "10:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "https://www.kersen.jp/hpgen/HPB/entries/395.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "レディース"
    ],
    "shop": "Re:EDIT（リエディ）",
@@ -3825,11 +3837,13 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
-    "スポーツ"
+    "予告"
    ],
    "shop": "横浜ベイスターズ",
    "time": "",
-   "tags": [],
+   "tags": [
+    "予告"
+   ],
    "link": "entry242.html"
   },
   {
@@ -4188,6 +4202,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry87.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "UNOVE（アノブ）公式楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1092.html"
   },
   {
    "date": "2026-12-19",
