@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 09:51",
- "checked": "2026-12-10 09:51",
+ "updated": "2026-12-10 10:32",
+ "checked": "2026-12-10 10:32",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3591,10 +3591,32 @@ window.CAL_DATA = {
    "genres": [
     "雑貨"
    ],
+   "shop": "Honeys（ハニーズ）公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry155.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "雑貨"
+   ],
    "shop": "パクとモグ公式通販",
    "time": "10:00",
    "tags": [],
    "link": "entry879.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ロッテ銀座コージーコーナー楽天市場店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry84.html"
   },
   {
    "date": "2026-12-10",
@@ -3617,16 +3639,6 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
-  },
-  {
-   "date": "2026-12-10",
-   "genres": [
-    "食品"
-   ],
-   "shop": "ロッテ銀座コージーコーナー楽天市場店",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry84.html"
   },
   {
    "date": "2026-12-10",
