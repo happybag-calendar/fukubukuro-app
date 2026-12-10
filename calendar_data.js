@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 10:32",
- "checked": "2026-12-10 10:32",
+ "updated": "2026-12-10 10:42",
+ "checked": "2026-12-10 10:42",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3585,6 +3585,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ドクターシーラボ公式",
+   "time": "8:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry98.html"
   },
   {
    "date": "2026-12-10",
