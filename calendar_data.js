@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 11:27",
- "checked": "2026-12-11 11:27",
+ "updated": "2026-12-11 11:39",
+ "checked": "2026-12-11 11:39",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3859,6 +3859,19 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry27.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "総合"
+   ],
+   "shop": "藤巻百貨店公式",
+   "time": "10:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry142.html"
   },
   {
    "date": "2026-12-11",
