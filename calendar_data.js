@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 19:46",
- "checked": "2026-12-11 19:46",
+ "updated": "2026-12-11 19:55",
+ "checked": "2026-12-11 19:55",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3859,6 +3859,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry27.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "アクシーズファム公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry680.html"
   },
   {
    "date": "2026-12-11",
