@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 10:39",
- "checked": "2026-12-11 10:39",
+ "updated": "2026-12-11 11:27",
+ "checked": "2026-12-11 11:27",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3863,6 +3863,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "家電"
+   ],
+   "shop": "EENOUR（イーノウ）公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1094.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "日用品"
    ],
    "shop": "HIPPOPOTAMUS公式",
@@ -4065,6 +4077,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "予告"
+   ],
+   "shop": "あられお煎餅のもち吉",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry603.html"
   },
   {
    "date": "2026-12-12",
@@ -4492,6 +4516,17 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry154.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "食品",
+    "激アツ"
+   ],
+   "shop": "あられお煎餅のもち吉",
+   "time": "21:00",
+   "tags": [],
+   "link": "entry603.html"
   },
   {
    "date": "2026-12-28",
