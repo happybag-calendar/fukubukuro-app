@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-10 20:38",
- "checked": "2026-12-10 20:38",
+ "updated": "2026-12-11 09:02",
+ "checked": "2026-12-11 09:02",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3827,16 +3827,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-10",
-   "genres": [
     "予告"
    ],
    "shop": "orobianco公式",
@@ -4009,6 +3999,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry589.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
   },
   {
    "date": "2026-12-11",
@@ -4254,6 +4254,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1092.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "伊勢志摩の真珠専門店 IsowaPearl",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1093.html"
   },
   {
    "date": "2026-12-19",
