@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 15:21",
- "checked": "2026-12-11 15:21",
+ "updated": "2026-12-11 19:21",
+ "checked": "2026-12-11 19:21",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3890,6 +3890,16 @@ window.CAL_DATA = {
    "genres": [
     "家電"
    ],
+   "shop": "カメラのキタムラ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "家電"
+   ],
    "shop": "EENOUR（イーノウ）公式",
    "time": "10:00",
    "tags": [
@@ -4088,12 +4098,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "スーツ"
+   ],
+   "shop": "P.S FA公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry78.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "ファッション"
    ],
    "shop": "Mac-House楽天市場店",
    "time": "12:00",
    "tags": [],
    "link": "entry589.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "総合"
+   ],
+   "shop": "ANAショッピング",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry162.html"
   },
   {
    "date": "2026-12-11",
@@ -4124,6 +4154,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "予告"
+   ],
+   "shop": "BASILUR TEA JAPAN",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry944.html"
   },
   {
    "date": "2026-12-11",
@@ -4164,6 +4206,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-12",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "キン肉マン公式オンラインストア KIN29.COM",
+   "time": "0:00",
+   "tags": [],
+   "link": "https://store.kin29.com/products/kmc2719001"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
     "スポーツ"
    ],
    "shop": "横浜ベイスターズ",
@@ -4178,6 +4230,16 @@ window.CAL_DATA = {
    ],
    "shop": "ノーザンホースパーク",
    "time": "10:00",
+   "tags": [],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "施設"
+   ],
+   "shop": "おしかホエールランド",
+   "time": "12:00",
    "tags": [],
    "link": "entry1011.html"
   },
@@ -4210,6 +4272,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "下着"
+   ],
+   "shop": "Risa Magli公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry835.html"
   },
   {
    "date": "2026-12-14",
@@ -4270,6 +4342,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "BASILUR TEA JAPAN",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry944.html"
   },
   {
    "date": "2026-12-15",
@@ -4426,6 +4508,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1092.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "スキンフード公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry421.html"
   },
   {
    "date": "2026-12-19",
@@ -4671,6 +4763,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "BASILUR TEA JAPAN",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry944.html"
   },
   {
    "date": "2027-01-01",
