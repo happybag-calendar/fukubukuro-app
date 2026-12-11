@@ -7,16 +7,15 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月11日",
-  text: "12月11日 10時にジェラートピケ、ACTUS、11時にタリーズコーヒー、\n12時にゼンリンMap Design GALLERY、18時にタカキュー、\n20時に平田牧場、21時にTOKYOlifeなどがあります。",
+  date: "12月12日",
+  text: "12月12日 0時にキン肉マン公式オンラインストア、\n10時にノーザンホースパーク、東京ステーションホテル、\n11時に横浜ベイスターズ、アルプスの少女ハイジ公式、\n12時におしかホエールランドなどがあります。",
   links: {
-    "ジェラートピケ": "entry27.html",
-    "ACTUS": "entry210.html",
-    "タリーズコーヒー": "entry1072.html",
-    "ゼンリンMap Design GALLERY": "entry1076.html",
-    "タカキュー": "entry78.html",
-    "平田牧場": "entry789.html",
-    "TOKYOlife": "entry192.html"
+    "キン肉マン公式オンラインストア": "https://store.kin29.com/products/kmc2719001",
+    "ノーザンホースパーク": "entry1011.html",
+    "東京ステーションホテル": "entry1011.html",
+    "横浜ベイスターズ": "entry242.html",
+    "アルプスの少女ハイジ公式": "https://heidi-club.jp/?pid=195047276",
+    "おしかホエールランド": "entry1011.html"
   },
   link: ""
 };
