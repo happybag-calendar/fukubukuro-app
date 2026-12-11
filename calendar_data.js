@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 09:02",
- "checked": "2026-12-11 09:02",
+ "updated": "2026-12-11 10:39",
+ "checked": "2026-12-11 10:39",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3863,6 +3863,42 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "日用品"
+   ],
+   "shop": "HIPPOPOTAMUS公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry765.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "Honeys（ハニーズ）公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry155.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "食品"
+   ],
+   "shop": "セルフィユ軽井沢",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry868.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "ファッション"
    ],
    "shop": "ジェラートピケ",
@@ -3999,6 +4035,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry589.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-11",
