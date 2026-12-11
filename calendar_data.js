@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 11:39",
- "checked": "2026-12-11 11:39",
+ "updated": "2026-12-11 15:21",
+ "checked": "2026-12-11 15:21",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3863,6 +3863,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "チャムス公式通販",
+   "time": "15:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry740.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "総合"
    ],
    "shop": "藤巻百貨店公式",
@@ -3888,10 +3900,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "日用品"
    ],
    "shop": "HIPPOPOTAMUS公式",
-   "time": "",
+   "time": "10:00",
    "tags": [
     "速報"
    ],
@@ -4054,6 +4078,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "レディース"
+   ],
+   "shop": "イーザッカマニア公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry353.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "ファッション"
    ],
    "shop": "Mac-House楽天市場店",
@@ -4096,12 +4130,36 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "卓球メーカーJuic",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1055.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "予告"
+   ],
    "shop": "あられお煎餅のもち吉",
    "time": "",
    "tags": [
     "予告"
    ],
    "link": "entry603.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "予告"
+   ],
+   "shop": "Cath Kidston",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry657.html"
   },
   {
    "date": "2026-12-12",
@@ -4172,6 +4230,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry949.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "卓球メーカーJuic",
+   "time": "",
+   "tags": [],
+   "link": "entry1055.html"
   },
   {
    "date": "2026-12-14",
@@ -4300,6 +4368,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "Cath Kidston",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry657.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "総合"
    ],
    "shop": "大型スーパーチェーンアピタ・ピアゴ",
@@ -4316,6 +4394,17 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://kimuraya-net.jp/products/ksl000207"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "ファーストキッチン",
+   "time": "10:00",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2026-12-18",
@@ -4562,6 +4651,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "藤巻百貨店公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry142.html"
   },
   {
    "date": "2027-01-01",
