@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-11 22:58",
- "checked": "2026-12-11 23:57",
+ "updated": "2026-12-12 16:39",
+ "checked": "2026-12-12 16:39",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3875,6 +3875,30 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
+   "shop": "WORLDオンラインストア",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry130.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "食品"
+   ],
+   "shop": "紀ノ国屋公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry720.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "ファッション"
+   ],
    "shop": "TOKYOlife",
    "time": "21:00",
    "tags": [],
@@ -4182,16 +4206,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-11",
-   "genres": [
     "店舗"
    ],
    "shop": "マクドナルドハッピーセット",
@@ -4246,6 +4260,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry657.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-12",
@@ -4330,12 +4356,46 @@ window.CAL_DATA = {
   {
    "date": "2026-12-12",
    "genres": [
-    "ノベルティ気分は福袋"
+    "ノベルティ"
    ],
    "shop": "カステルバジャック",
    "time": "",
    "tags": [],
    "link": "entry940.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "予告"
+   ],
+   "shop": "Foxfire本店",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1096.html"
+  },
+  {
+   "date": "2026-12-12",
+   "genres": [
+    "予告"
+   ],
+   "shop": "HIS　初夢",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry208.html"
   },
   {
    "date": "2026-12-13",
@@ -4346,6 +4406,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-13",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "オンラインパルコ",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry179.html"
   },
   {
    "date": "2026-12-14",
@@ -4430,6 +4500,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "Foxfire本店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry1096.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "子供服"
    ],
    "shop": "アカチャンホンポ公式",
@@ -4500,6 +4580,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "旅行"
+   ],
+   "shop": "HIS　初夢",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry208.html"
   },
   {
    "date": "2026-12-17",
