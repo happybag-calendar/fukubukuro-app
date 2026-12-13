@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-13 18:16",
- "checked": "2026-12-13 18:16",
+ "updated": "2026-12-13 22:18",
+ "checked": "2026-12-13 22:18",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4472,6 +4472,18 @@ window.CAL_DATA = {
    "link": "entry633.html"
   },
   {
+   "date": "2026-12-13",
+   "genres": [
+    "予告"
+   ],
+   "shop": "THE BAGMANIA公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry854.html"
+  },
+  {
    "date": "2026-12-14",
    "genres": [
     "食品"
@@ -4540,6 +4552,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry607.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "THE BAGMANIA公式",
+   "time": "",
+   "tags": [],
+   "link": "entry854.html"
   },
   {
    "date": "2026-12-15",
