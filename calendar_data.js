@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-13 08:28",
- "checked": "2026-12-13 08:59",
+ "updated": "2026-12-13 18:16",
+ "checked": "2026-12-13 18:16",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4166,6 +4166,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-11",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "大丸松坂屋DEPACO",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry762.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
     "ファッション"
    ],
    "shop": "Mac-House楽天市場店",
@@ -4386,6 +4396,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-13",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "アクセサリのABISTE",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry338.html"
   },
   {
    "date": "2026-12-13",
@@ -4625,6 +4647,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "大丸松坂屋DEPACO",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry762.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
     "元金担保型",
     "店舗"
    ],
@@ -4724,6 +4756,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry87.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "卓球の福袋（ひら卓屋）",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1055.html"
   },
   {
    "date": "2026-12-19",
@@ -4926,6 +4968,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://azusacoffee.food-kr.com/"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "大丸松坂屋DEPACO",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry762.html"
   },
   {
    "date": "2026-12-26",
