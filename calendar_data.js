@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-14 14:00",
- "checked": "2026-12-14 14:00",
+ "updated": "2026-12-14 18:01",
+ "checked": "2026-12-14 18:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4466,6 +4466,30 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "食品"
+   ],
+   "shop": "アマノフーズの福袋一覧",
+   "time": "13:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry593.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ヴェレダ公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry738.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "ファッション"
    ],
    "shop": "WOWOW公式百貨店",
@@ -4493,6 +4517,16 @@ window.CAL_DATA = {
     "下着"
    ],
    "shop": "Risa Magli公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry835.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ワールド公式",
    "time": "12:00",
    "tags": [],
    "link": "entry835.html"
@@ -4620,6 +4654,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry802.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "予告"
+   ],
+   "shop": "バイオダンス（Biodance）",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1098.html"
   },
   {
    "date": "2026-12-14",
@@ -4917,6 +4963,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-19",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "バイオダンス楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1098.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
     "スポーツ"
    ],
    "shop": "卓球の福袋（ひら卓屋）",
@@ -5028,6 +5084,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry811.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ホーユーヘアケア",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1037.html"
   },
   {
    "date": "2026-12-23",
@@ -5303,6 +5369,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "#4"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "施設"
+   ],
+   "shop": "南知多ビーチランド公式",
+   "time": "10:00",
+   "tags": [
+    "先着"
+   ],
+   "link": "entry1011.html"
   },
   {
    "date": "2027-01-02",
