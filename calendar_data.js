@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-13 22:18",
- "checked": "2026-12-13 22:18",
+ "updated": "2026-12-14 09:33",
+ "checked": "2026-12-14 09:33",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4454,26 +4454,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-13",
    "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-13",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-13",
-   "genres": [
     "予告"
    ],
    "shop": "THE BAGMANIA公式",
@@ -4488,10 +4468,12 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
-   "shop": "ありあけの横濱ハーバー公式",
+   "shop": "グリーンカルチャー公式",
    "time": "11:00",
-   "tags": [],
-   "link": "entry662.html"
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1097.html"
   },
   {
    "date": "2026-12-14",
@@ -4502,6 +4484,36 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry835.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "PC"
+   ],
+   "shop": "ARグラスのXREAL",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "卓球メーカーJuic",
+   "time": "",
+   "tags": [],
+   "link": "entry1055.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ありあけの横濱ハーバー公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry662.html"
   },
   {
    "date": "2026-12-14",
@@ -4526,12 +4538,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
-    "スポーツ"
+    "飲料"
    ],
-   "shop": "卓球メーカーJuic",
-   "time": "",
+   "shop": "日東紅茶公式",
+   "time": "12:00",
    "tags": [],
-   "link": "entry1055.html"
+   "link": "entry607.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-14",
@@ -4546,12 +4568,14 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
-    "飲料"
+    "予告"
    ],
-   "shop": "日東紅茶公式",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry607.html"
+   "shop": "マクドナルド",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry674.html"
   },
   {
    "date": "2026-12-15",
@@ -4718,6 +4742,18 @@ window.CAL_DATA = {
    "link": "entry483.html"
   },
   {
+   "date": "2026-12-17",
+   "genres": [
+    "その他"
+   ],
+   "shop": "マクドナルド",
+   "time": "14:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry674.html"
+  },
+  {
    "date": "2026-12-18",
    "genres": [
     "スポーツ"
@@ -4746,6 +4782,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry1028.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "食品"
+   ],
+   "shop": "成城石井公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry377.html"
   },
   {
    "date": "2026-12-18",
