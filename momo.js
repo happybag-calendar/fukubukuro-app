@@ -7,15 +7,12 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月14日",
-  text: "12月14日 0時にタカナシミルク、\n11時にありあけのハーバー、\n12時に日東紅茶、orobianco、\n下着のRisa Magliなどがあります。\n店舗では、デニーズの福袋予約が開始！",
+  date: "12月15日",
+  text: "15日 10時にはま寿司のアプリ申し込み、\n12時にSuicaのペンギンとFoxfire公式、\n21時にTHE BAGMANIA公式などがあります",
   links: {
-    "タカナシミルク": "entry949.html",
-    "ありあけのハーバー": "entry662.html",
-    "日東紅茶": "entry607.html",
-    "orobianco": "entry473.html",
-    "Risa Magli": "entry835.html",
-    "デニーズ": "entry885.html"
+    "Suicaのペンギン": "entry758.html",
+    "Foxfire": "entry1096.html",
+    "THE BAGMANIA": "entry854.html"
   },
   link: ""
 };
