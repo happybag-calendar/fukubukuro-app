@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-14 18:01",
- "checked": "2026-12-14 18:01",
+ "updated": "2026-12-15 01:20",
+ "checked": "2026-12-15 01:20",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4502,6 +4502,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "食品"
    ],
    "shop": "グリーンカルチャー公式",
@@ -4596,6 +4608,18 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry836.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "食品"
+   ],
    "shop": "ハーゲンダッツのタカナシミルク",
    "time": "0:00",
    "tags": [],
@@ -4680,12 +4704,36 @@ window.CAL_DATA = {
    "link": "entry674.html"
   },
   {
+   "date": "2026-12-14",
+   "genres": [
+    "予告"
+   ],
+   "shop": "WEGO公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry99.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "予告"
+   ],
+   "shop": "しまむら",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry650.html"
+  },
+  {
    "date": "2026-12-15",
    "genres": [
     "ファッション"
    ],
    "shop": "THE BAGMANIA公式",
-   "time": "",
+   "time": "21:00",
    "tags": [],
    "link": "entry854.html"
   },
@@ -4781,6 +4829,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry168.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "しまむらグループ",
+   "time": "15:00",
+   "tags": [],
+   "link": "entry650.html"
   },
   {
    "date": "2026-12-16",
@@ -4897,6 +4955,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry657.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "家電"
+   ],
+   "shop": "MUSIN公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-18",
@@ -5191,6 +5259,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://azusacoffee.food-kr.com/"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "WEGO公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry99.html"
   },
   {
    "date": "2026-12-26",
