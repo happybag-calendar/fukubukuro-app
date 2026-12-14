@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-14 11:28",
- "checked": "2026-12-14 11:28",
+ "updated": "2026-12-14 14:00",
+ "checked": "2026-12-14 14:00",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4642,6 +4642,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry854.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ステラおばさんのクッキー",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry501.html"
   },
   {
    "date": "2026-12-15",
