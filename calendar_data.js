@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-14 09:33",
- "checked": "2026-12-14 09:33",
+ "updated": "2026-12-14 11:28",
+ "checked": "2026-12-14 11:28",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4466,6 +4466,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "WOWOW公式百貨店",
+   "time": "11:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://dept.wowow.co.jp/collections/fukubukuro"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "食品"
    ],
    "shop": "グリーンカルチャー公式",
@@ -4528,6 +4540,26 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "総合"
+   ],
+   "shop": "LOHACO公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry327.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "アンドST公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry161.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "食品"
    ],
    "shop": "ハーゲンダッツのタカナシミルク",
@@ -4564,6 +4596,30 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry885.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "予告"
+   ],
+   "shop": "INTERMODE KAWABE",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry956.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
+    "予告"
+   ],
+   "shop": "シックスティーパーセント60％",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry802.html"
   },
   {
    "date": "2026-12-14",
@@ -4724,6 +4780,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
+    "雑貨",
+    "激戦"
+   ],
+   "shop": "INTERMODE KAWABE",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry956.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
     "食品"
    ],
    "shop": "Soup Stock Tokyo",
@@ -4802,6 +4871,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://kimuraya-net.jp/products/ksl000207"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "シックスティーパーセント60％",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry802.html"
   },
   {
    "date": "2026-12-18",
