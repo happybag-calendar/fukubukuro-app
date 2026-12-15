@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 11:59",
- "checked": "2026-12-15 11:59",
+ "updated": "2026-12-15 16:31",
+ "checked": "2026-12-15 16:31",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4658,6 +4658,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-14",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "フィスラー公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry788.html"
+  },
+  {
+   "date": "2026-12-14",
+   "genres": [
     "予告"
    ],
    "shop": "INTERMODE KAWABE",
@@ -4730,6 +4740,42 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "時計のTiCTAC 公式",
+   "time": "16:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry669.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "ミッフィーのmarcs STORE公式",
+   "time": "15:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry825.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "家電"
+   ],
+   "shop": "HUAWEI JAPAN",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry808.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "その他"
    ],
    "shop": "e☆イヤホン公式",
@@ -4767,6 +4813,36 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "大丸松坂屋公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry134.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "バレンタイン"
+   ],
+   "shop": "小田急百貨店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry17.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "バレンタイン"
+   ],
+   "shop": "西武・そごう公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry21.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "食品"
+   ],
    "shop": "ステラおばさんのクッキー",
    "time": "12:00",
    "tags": [],
@@ -4781,6 +4857,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "丸高衣料こどもの森",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry328.html"
   },
   {
    "date": "2026-12-15",
@@ -4905,6 +4991,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "予告"
+   ],
+   "shop": "キッドブルー公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry298.html"
   },
   {
    "date": "2026-12-16",
@@ -5227,6 +5325,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://www.kairikiya.co.jp/"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "下着",
+    "激アツ"
+   ],
+   "shop": "キッドブルー公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry298.html"
   },
   {
    "date": "2026-12-22",
