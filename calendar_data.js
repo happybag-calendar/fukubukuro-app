@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 17:54",
- "checked": "2026-12-15 17:54",
+ "updated": "2026-12-15 19:23",
+ "checked": "2026-12-15 19:23",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4742,12 +4742,10 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
-   "shop": "時計のTiCTAC 公式",
-   "time": "16:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry669.html"
+   "shop": "THE BAGMANIA公式",
+   "time": "21:00",
+   "tags": [],
+   "link": "entry854.html"
   },
   {
    "date": "2026-12-15",
@@ -4801,16 +4799,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
-    "ファッション"
-   ],
-   "shop": "THE BAGMANIA公式",
-   "time": "21:00",
-   "tags": [],
-   "link": "entry854.html"
-  },
-  {
-   "date": "2026-12-15",
-   "genres": [
     "食品"
    ],
    "shop": "大丸松坂屋公式",
@@ -4837,6 +4825,18 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry21.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "食品"
+   ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry836.html"
   },
   {
    "date": "2026-12-15",
@@ -4901,6 +4901,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "酒類"
+   ],
+   "shop": "酒くじ一覧",
+   "time": "19:00",
+   "tags": [],
+   "link": "entry715.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "レディース"
    ],
    "shop": "ウッディーハウス",
@@ -4927,6 +4937,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry356.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "時計のTiCTAC 公式",
+   "time": "16:00",
+   "tags": [],
+   "link": "entry669.html"
   },
   {
    "date": "2026-12-15",
@@ -4991,6 +5011,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "予告"
+   ],
+   "shop": "大人ファッションotona公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry351.html"
   },
   {
    "date": "2026-12-15",
@@ -5610,6 +5642,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "大人ファッションotona公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry351.html"
   },
   {
    "date": "2027-01-01",
