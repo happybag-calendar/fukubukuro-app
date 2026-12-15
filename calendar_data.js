@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 11:24",
- "checked": "2026-12-15 11:24",
+ "updated": "2026-12-15 11:59",
+ "checked": "2026-12-15 11:59",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4730,6 +4730,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "その他"
+   ],
+   "shop": "e☆イヤホン公式",
+   "time": "11:00",
+   "tags": [
+    "速報",
+    "抽選"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "食品"
    ],
    "shop": "牛丼の吉野家公式",
@@ -4778,6 +4791,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry614.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "ロス対策"
+   ],
+   "shop": "Kuradashi公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry763.html"
   },
   {
    "date": "2026-12-15",
