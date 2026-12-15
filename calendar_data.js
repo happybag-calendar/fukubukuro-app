@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 19:23",
- "checked": "2026-12-15 19:23",
+ "updated": "2026-12-15 21:18",
+ "checked": "2026-12-15 21:18",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5015,6 +5015,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "開催中"
+   ],
+   "shop": "貝印公式KAIストア本店",
+   "time": "",
+   "tags": [],
+   "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "予告"
    ],
    "shop": "大人ファッションotona公式",
@@ -5085,7 +5095,7 @@ window.CAL_DATA = {
     "ファッション"
    ],
    "shop": "しまむらグループ",
-   "time": "15:00",
+   "time": "12:00",
    "tags": [],
    "link": "entry650.html"
   },
@@ -5368,6 +5378,18 @@ window.CAL_DATA = {
    "link": "https://onlineshop.sunshinecity.jp/shopdetail/000000000577/"
   },
   {
+   "date": "2026-12-20",
+   "genres": [
+    "手芸"
+   ],
+   "shop": "サワダマルシェ公式",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry422.html"
+  },
+  {
    "date": "2026-12-21",
    "genres": [
     "メンズ"
@@ -5539,6 +5561,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://azusacoffee.food-kr.com/"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "手芸"
+   ],
+   "shop": "サワダマルシェ公式",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry422.html"
   },
   {
    "date": "2026-12-26",
