@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 10:21",
- "checked": "2026-12-15 10:21",
+ "updated": "2026-12-15 11:24",
+ "checked": "2026-12-15 11:24",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4730,14 +4730,14 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
-    "コスメ"
+    "食品"
    ],
-   "shop": "華密恋公式",
+   "shop": "牛丼の吉野家公式",
    "time": "10:00",
    "tags": [
     "速報"
    ],
-   "link": "entry1025.html"
+   "link": "entry737.html"
   },
   {
    "date": "2026-12-15",
@@ -4824,6 +4824,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "華密恋公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1025.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "ネイルの福袋一覧",
    "time": "12:00",
    "tags": [],
@@ -4872,6 +4882,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry31.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "PC"
+   ],
+   "shop": "サンワダイレクト公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry245.html"
   },
   {
    "date": "2026-12-16",
