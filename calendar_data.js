@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 01:20",
- "checked": "2026-12-15 07:26",
+ "updated": "2026-12-15 10:21",
+ "checked": "2026-12-15 10:21",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4730,6 +4730,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "華密恋公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1025.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "ファッション"
    ],
    "shop": "THE BAGMANIA公式",
@@ -4756,6 +4768,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ヘヴンジャパン公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry614.html"
   },
   {
    "date": "2026-12-15",
@@ -4810,6 +4832,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "その他"
    ],
    "shop": "はま寿司",
@@ -4818,6 +4850,28 @@ window.CAL_DATA = {
     "抽選"
    ],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アマノフーズの福袋一覧",
+   "time": "",
+   "tags": [],
+   "link": "entry593.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "松屋グループ",
+   "time": "",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry31.html"
   },
   {
    "date": "2026-12-16",
