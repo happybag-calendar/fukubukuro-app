@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-15 16:31",
- "checked": "2026-12-15 16:31",
+ "updated": "2026-12-15 17:54",
+ "checked": "2026-12-15 17:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4997,6 +4997,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "学校教材メーカーのトーヨー教材",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1099.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
+    "予告"
+   ],
    "shop": "キッドブルー公式",
    "time": "",
    "tags": [
@@ -5021,9 +5033,19 @@ window.CAL_DATA = {
     "注目"
    ],
    "shop": "旅行カバンのACE公式",
-   "time": "",
+   "time": "10:00",
    "tags": [],
    "link": "entry168.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "横浜F・マリノス",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2026-12-16",
@@ -5098,6 +5120,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry956.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ラーメンの一風堂",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry608.html"
   },
   {
    "date": "2026-12-17",
@@ -5222,6 +5254,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry87.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "学校教材メーカーのトーヨー教材",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1099.html"
   },
   {
    "date": "2026-12-19",
@@ -5469,6 +5511,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "食品"
+   ],
+   "shop": "京漬物の大安",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry843.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "ファッション"
    ],
    "shop": "WEGO公式",
@@ -5558,6 +5610,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "KISOCARE",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry812.html"
   },
   {
    "date": "2027-01-01",
