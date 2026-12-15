@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 01:44",
- "checked": "2026-12-16 01:44",
+ "updated": "2026-12-16 08:23",
+ "checked": "2026-12-16 08:23",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5041,6 +5041,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "ファンケル公式",
+   "time": "8:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry183.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
     "PC"
    ],
    "shop": "サンワダイレクト公式",
@@ -5084,16 +5096,6 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
-   "shop": "ファンケル公式",
-   "time": "9:00",
-   "tags": [],
-   "link": "entry183.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "コスメ"
-   ],
    "shop": "大丸松坂屋DEPACO",
    "time": "10:00",
    "tags": [],
@@ -5108,6 +5110,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry758.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-16",
