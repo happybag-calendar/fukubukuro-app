@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 21:30",
- "checked": "2026-12-16 21:30",
+ "updated": "2026-12-17 03:54",
+ "checked": "2026-12-17 03:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5215,26 +5215,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
-    "開催中"
-   ],
-   "shop": "アマノフーズの福袋一覧",
-   "time": "",
-   "tags": [],
-   "link": "entry593.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "貝印公式KAIストア本店",
-   "time": "",
-   "tags": [],
-   "link": "entry633.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
     "予告"
    ],
    "shop": "ヌーブラ公式",
@@ -5378,6 +5358,16 @@ window.CAL_DATA = {
     "抽選"
    ],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アマノフーズの福袋一覧",
+   "time": "",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2026-12-18",
