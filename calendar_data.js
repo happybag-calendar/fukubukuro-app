@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 17:01",
- "checked": "2026-12-16 17:01",
+ "updated": "2026-12-16 19:16",
+ "checked": "2026-12-16 19:16",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5263,6 +5263,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "アウトドアのMILLET公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry819.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
    "shop": "サッカーショップKAMO",
    "time": "",
    "tags": [
@@ -5292,6 +5304,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry956.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ドクターシーラ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry98.html"
   },
   {
    "date": "2026-12-17",
@@ -5338,6 +5360,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天 Lucky Bag Store",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "スポーツ",
     "激戦"
    ],
@@ -5355,6 +5387,26 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry242.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "清水エスパルス公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "コンサドーレサッポロ公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2026-12-18",
@@ -5471,12 +5523,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-19",
    "genres": [
+    "施設"
+   ],
+   "shop": "東京都美術館ミュージアムショップ",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
     "雑貨"
    ],
    "shop": "学校教材メーカーのトーヨー教材",
    "time": "20:00",
    "tags": [],
    "link": "entry1099.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "オージオ化粧品",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry109.html"
   },
   {
    "date": "2026-12-19",
@@ -5579,6 +5651,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry422.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "アウトドアのMILLET公式",
+   "time": "",
+   "tags": [],
+   "link": "entry819.html"
   },
   {
    "date": "2026-12-21",
