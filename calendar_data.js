@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 03:54",
- "checked": "2026-12-17 03:54",
+ "updated": "2026-12-17 08:19",
+ "checked": "2026-12-17 08:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5253,6 +5253,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "金沢浅田家公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry826.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
    "shop": "アウトドアのMILLET公式",
    "time": "",
    "tags": [
@@ -5277,12 +5289,37 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "ストッキングのAtsugi公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry850.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
    "shop": "サッカーショップKAMO",
    "time": "",
    "tags": [
     "予告"
    ],
    "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "総合"
+   ],
+   "shop": "AEON九州公式通販",
+   "time": "9:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry37.html"
   },
   {
    "date": "2026-12-17",
@@ -5350,6 +5387,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
     "その他"
    ],
    "shop": "マクドナルド",
@@ -5358,6 +5405,16 @@ window.CAL_DATA = {
     "抽選"
    ],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "サンワダイレクト公式",
+   "time": "",
+   "tags": [],
+   "link": "entry245.html"
   },
   {
    "date": "2026-12-17",
@@ -5651,6 +5708,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://onlineshop.sunshinecity.jp/shopdetail/000000000577/"
+  },
+  {
+   "date": "2026-12-20",
+   "genres": [
+    "食品"
+   ],
+   "shop": "金沢浅田家公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry826.html"
   },
   {
    "date": "2026-12-20",
@@ -6009,6 +6076,16 @@ window.CAL_DATA = {
    "genres": [
     "レディース"
    ],
+   "shop": "ストッキングのAtsugi公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry850.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
    "shop": "Re:EDIT（リエディ）",
    "time": "0:00",
    "tags": [],
@@ -6178,7 +6255,7 @@ window.CAL_DATA = {
     "食品"
    ],
    "shop": "アマノフーズ公式",
-   "time": "12:00",
+   "time": "13:00",
    "tags": [],
    "link": "entry593.html"
   },
