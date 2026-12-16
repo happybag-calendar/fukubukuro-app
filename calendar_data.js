@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 15:57",
- "checked": "2026-12-16 15:57",
+ "updated": "2026-12-16 17:01",
+ "checked": "2026-12-16 17:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5041,22 +5041,12 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
-    "スポーツ"
+    "PC"
    ],
-   "shop": "横浜F・マリノス",
-   "time": "12:00",
+   "shop": "サンワダイレクト公式",
+   "time": "10:00",
    "tags": [],
-   "link": "entry241.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "しまむらグループ",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry650.html"
+   "link": "entry245.html"
   },
   {
    "date": "2026-12-16",
@@ -5073,12 +5063,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
-    "PC"
+    "スポーツ"
    ],
-   "shop": "サンワダイレクト公式",
-   "time": "10:00",
+   "shop": "横浜F・マリノス",
+   "time": "12:00",
    "tags": [],
-   "link": "entry245.html"
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "しまむらグループ",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry650.html"
   },
   {
    "date": "2026-12-16",
@@ -5251,6 +5251,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "森産業の森のきのこ倶楽部",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry958.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
    "shop": "サッカーショップKAMO",
    "time": "",
    "tags": [
@@ -5389,6 +5401,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "山崎製パン公式楽天市場店",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry928.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "食品"
+   ],
    "shop": "パンの木村屋總本店",
    "time": "12:00",
    "tags": [],
@@ -5475,6 +5497,26 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1055.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "長峰製茶",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1067.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "食品"
+   ],
+   "shop": "森産業の森のきのこ倶楽部",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry958.html"
   },
   {
    "date": "2026-12-19",
@@ -5593,6 +5635,18 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1033.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "食品"
+   ],
+   "shop": "Rakuten グルメ館",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry780.html"
   },
   {
    "date": "2026-12-23",
