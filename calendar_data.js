@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 19:16",
- "checked": "2026-12-16 19:16",
+ "updated": "2026-12-16 21:30",
+ "checked": "2026-12-16 21:30",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5138,6 +5138,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
+    "子供服"
+   ],
+   "shop": "にんじゃがキッズ",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry515.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
     "ファッション"
    ],
    "shop": "マルイ公式通販",
@@ -5269,6 +5279,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry819.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
+   "shop": "寝具のテンピュール公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry822.html"
   },
   {
    "date": "2026-12-16",
@@ -5774,6 +5796,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "食品"
+   ],
+   "shop": "水郷の鳥屋さん",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry917.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "元金担保型"
    ],
    "shop": "すき家",
@@ -5802,6 +5834,16 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1063.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "寝具"
+   ],
+   "shop": "テンピュール公式",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry822.html"
   },
   {
    "date": "2026-12-25",
@@ -5971,6 +6013,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "Re:EDIT（リエディ）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry362.html"
   },
   {
    "date": "2027-01-01",
