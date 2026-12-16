@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 10:28",
- "checked": "2026-12-16 10:28",
+ "updated": "2026-12-16 15:57",
+ "checked": "2026-12-16 15:57",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5041,38 +5041,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "横浜F・マリノス",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
     "ファッション"
    ],
-   "shop": "マルイ公式通販",
-   "time": "10:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry83.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "総合"
-   ],
-   "shop": "三井ショッピングパーク＆モール",
-   "time": "10:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry456.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "コスメ"
-   ],
-   "shop": "NAILS INC公式",
-   "time": "10:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry141.html"
+   "shop": "しまむらグループ",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry650.html"
   },
   {
    "date": "2026-12-16",
@@ -5110,26 +5094,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-16",
    "genres": [
-    "スポーツ"
-   ],
-   "shop": "横浜F・マリノス",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry241.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "しまむらグループ",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry650.html"
-  },
-  {
-   "date": "2026-12-16",
-   "genres": [
     "飲料"
    ],
    "shop": "ブルーボトルコーヒー公式",
@@ -5148,6 +5112,64 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry762.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "卓球の福袋",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry1055.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ビックカメラ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "総合"
+   ],
+   "shop": "三井ショッピングパーク＆モール",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry456.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "NAILS INC公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry141.html"
   },
   {
    "date": "2026-12-16",
@@ -5199,6 +5221,42 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry633.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ヌーブラ公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1100.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
+   "shop": "snowpeakアパレル",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry748.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "予告"
+   ],
+   "shop": "サッカーショップKAMO",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry203.html"
   },
   {
    "date": "2026-12-17",
@@ -5268,6 +5326,17 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "スポーツ",
+    "激戦"
+   ],
+   "shop": "サッカーショップKAMO",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "スポーツ"
    ],
    "shop": "東北楽天イーグルス公式",
@@ -5324,6 +5393,26 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://kimuraya-net.jp/products/ksl000207"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ヌーブラ公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1100.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "snowpeakアパレル",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry748.html"
   },
   {
    "date": "2026-12-18",
@@ -5535,6 +5624,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "食品"
+   ],
+   "shop": "うなぎ屋かわすい公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1004.html"
   },
   {
    "date": "2026-12-24",
@@ -5786,6 +5885,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1080.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "ベイビースキンソープ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry823.html"
   },
   {
    "date": "2027-01-01",
