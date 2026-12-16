@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-16 08:23",
- "checked": "2026-12-16 08:23",
+ "updated": "2026-12-16 10:08",
+ "checked": "2026-12-16 10:08",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5043,6 +5043,18 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "NAILS INC公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry141.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "ファンケル公式",
    "time": "8:00",
    "tags": [
@@ -5090,6 +5102,18 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry650.html"
+  },
+  {
+   "date": "2026-12-16",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "ブルーボトルコーヒー公式",
+   "time": "9:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry982.html"
   },
   {
    "date": "2026-12-16",
