@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 08:19",
- "checked": "2026-12-17 08:19",
+ "updated": "2026-12-17 08:42",
+ "checked": "2026-12-17 08:42",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5566,6 +5566,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry802.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "アウトドアのGLAGH公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry746.html"
   },
   {
    "date": "2026-12-18",
