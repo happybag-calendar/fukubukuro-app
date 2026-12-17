@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 15:12",
- "checked": "2026-12-17 15:12",
+ "updated": "2026-12-17 16:13",
+ "checked": "2026-12-17 16:13",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5622,10 +5622,30 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "カファレル公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry672.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "食品"
+   ],
    "shop": "パンの木村屋總本店",
    "time": "12:00",
    "tags": [],
    "link": "https://kimuraya-net.jp/products/ksl000207"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "コーヒー豆・粉・ドリップバッグ福袋",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1039.html"
   },
   {
    "date": "2026-12-18",
@@ -5646,6 +5666,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry748.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ブラデリスニューヨーク",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry529.html"
   },
   {
    "date": "2026-12-18",
@@ -5752,6 +5782,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-19",
    "genres": [
+    "飲料"
+   ],
+   "shop": "コーヒー豆・粉・ドリップバッグ福袋",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1039.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
     "食品"
    ],
    "shop": "森産業の森のきのこ倶楽部",
@@ -5778,6 +5818,18 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1092.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ハホニコ公式",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry888.html"
   },
   {
    "date": "2026-12-19",
