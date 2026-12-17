@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 11:27",
- "checked": "2026-12-17 11:27",
+ "updated": "2026-12-17 14:12",
+ "checked": "2026-12-17 14:12",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5307,6 +5307,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "靴下屋公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry247.html"
   },
   {
    "date": "2026-12-17",
