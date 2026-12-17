@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 23:19",
- "checked": "2026-12-18 04:42",
+ "updated": "2026-12-18 07:58",
+ "checked": "2026-12-18 07:58",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5527,26 +5527,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
-    "開催中"
-   ],
-   "shop": "アットコスメ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry312.html"
-  },
-  {
-   "date": "2026-12-17",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "サンワダイレクト公式",
-   "time": "",
-   "tags": [],
-   "link": "entry245.html"
-  },
-  {
-   "date": "2026-12-17",
-   "genres": [
     "予告"
    ],
    "shop": "アユーラ公式通販",
@@ -5595,12 +5575,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "モロッカンオイル公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry820.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "Cath Kidston",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry657.html"
   },
   {
    "date": "2026-12-18",
@@ -5668,16 +5668,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
-    "雑貨"
-   ],
-   "shop": "Cath Kidston",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry657.html"
-  },
-  {
-   "date": "2026-12-18",
-   "genres": [
     "家電"
    ],
    "shop": "MUSIN公式",
@@ -5714,6 +5704,18 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry818.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "食品"
+   ],
+   "shop": "笹かまぼこの鐘崎公式",
+   "time": "9:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "#4"
   },
   {
    "date": "2026-12-18",
@@ -5800,16 +5802,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
-    "コスメ"
-   ],
-   "shop": "モロッカンオイル公式",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry820.html"
-  },
-  {
-   "date": "2026-12-18",
-   "genres": [
     "ファッション"
    ],
    "shop": "snowpeakアパレル",
@@ -5850,6 +5842,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "元金担保型",
     "店舗"
    ],
@@ -5868,6 +5870,36 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry87.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "湖池屋ポテト公式",
+   "time": "",
+   "tags": [],
+   "link": "entry769.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アットコスメ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry312.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "サンワダイレクト公式",
+   "time": "",
+   "tags": [],
+   "link": "entry245.html"
   },
   {
    "date": "2026-12-19",
