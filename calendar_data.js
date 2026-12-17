@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 08:42",
- "checked": "2026-12-17 08:42",
+ "updated": "2026-12-17 09:54",
+ "checked": "2026-12-17 09:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5427,6 +5427,18 @@ window.CAL_DATA = {
    "link": "entry593.html"
   },
   {
+   "date": "2026-12-17",
+   "genres": [
+    "予告"
+   ],
+   "shop": "アンダーアーマー公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry425.html"
+  },
+  {
    "date": "2026-12-18",
    "genres": [
     "ファッション"
@@ -6060,6 +6072,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "アンダーアーマー公式",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry425.html"
   },
   {
    "date": "2027-01-01",
