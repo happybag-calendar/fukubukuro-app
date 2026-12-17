@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 16:13",
- "checked": "2026-12-17 16:13",
+ "updated": "2026-12-17 17:07",
+ "checked": "2026-12-17 17:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5321,6 +5321,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "ノリタケ公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry756.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
     "食品"
    ],
    "shop": "湖池屋ポテト公式",
@@ -5497,6 +5509,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "アユーラ公式通販",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1101.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "予告"
+   ],
    "shop": "牛角焼肉食堂",
    "time": "",
    "tags": [
@@ -5656,6 +5680,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1100.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "モロッカンオイル公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry820.html"
   },
   {
    "date": "2026-12-18",
@@ -6063,6 +6097,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry1059.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "アユーラ公式通販",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry1101.html"
   },
   {
    "date": "2026-12-25",
