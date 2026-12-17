@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 14:12",
- "checked": "2026-12-17 14:12",
+ "updated": "2026-12-17 15:12",
+ "checked": "2026-12-17 15:12",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4740,6 +4740,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "アットコスメ公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry312.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "ファッション"
    ],
    "shop": "THE BAGMANIA公式",
@@ -5311,6 +5321,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
+    "食品"
+   ],
+   "shop": "湖池屋ポテト公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry769.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
     "ファッション"
    ],
    "shop": "靴下屋公式",
@@ -5439,6 +5461,16 @@ window.CAL_DATA = {
     "抽選"
    ],
    "link": "entry674.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アットコスメ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry312.html"
   },
   {
    "date": "2026-12-17",
