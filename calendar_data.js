@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-17 09:54",
- "checked": "2026-12-17 09:54",
+ "updated": "2026-12-17 11:27",
+ "checked": "2026-12-17 11:27",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5311,6 +5311,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-17",
    "genres": [
+    "家電"
+   ],
+   "shop": "UGREEN公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
     "総合"
    ],
    "shop": "AEON九州公式通販",
@@ -5343,6 +5355,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry956.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-17",
@@ -5425,6 +5447,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry593.html"
+  },
+  {
+   "date": "2026-12-17",
+   "genres": [
+    "予告"
+   ],
+   "shop": "牛角焼肉食堂",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry875.html"
   },
   {
    "date": "2026-12-17",
@@ -6041,6 +6075,16 @@ window.CAL_DATA = {
    "link": "entry154.html"
   },
   {
+   "date": "2026-12-26",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "Disney HARVEST MARKET",
+   "time": "",
+   "tags": [],
+   "link": "#4"
+  },
+  {
    "date": "2026-12-28",
    "genres": [
     "食品",
@@ -6072,6 +6116,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "元金担保型"
+   ],
+   "shop": "牛角焼肉食堂",
+   "time": "",
+   "tags": [],
+   "link": "entry875.html"
   },
   {
    "date": "2027-01-01",
@@ -6112,6 +6166,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry850.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "PC"
+   ],
+   "shop": "ASUS公式ストア",
+   "time": "",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-01",
