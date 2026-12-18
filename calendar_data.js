@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 07:58",
- "checked": "2026-12-18 08:35",
+ "updated": "2026-12-18 10:06",
+ "checked": "2026-12-18 10:06",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5575,6 +5575,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "MARY QUANT",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry988.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "コスメ"
    ],
    "shop": "モロッカンオイル公式",
@@ -5900,6 +5912,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry245.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "予告"
+   ],
+   "shop": "築地銀だこ",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry937.html"
   },
   {
    "date": "2026-12-19",
@@ -6594,6 +6618,17 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry967.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "築地銀だこ",
+   "time": "",
+   "tags": [],
+   "link": "entry937.html"
   },
   {
    "date": "2027-01-01",
