@@ -7,16 +7,13 @@
    title を変えると、コーナーの名前も変えられます。 */
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
-  date: "12月18日",
-  text: "0時にヌーブラ公式、モロッカンオイル、\n9時に月桂冠、\n10時にCath Kidston、\n12時にサッカーショップKAMOを始め、Jリーグチームやプロ野球チームの福袋も開始されます",
+  date: "12月19日",
+  text: "9時にエノテカ、\n12時にサンシャイン水族館、\n18時に東京都美術館ミュージアムショップや伊勢志摩の真珠専門店 IsowaPearlがあります。\n楽天の感謝祭が20時から始まります",
   links: {
-    "ヌーブラ公式": "entry1100.html",
-    "モロッカンオイル": "entry820.html",
-    "月桂冠": "entry1057.html",
-    "Cath Kidston": "entry657.html",
-    "サッカーショップKAMO": "entry203.html",
-    "Jリーグチーム": "entry241.html",
-    "プロ野球チーム": "entry242.html"
+    "エノテカ": "entry188.html",
+    "サンシャイン水族館": "https://onlineshop.sunshinecity.jp/shopdetail/000000000577/",
+    "東京都美術館ミュージアムショップ": "entry1011.html",
+    "伊勢志摩の真珠専門店 IsowaPearl": "entry1093.html"
   },
   link: ""
 };
