@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 20:14",
- "checked": "2026-12-18 20:14",
+ "updated": "2026-12-18 21:10",
+ "checked": "2026-12-18 21:10",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6108,6 +6108,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-19",
    "genres": [
+    "飲料"
+   ],
+   "shop": "ティーライフ公式楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry279.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
     "食品"
    ],
    "shop": "森産業の森のきのこ倶楽部",
@@ -6134,6 +6144,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry1092.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "マキアレイベル楽天市場店",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry1103.html"
   },
   {
    "date": "2026-12-19",
@@ -6196,6 +6216,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry826.html"
+  },
+  {
+   "date": "2026-12-20",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "高須クリニックジュランツ楽天市場店",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry335.html"
   },
   {
    "date": "2026-12-20",
