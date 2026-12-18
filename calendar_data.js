@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 17:21",
- "checked": "2026-12-18 17:21",
+ "updated": "2026-12-18 18:04",
+ "checked": "2026-12-18 18:04",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5575,6 +5575,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "ハウスオブローゼ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry531.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "レディース"
    ],
    "shop": "イーザッカマニア",
@@ -5960,6 +5972,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "ブラデリスニューヨーク",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry529.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "予告"
+   ],
    "shop": "築地銀だこ",
    "time": "",
    "tags": [
@@ -6098,6 +6122,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry421.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "手芸"
+   ],
+   "shop": "手芸の店ギンガム",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry939.html"
   },
   {
    "date": "2026-12-19",
@@ -6654,6 +6688,27 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "下着",
+    "注目"
+   ],
+   "shop": "ブラデリスニューヨーク",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry529.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "イベリコ屋公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry736.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "食品"
    ],
    "shop": "海鮮甲羅組",
@@ -6670,6 +6725,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry823.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "手芸"
+   ],
+   "shop": "手芸の店ギンガム",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry939.html"
   },
   {
    "date": "2027-01-01",
