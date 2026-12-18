@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 14:11",
- "checked": "2026-12-18 14:11",
+ "updated": "2026-12-18 17:21",
+ "checked": "2026-12-18 17:21",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5575,6 +5575,28 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "レディース"
+   ],
+   "shop": "イーザッカマニア",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry353.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "Pierrot",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry133.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "ファッション"
    ],
    "shop": "MARY QUANT",
@@ -5706,6 +5728,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry377.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "ル・クルーゼ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry332.html"
   },
   {
    "date": "2026-12-18",
@@ -6450,6 +6482,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "食品"
+   ],
+   "shop": "海鮮甲羅組",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1102.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "元金担保型",
     "店舗"
    ],
@@ -6608,6 +6650,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry895.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "海鮮甲羅組",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1102.html"
   },
   {
    "date": "2027-01-01",
