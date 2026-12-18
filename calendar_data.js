@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 18:04",
- "checked": "2026-12-18 18:04",
+ "updated": "2026-12-18 20:14",
+ "checked": "2026-12-18 20:14",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5575,6 +5575,28 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "NPB一般社団法人日本野球機構",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry242.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ハッシュパピー公式",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry172.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "コスメ"
    ],
    "shop": "ハウスオブローゼ公式",
@@ -5605,6 +5627,18 @@ window.CAL_DATA = {
    "time": "17:00",
    "tags": [],
    "link": "entry133.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-18",
@@ -6392,6 +6426,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "子供服"
+   ],
+   "shop": "BEBE公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry348.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "コスメ"
    ],
    "shop": "ネイルの福袋一覧",
@@ -6501,6 +6545,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "#4"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "ステーキのあさくま",
+   "time": "",
+   "tags": [],
+   "link": "https://www.asakuma.co.jp/"
   },
   {
    "date": "2026-12-28",
