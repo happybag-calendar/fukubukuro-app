@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-18 10:06",
- "checked": "2026-12-18 10:06",
+ "updated": "2026-12-18 14:11",
+ "checked": "2026-12-18 14:11",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5706,6 +5706,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry377.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
+    "ロス対策"
+   ],
+   "shop": "Kuradashi公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry763.html"
   },
   {
    "date": "2026-12-18",
