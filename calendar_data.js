@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-19 01:46",
- "checked": "2026-12-19 06:07",
+ "updated": "2026-12-19 09:26",
+ "checked": "2026-12-19 09:26",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5994,6 +5994,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry937.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "食品"
+   ],
+   "shop": "大浜スイーツアカデミー",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1018.html"
   },
   {
    "date": "2026-12-19",
