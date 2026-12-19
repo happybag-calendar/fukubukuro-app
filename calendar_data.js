@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-19 09:26",
- "checked": "2026-12-19 09:26",
+ "updated": "2026-12-19 11:45",
+ "checked": "2026-12-19 11:45",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4951,6 +4951,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-15",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "介護用品のナースリー公式",
+   "time": "",
+   "tags": [],
+   "link": "entry691.html"
+  },
+  {
+   "date": "2026-12-15",
+   "genres": [
     "子供服"
    ],
    "shop": "アカチャンホンポ公式",
@@ -5998,6 +6008,30 @@ window.CAL_DATA = {
   {
    "date": "2026-12-19",
    "genres": [
+    "家電"
+   ],
+   "shop": "ジョーシン電気公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "広島カープ（福屋百貨店）",
+   "time": "10:30",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry242.html"
+  },
+  {
+   "date": "2026-12-19",
+   "genres": [
     "食品"
    ],
    "shop": "大浜スイーツアカデミー",
@@ -6220,6 +6254,16 @@ window.CAL_DATA = {
    "link": "entry245.html"
   },
   {
+   "date": "2026-12-19",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "サッカーショップKAMO",
+   "time": "",
+   "tags": [],
+   "link": "entry203.html"
+  },
+  {
    "date": "2026-12-20",
    "genres": [
     "食品"
@@ -6409,6 +6453,18 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry1085.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "PC"
+   ],
+   "shop": "パソコン工房",
+   "time": "15:00",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-25",
