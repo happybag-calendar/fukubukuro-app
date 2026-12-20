@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-20 08:00",
- "checked": "2026-12-20 08:00",
+ "updated": "2026-12-20 10:52",
+ "checked": "2026-12-20 10:52",
  "entries": [
   {
    "date": "2026-12-01",
@@ -1937,6 +1937,16 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry108.html"
+  },
+  {
+   "date": "2026-12-04",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "F.O.Online Store",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry216.html"
   },
   {
    "date": "2026-12-04",
@@ -5962,6 +5972,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "食品"
+   ],
+   "shop": "東洋オリーブ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry964.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "元金担保型",
     "店舗"
    ],
@@ -6268,6 +6288,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-20",
    "genres": [
+    "子供服"
+   ],
+   "shop": "Shoplist公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry295.html"
+  },
+  {
+   "date": "2026-12-20",
+   "genres": [
     "手芸"
    ],
    "shop": "サワダマルシェ公式",
@@ -6276,6 +6306,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry422.html"
+  },
+  {
+   "date": "2026-12-20",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
   },
   {
    "date": "2026-12-20",
@@ -6296,16 +6336,6 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry312.html"
-  },
-  {
-   "date": "2026-12-20",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "サンワダイレクト公式",
-   "time": "",
-   "tags": [],
-   "link": "entry245.html"
   },
   {
    "date": "2026-12-20",
