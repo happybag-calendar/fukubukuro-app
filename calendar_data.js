@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-20 10:52",
- "checked": "2026-12-20 16:59",
+ "updated": "2026-12-20 23:28",
+ "checked": "2026-12-20 23:28",
  "entries": [
   {
    "date": "2026-12-01",
@@ -5607,6 +5607,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-18",
    "genres": [
+    "その他"
+   ],
+   "shop": "名古屋グランパス",
+   "time": "",
+   "tags": [
+    "抽選"
+   ],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-18",
+   "genres": [
     "ファッション"
    ],
    "shop": "ハッシュパピー公式",
@@ -6270,6 +6282,18 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "長崎心泉堂",
+   "time": "20:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry721.html"
+  },
+  {
+   "date": "2026-12-20",
+   "genres": [
+    "食品"
+   ],
    "shop": "金沢浅田家公式",
    "time": "0:00",
    "tags": [],
@@ -6338,16 +6362,6 @@ window.CAL_DATA = {
    "link": "entry312.html"
   },
   {
-   "date": "2026-12-20",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "サッカーショップKAMO",
-   "time": "",
-   "tags": [],
-   "link": "entry203.html"
-  },
-  {
    "date": "2026-12-21",
    "genres": [
     "ファッション"
@@ -6366,6 +6380,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry819.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "家電"
+   ],
+   "shop": "明和電機",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2026-12-21",
