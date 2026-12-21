@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-21 09:35",
- "checked": "2026-12-21 09:35",
+ "updated": "2026-12-21 10:27",
+ "checked": "2026-12-21 10:27",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6334,6 +6334,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-21",
    "genres": [
+    "食品"
+   ],
+   "shop": "社会貢献とロス対策のKuradashi公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
@@ -6372,6 +6384,16 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "https://igc.co.jp/shop/pages/fukubukuro.aspx"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "オンラインパルコ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
   },
   {
    "date": "2026-12-21",
