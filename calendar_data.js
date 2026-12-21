@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-21 07:34",
- "checked": "2026-12-21 08:28",
+ "updated": "2026-12-21 09:35",
+ "checked": "2026-12-21 09:35",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6360,6 +6360,18 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "耐熱ガラスの老舗メーカーiwaki（イワキ）",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://igc.co.jp/shop/pages/fukubukuro.aspx"
   },
   {
    "date": "2026-12-21",
