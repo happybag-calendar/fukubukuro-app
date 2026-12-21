@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-21 14:27",
- "checked": "2026-12-21 14:27",
+ "updated": "2026-12-22 00:00",
+ "checked": "2026-12-22 00:00",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6334,6 +6334,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-21",
    "genres": [
+    "旅"
+   ],
+   "shop": "エアトリ公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry208.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
     "食品"
    ],
    "shop": "江崎グリコ公式",
@@ -6550,6 +6560,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-23",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天 Lucky Bag Store",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
     "食品"
    ],
    "shop": "Rakuten グルメ館",
@@ -6643,6 +6663,16 @@ window.CAL_DATA = {
    "link": "entry151.html"
   },
   {
+   "date": "2026-12-24",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "伊勢志摩の真珠専門店 IsowaPearl",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1093.html"
+  },
+  {
    "date": "2026-12-25",
    "genres": [
     "予告"
@@ -6683,6 +6713,26 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry1104.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "食品"
+   ],
+   "shop": "キャンディのパパブブレ楽天市場店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry688.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "食品"
+   ],
+   "shop": "山崎製パン",
+   "time": "15:00",
+   "tags": [],
+   "link": "entry928.html"
   },
   {
    "date": "2026-12-25",
