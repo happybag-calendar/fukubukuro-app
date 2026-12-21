@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-21 10:27",
- "checked": "2026-12-21 10:30",
+ "updated": "2026-12-21 10:51",
+ "checked": "2026-12-21 10:51",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6342,6 +6342,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ハニーズ公式通販",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry155.html"
   },
   {
    "date": "2026-12-21",
