@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-22 07:34",
- "checked": "2026-12-22 07:34",
+ "updated": "2026-12-22 07:59",
+ "checked": "2026-12-22 07:59",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6526,6 +6526,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1033.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-22",
