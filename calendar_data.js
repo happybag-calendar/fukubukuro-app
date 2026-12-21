@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-21 10:51",
- "checked": "2026-12-21 10:51",
+ "updated": "2026-12-21 12:13",
+ "checked": "2026-12-21 12:13",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6336,6 +6336,30 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "江崎グリコ公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://shop.glico.com/pages/fukubako2027"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "食品"
+   ],
+   "shop": "サイボクハム公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry647.html"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "食品"
+   ],
    "shop": "社会貢献とロス対策のKuradashi公式",
    "time": "10:00",
    "tags": [
@@ -6396,6 +6420,16 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "https://igc.co.jp/shop/pages/fukubukuro.aspx"
+  },
+  {
+   "date": "2026-12-21",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "メガスポーツ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry182.html"
   },
   {
    "date": "2026-12-21",
@@ -6629,6 +6663,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry1059.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "食品"
+   ],
+   "shop": "BEYOND SWEETS",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1104.html"
   },
   {
    "date": "2026-12-25",
@@ -7072,6 +7116,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://domdomhamburger.com/topics/7960.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "元金担保型",
+    "店舗"
+   ],
+   "shop": "トマト&オニオン",
+   "time": "",
+   "tags": [],
+   "link": "#4"
   },
   {
    "date": "2027-01-01",
