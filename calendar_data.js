@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-22 00:00",
- "checked": "2026-12-22 00:00",
+ "updated": "2026-12-22 07:34",
+ "checked": "2026-12-22 07:34",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6495,36 +6495,6 @@ window.CAL_DATA = {
    "link": "https://www.kairikiya.co.jp/"
   },
   {
-   "date": "2026-12-21",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "アットコスメ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry312.html"
-  },
-  {
-   "date": "2026-12-21",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-21",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "湖池屋ポテト公式",
-   "time": "",
-   "tags": [],
-   "link": "entry769.html"
-  },
-  {
    "date": "2026-12-22",
    "genres": [
     "食品"
@@ -6556,6 +6526,26 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1033.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アットコスメ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry312.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "眼鏡のOWNDAYS公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1083.html"
   },
   {
    "date": "2026-12-23",
