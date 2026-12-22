@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-22 20:28",
- "checked": "2026-12-23 04:14",
+ "updated": "2026-12-23 08:28",
+ "checked": "2026-12-23 08:28",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6621,26 +6621,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-22",
    "genres": [
-    "開催中"
-   ],
-   "shop": "アットコスメ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry312.html"
-  },
-  {
-   "date": "2026-12-22",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "眼鏡のOWNDAYS公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1083.html"
-  },
-  {
-   "date": "2026-12-22",
-   "genres": [
     "予告"
    ],
    "shop": "ディズニーストア",
@@ -6669,6 +6649,20 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "ファッション",
+    "注目"
+   ],
+   "shop": "リゲッタ・リゲッタカヌー公式楽天市場店",
+   "time": "12:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry1108.html"
   },
   {
    "date": "2026-12-23",
@@ -6712,6 +6706,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1037.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-23",
@@ -7087,6 +7091,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry875.html"
+  },
+  {
+   "date": "2026-12-30",
+   "genres": [
+    "食品"
+   ],
+   "shop": "タイの台所",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry975.html"
   },
   {
    "date": "2027-01-01",
