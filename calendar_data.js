@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-22 10:53",
- "checked": "2026-12-22 10:53",
+ "updated": "2026-12-22 12:52",
+ "checked": "2026-12-22 12:52",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6497,6 +6497,41 @@ window.CAL_DATA = {
   {
    "date": "2026-12-22",
    "genres": [
+    "下着"
+   ],
+   "shop": "メンズ下着のTOOT公式",
+   "time": "12:00",
+   "tags": [
+    "速報",
+    "人気"
+   ],
+   "link": "entry914.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "丸高衣料こどもの森",
+   "time": "",
+   "tags": [],
+   "link": "entry328.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "車"
+   ],
+   "shop": "洗車用品のスパシャン",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1107.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
     "キッチン"
    ],
    "shop": "とうしょう窯公式",
@@ -6602,6 +6637,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry1083.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ディズニーストア",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry556.html"
   },
   {
    "date": "2026-12-23",
@@ -7149,6 +7196,18 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1102.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "ディズニーストア",
+   "time": "10:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry556.html"
   },
   {
    "date": "2027-01-01",
