@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-22 12:52",
- "checked": "2026-12-22 12:52",
+ "updated": "2026-12-22 20:28",
+ "checked": "2026-12-22 20:28",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6651,6 +6651,16 @@ window.CAL_DATA = {
    "link": "entry556.html"
   },
   {
+   "date": "2026-12-22",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "グランプラスチョコレート",
+   "time": "",
+   "tags": [],
+   "link": "entry711.html"
+  },
+  {
    "date": "2026-12-23",
    "genres": [
     "ファッション"
@@ -6659,6 +6669,17 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "ファッション",
+    "激アツ"
+   ],
+   "shop": "BIRKENSTOCK",
+   "time": "",
+   "tags": [],
+   "link": "https://www.birkenstock.com/jp/lucky-bags/"
   },
   {
    "date": "2026-12-23",
@@ -6706,12 +6727,33 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "食品",
+    "注目"
+   ],
+   "shop": "DEAN & DELUCA 公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry604.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "食品"
    ],
    "shop": "うなぎ屋かわすい公式",
    "time": "0:00",
    "tags": [],
    "link": "entry1004.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "北海道日本ハムファイターズ",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry242.html"
   },
   {
    "date": "2026-12-24",
@@ -6859,6 +6901,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry348.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "キーコーヒー公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry932.html"
   },
   {
    "date": "2026-12-25",
@@ -7125,6 +7177,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry198.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スーツ"
+   ],
+   "shop": "アトリエ365公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry78.html"
   },
   {
    "date": "2027-01-01",
