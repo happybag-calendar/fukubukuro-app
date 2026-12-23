@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-23 19:43",
- "checked": "2026-12-23 19:43",
+ "updated": "2026-12-23 22:38",
+ "checked": "2026-12-23 22:38",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6639,6 +6639,28 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry711.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "24ｈコスメ公式",
+   "time": "20:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry411.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ピーチジョン公式",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry101.html"
   },
   {
    "date": "2026-12-23",
