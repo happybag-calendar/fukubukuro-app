@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-23 14:53",
- "checked": "2026-12-23 14:53",
+ "updated": "2026-12-23 19:43",
+ "checked": "2026-12-23 19:43",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6643,6 +6643,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-23",
    "genres": [
+    "メンズ"
+   ],
+   "shop": "SHIFFON公式通販",
+   "time": "19:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry383.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
     "ファッション"
    ],
    "shop": "プチバトー公式",
@@ -6866,6 +6878,16 @@ window.CAL_DATA = {
    "time": "9:00",
    "tags": [],
    "link": "entry822.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天 Lucky Bag Store",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry62.html"
   },
   {
    "date": "2026-12-25",
@@ -7115,6 +7137,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "食品"
+   ],
+   "shop": "タマチャンショップ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry776.html"
   },
   {
    "date": "2026-12-29",
