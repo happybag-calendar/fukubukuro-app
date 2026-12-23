@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-23 08:28",
- "checked": "2026-12-23 08:49",
+ "updated": "2026-12-23 09:57",
+ "checked": "2026-12-23 09:57",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6643,6 +6643,19 @@ window.CAL_DATA = {
   {
    "date": "2026-12-23",
    "genres": [
+    "ファッション",
+    "激アツ"
+   ],
+   "shop": "BIRKENSTOCK",
+   "time": "9:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://www.birkenstock.com/jp/lucky-bags/"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
     "ファッション"
    ],
    "shop": "楽天 Lucky Bag Store",
@@ -6663,17 +6676,6 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1108.html"
-  },
-  {
-   "date": "2026-12-23",
-   "genres": [
-    "ファッション",
-    "激アツ"
-   ],
-   "shop": "BIRKENSTOCK",
-   "time": "",
-   "tags": [],
-   "link": "https://www.birkenstock.com/jp/lucky-bags/"
   },
   {
    "date": "2026-12-23",
