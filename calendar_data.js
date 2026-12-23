@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-23 09:57",
- "checked": "2026-12-23 10:04",
+ "updated": "2026-12-23 10:47",
+ "checked": "2026-12-23 10:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6643,6 +6643,28 @@ window.CAL_DATA = {
   {
    "date": "2026-12-23",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "プチバトー公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry350.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "総合"
+   ],
+   "shop": "ハンズ公式（旧東急ハンズ）",
+   "time": "",
+   "tags": [],
+   "link": "entry191.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
     "ファッション",
     "激アツ"
    ],
@@ -6698,6 +6720,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry811.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-23",
