@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 18:39",
- "checked": "2026-12-24 18:39",
+ "updated": "2026-12-24 22:43",
+ "checked": "2026-12-24 22:43",
  "entries": [
   {
    "date": "2026-12-01",
@@ -3599,6 +3599,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-10",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "タオル美術館",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1109.html"
+  },
+  {
+   "date": "2026-12-10",
+   "genres": [
     "家電"
    ],
    "shop": "JVCケンウッド公式",
@@ -6631,16 +6641,6 @@ window.CAL_DATA = {
    "link": "entry556.html"
   },
   {
-   "date": "2026-12-22",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "グランプラスチョコレート",
-   "time": "",
-   "tags": [],
-   "link": "entry711.html"
-  },
-  {
    "date": "2026-12-23",
    "genres": [
     "コスメ"
@@ -6812,6 +6812,28 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "洋食器のル・ノーブル",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry432.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "好日山荘公式",
+   "time": "",
+   "tags": [],
+   "link": "entry491.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "ファッション"
    ],
    "shop": "EDWIN公式",
@@ -6903,6 +6925,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "食品"
+   ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry836.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "スポーツ"
    ],
    "shop": "北海道日本ハムファイターズ",
@@ -6929,6 +6963,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ピカデリーサーカス",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry701.html"
   },
   {
    "date": "2026-12-24",
@@ -6995,13 +7039,11 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
-    "予告"
+    "キッチン"
    ],
    "shop": "IITTALA公式通販",
    "time": "10:00",
-   "tags": [
-    "予告"
-   ],
+   "tags": [],
    "link": "entry1063.html"
   },
   {
@@ -7023,6 +7065,26 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry62.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "福岡ソフトバンクホークス",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry242.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "タオル美術館楽天市場店",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1109.html"
   },
   {
    "date": "2026-12-25",
@@ -7149,6 +7211,39 @@ window.CAL_DATA = {
    "link": "https://azusacoffee.food-kr.com/"
   },
   {
+   "date": "2026-12-25",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "グランプラスチョコレート",
+   "time": "",
+   "tags": [],
+   "link": "entry711.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "玩具",
+    "注目"
+   ],
+   "shop": "LEGOストア公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry744.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "高反発のダイナゴルフ",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry470.html"
+  },
+  {
    "date": "2026-12-26",
    "genres": [
     "手芸"
@@ -7260,6 +7355,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1102.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "下着"
+   ],
+   "shop": "SHIROHATO公式本店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry300.html"
   },
   {
    "date": "2026-12-28",
@@ -7775,6 +7880,16 @@ window.CAL_DATA = {
    "time": "13:00",
    "tags": [],
    "link": "entry593.html"
+  },
+  {
+   "date": "2027-01-04",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "フィスラー公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry788.html"
   },
   {
    "date": "2027-01-04",
