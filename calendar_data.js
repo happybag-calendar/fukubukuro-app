@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 22:43",
- "checked": "2026-12-24 22:43",
+ "updated": "2026-12-25 04:56",
+ "checked": "2026-12-25 04:56",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7215,6 +7215,16 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
+   "shop": "サッカーショップKAMO",
+   "time": "",
+   "tags": [],
+   "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "開催中"
+   ],
    "shop": "グランプラスチョコレート",
    "time": "",
    "tags": [],
@@ -7300,6 +7310,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "草花木果公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry727.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "ニールズヤードレメディース",
    "time": "10:00",
    "tags": [],
@@ -7345,6 +7365,16 @@ window.CAL_DATA = {
    "time": "21:00",
    "tags": [],
    "link": "entry603.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ラ・メール化粧品",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry438.html"
   },
   {
    "date": "2026-12-28",
@@ -7457,6 +7487,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "イーザッカマニア",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry353.html"
   },
   {
    "date": "2027-01-01",
