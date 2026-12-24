@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 04:56",
- "checked": "2026-12-25 04:56",
+ "updated": "2026-12-25 06:25",
+ "checked": "2026-12-25 06:25",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7032,8 +7032,10 @@ window.CAL_DATA = {
     "スポーツ"
    ],
    "shop": "アドミラル公式通販",
-   "time": "",
-   "tags": [],
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
    "link": "entry919.html"
   },
   {
