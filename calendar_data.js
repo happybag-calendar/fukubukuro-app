@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 09:15",
- "checked": "2026-12-24 09:15",
+ "updated": "2026-12-24 10:47",
+ "checked": "2026-12-24 10:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6799,6 +6799,52 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "食品"
+   ],
+   "shop": "北野エース公式通販",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry180.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "食品"
+   ],
+   "shop": "社会貢献とロス対策のKuradashi公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "食品"
+   ],
+   "shop": "管理人モモGお薦め　ばかうけ",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry483.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "食品",
     "注目"
    ],
@@ -6878,6 +6924,16 @@ window.CAL_DATA = {
    "time": "18:00",
    "tags": [],
    "link": "entry1093.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-24",
@@ -7409,6 +7465,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry895.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "CLARINS公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1002.html"
   },
   {
    "date": "2027-01-01",
