@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 10:47",
- "checked": "2026-12-24 10:47",
+ "updated": "2026-12-24 15:03",
+ "checked": "2026-12-24 15:03",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6799,6 +6799,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "EDWIN公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry220.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "食品"
    ],
    "shop": "北野エース公式通販",
@@ -6826,6 +6838,18 @@ window.CAL_DATA = {
     "食品"
    ],
    "shop": "管理人モモGお薦め　ばかうけ",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry483.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "体験"
+   ],
+   "shop": "管理人モモGお薦め　ユナイテッド・シネマ貸し切り",
    "time": "",
    "tags": [
     "速報"
@@ -7471,6 +7495,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "資生堂公式楽天市場店",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry969.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "CLARINS公式",
    "time": "0:00",
    "tags": [],
@@ -7688,6 +7722,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry878.html"
+  },
+  {
+   "date": "2027-01-03",
+   "genres": [
+    "食品"
+   ],
+   "shop": "セゾンファクトリー公式",
+   "time": "15:00",
+   "tags": [],
+   "link": "entry523.html"
   },
   {
    "date": "2027-01-04",
