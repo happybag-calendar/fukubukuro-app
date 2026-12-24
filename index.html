@@ -35,12 +35,12 @@ gtag('config','G-BQT3PHS5SP',{display_mode:fbMode});
 <style>
 /* 配置: 上に「本日の日程」、下に「月のカレンダー」。日付を押すと、その日の福袋が上に出る。 */
 :root{--bg:#fbf8f6;--fg:#241a18;--mute:#6c5f5b;--card:#ffffff;--line:#e6dcd8;--red:#b3261e;--red-fg:#ffffff;--gold:#b9831c;--today:#fde9e6;
---g1:#1f6fb2;--g2:#2e7d4f;--g3:#7a4fb0;--g4:#c2410c;--g5:#0f766e;--g6:#a1357a;--g-other:#6c5f5b;
+--g1:#1f6fb2;--g2:#2e7d4f;--g3:#7a4fb0;--g4:#c2410c;--g5:#0f766e;--g6:#a1357a;--g7:#b45309;--g8:#4f46e5;--g9:#be123c;--g-other:#6c5f5b;
 --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1413;--fg:#f3eae7;--mute:#b3a29d;--card:#251c1a;--line:#3d302d;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
---g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g-other:#b3a29d;color-scheme:dark}}
+--g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g7:#f5b35c;--g8:#9ea2ff;--g9:#ff8aa0;--g-other:#b3a29d;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#1a1413;--fg:#f3eae7;--mute:#b3a29d;--card:#251c1a;--line:#3d302d;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
---g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g-other:#b3a29d;color-scheme:dark}
+--g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g7:#f5b35c;--g8:#9ea2ff;--g9:#ff8aa0;--g-other:#b3a29d;color-scheme:dark}
 [hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.55;
@@ -174,12 +174,15 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <script src="genres_data.js"></script>
 <script>
 var BASE="https://happy-bag.biz/";
-var PAL=["--g1","--g2","--g3","--g4","--g5","--g6"];
+var PAL=["--g1","--g2","--g3","--g4","--g5","--g6","--g7","--g8","--g9"];
 var ENTRIES=(window.CAL_DATA&&window.CAL_DATA.entries)||[];
 var $=function(id){return document.getElementById(id)};
 // ジャンル: 件数の多い順に6つまで色を付け、それ以外は「その他」にまとめる
 var counts={}; ENTRIES.forEach(function(r){r.genres.forEach(function(g){if(g!=="予告")counts[g]=(counts[g]||0)+1;});});
 var TOP=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}).slice(0,6);
+// 件数が少なくても、いつもボタンを出すジャンル(データにあるときだけ)
+var ALWAYS=["キッチン","寝具","玩具"];
+ALWAYS.forEach(function(g){if(counts[g]&&TOP.indexOf(g)<0)TOP.push(g);});
 function mainGenre(r){if(r.genres.indexOf("予告")>=0)return "予告";for(var i=0;i<r.genres.length;i++){if(TOP.indexOf(r.genres[i])>=0)return r.genres[i];}return "その他";}
 function color(g){if(g==="予告")return "var(--gold)";var i=TOP.indexOf(g);return "var("+(i>=0?PAL[i]:"--g-other")+")"}
 // 「予告」(まだ販売前)は、件数に関係なく、いつも「その他」の前に出す
