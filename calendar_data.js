@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 15:03",
- "checked": "2026-12-24 15:03",
+ "updated": "2026-12-24 15:41",
+ "checked": "2026-12-24 15:41",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6795,6 +6795,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry595.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
+    "スポーツ",
+    "激戦"
+   ],
+   "shop": "サッカーショップKAMO",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry203.html"
   },
   {
    "date": "2026-12-24",
