@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-24 15:41",
- "checked": "2026-12-24 17:06",
+ "updated": "2026-12-24 18:39",
+ "checked": "2026-12-24 18:39",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6804,7 +6804,9 @@ window.CAL_DATA = {
    ],
    "shop": "サッカーショップKAMO",
    "time": "12:00",
-   "tags": [],
+   "tags": [
+    "速報"
+   ],
    "link": "entry203.html"
   },
   {
@@ -6979,6 +6981,16 @@ window.CAL_DATA = {
    "time": "6:00",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "アドミラル公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry919.html"
   },
   {
    "date": "2026-12-25",
@@ -7692,6 +7704,16 @@ window.CAL_DATA = {
    "link": "#4"
   },
   {
+   "date": "2027-01-01",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "ジェラートピケのピケカフェ",
+   "time": "",
+   "tags": [],
+   "link": "https://pique-cafe.com/"
+  },
+  {
    "date": "2027-01-02",
    "genres": [
     "ファッション"
@@ -7753,6 +7775,16 @@ window.CAL_DATA = {
    "time": "13:00",
    "tags": [],
    "link": "entry593.html"
+  },
+  {
+   "date": "2027-01-04",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "J2　カターレ富山",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-05",
