@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-23 22:38",
- "checked": "2026-12-23 22:38",
+ "updated": "2026-12-24 09:15",
+ "checked": "2026-12-24 09:15",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6880,6 +6880,16 @@ window.CAL_DATA = {
    "link": "entry1093.html"
   },
   {
+   "date": "2026-12-24",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
    "date": "2026-12-25",
    "genres": [
     "予告"
@@ -6983,6 +6993,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry348.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "カレルチャペック紅茶店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry29.html"
   },
   {
    "date": "2026-12-25",
@@ -7141,6 +7161,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "子供服"
+   ],
+   "shop": "モンキーパンツ",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry493.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "元金担保型",
     "店舗"
    ],
@@ -7265,6 +7295,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "アットコスメ公式通販",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry312.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "KISOCARE",
    "time": "0:00",
    "tags": [],
@@ -7283,12 +7323,52 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "メンズ"
+   ],
+   "shop": "SPU(スプートニクス)",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry360.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "メンズ"
+   ],
+   "shop": "高級シャツのCHOYA",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1024.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "スーツ"
    ],
    "shop": "アトリエ365公式",
    "time": "0:00",
    "tags": [],
    "link": "entry78.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "シニア服　ニコニコの森",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1078.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "リンツチョコレート公式",
+   "time": "8:00",
+   "tags": [],
+   "link": "entry678.html"
   },
   {
    "date": "2027-01-01",
@@ -7402,6 +7482,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry967.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "管理人Pic Up！ TOYOTA公式ランドクルーザー福袋",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry483.html"
   },
   {
    "date": "2027-01-01",
