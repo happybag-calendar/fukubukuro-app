@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 22:37",
- "checked": "2026-12-25 22:37",
+ "updated": "2026-12-25 22:59",
+ "checked": "2026-12-25 22:59",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7025,6 +7025,18 @@ window.CAL_DATA = {
    "time": "6:00",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "食品"
+   ],
+   "shop": "チョコレートのカファレル公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry672.html"
   },
   {
    "date": "2026-12-25",
