@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 10:30",
- "checked": "2026-12-25 10:30",
+ "updated": "2026-12-25 11:07",
+ "checked": "2026-12-25 11:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7259,6 +7259,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "TABIO（靴下屋）楽天市場店",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry247.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
    "shop": "海外ブランドのモダンブルー",
    "time": "",
    "tags": [
@@ -7439,6 +7451,17 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "ファッション",
+    "激アツ"
+   ],
+   "shop": "TABIO（靴下屋）楽天市場店",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry247.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "コスメ"
    ],
    "shop": "ラ・メール化粧品",
@@ -7588,6 +7611,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry353.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "洋菓子のルタオ公式",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry773.html"
   },
   {
    "date": "2027-01-01",
