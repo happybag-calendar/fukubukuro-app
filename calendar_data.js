@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 14:22",
- "checked": "2026-12-25 14:52",
+ "updated": "2026-12-25 21:19",
+ "checked": "2026-12-25 21:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7355,6 +7355,18 @@ window.CAL_DATA = {
    "genres": [
     "予告"
    ],
+   "shop": "SBC湘南美容クリニック",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1113.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
    "shop": "ANKER公式",
    "time": "",
    "tags": [
@@ -7378,6 +7390,26 @@ window.CAL_DATA = {
    "genres": [
     "スポーツ"
    ],
+   "shop": "Jリーグ　セレッソ大阪",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグ　アビスパ福岡",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "スポーツ"
+   ],
    "shop": "MTGリカバリーウエアのReD",
    "time": "",
    "tags": [],
@@ -7394,6 +7426,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry470.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "ENOTECA公式",
+   "time": "8:00",
+   "tags": [],
+   "link": "entry188.html"
   },
   {
    "date": "2026-12-26",
@@ -7478,6 +7520,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry727.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "M･A･C公式楽天市場店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry976.html"
   },
   {
    "date": "2026-12-26",
@@ -7617,6 +7669,38 @@ window.CAL_DATA = {
   {
    "date": "2026-12-29",
    "genres": [
+    "キッチン"
+   ],
+   "shop": "キッチンメーカー富士ホーロー",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1114.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "メンズ下着"
+   ],
+   "shop": "Crazy Ferret",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1050.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "KRIFF MAYER公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry458.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
     "食品"
    ],
    "shop": "タマチャンショップ",
@@ -7669,6 +7753,18 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "家電"
+   ],
+   "shop": "シャークニンジャ楽天市場店",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1112.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "スポーツ"
    ],
    "shop": "アンダーアーマー公式",
@@ -7715,6 +7811,36 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry353.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スーツ"
+   ],
+   "shop": "ORIHICA",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry78.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スーツ"
+   ],
+   "shop": "AOKI",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry78.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "オシャレウォーカー",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry553.html"
   },
   {
    "date": "2027-01-01",
@@ -7795,6 +7921,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry312.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "SBC湘南美容クリニック",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1113.html"
   },
   {
    "date": "2027-01-01",
