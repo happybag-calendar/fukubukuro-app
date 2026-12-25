@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 06:25",
- "checked": "2026-12-25 06:28",
+ "updated": "2026-12-25 09:09",
+ "checked": "2026-12-25 09:09",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7154,6 +7154,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "レディース"
+   ],
+   "shop": "イーザッカマニア",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry353.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "子供服"
    ],
    "shop": "BEBE公式",
@@ -7190,6 +7202,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry967.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "6:00",
+   "tags": [],
+   "link": "entry521.html"
   },
   {
    "date": "2026-12-25",
@@ -7233,6 +7255,18 @@ window.CAL_DATA = {
    "link": "entry711.html"
   },
   {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
+   "shop": "海外ブランドのモダンブルー",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry294.html"
+  },
+  {
    "date": "2026-12-26",
    "genres": [
     "玩具",
@@ -7266,6 +7300,28 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry422.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "下着"
+   ],
+   "shop": "メンズ下着のasian closet",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry921.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "SHOPLIST",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry295.html"
   },
   {
    "date": "2026-12-26",
@@ -7489,6 +7545,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "海外ブランドのモダンブルー",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry294.html"
   },
   {
    "date": "2027-01-01",
