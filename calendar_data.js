@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 22:59",
- "checked": "2026-12-25 22:59",
+ "updated": "2026-12-26 04:47",
+ "checked": "2026-12-26 04:47",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7476,6 +7476,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "開催中"
+   ],
+   "shop": "チョコレートのカファレル公式",
+   "time": "",
+   "tags": [],
+   "link": "entry672.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "レディース"
    ],
    "shop": "SHOPLIST",
@@ -7572,16 +7582,6 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://www.asakuma.co.jp/"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "サッカーショップKAMO",
-   "time": "",
-   "tags": [],
-   "link": "entry203.html"
   },
   {
    "date": "2026-12-27",
