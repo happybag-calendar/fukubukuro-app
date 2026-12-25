@@ -8,7 +8,7 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "12月26日",
-  text: "26日（土）の注目福袋は0時にLEGOストア公式、\n10時にWEGO公式、スキンピールのタカミ、\n20時にSHOPLISTと、\n店舗ではステーキのあさくまの福袋が開始されます",
-  links: { "LEGOストア公式": "entry744.html", "WEGO公式": "entry99.html", "スキンピールのタカミ": "entry831.html", "SHOPLIST": "entry295.html", "ステーキのあさくま": "https://www.asakuma.co.jp/" },
+  text: "26日（土）の注目福袋は0時にLEGOストア公式、\n10時にWEGO公式、スキンピールのタカミ、\n11時にセレッソ大阪、\n12時にアビスパ福岡、\n20時にSHOPLISTと、\n店舗ではステーキのあさくまの福袋が開始されます",
+  links: { "LEGOストア公式": "entry744.html", "WEGO公式": "entry99.html", "スキンピールのタカミ": "entry831.html", "セレッソ大阪": "entry241.html#15", "アビスパ福岡": "entry241.html#19", "SHOPLIST": "entry295.html", "ステーキのあさくま": "https://www.asakuma.co.jp/" },
   link: ""
 };
