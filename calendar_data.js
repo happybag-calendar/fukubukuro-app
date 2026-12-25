@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 04:47",
- "checked": "2026-12-26 04:47",
+ "updated": "2026-12-26 06:06",
+ "checked": "2026-12-26 06:06",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7413,8 +7413,10 @@ window.CAL_DATA = {
     "スポーツ"
    ],
    "shop": "MTGリカバリーウエアのReD",
-   "time": "",
-   "tags": [],
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
    "link": "entry1110.html"
   },
   {
