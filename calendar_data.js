@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 11:07",
- "checked": "2026-12-25 11:07",
+ "updated": "2026-12-25 12:25",
+ "checked": "2026-12-25 12:25",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7029,6 +7029,30 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "施設"
+   ],
+   "shop": "阪神甲子園球場公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "玩具"
+   ],
+   "shop": "マインクラフトFANショップ",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://shop.micrafan.com/blogs/news/luckybag_2027"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "スポーツ"
    ],
    "shop": "アドミラル公式通販",
@@ -7306,6 +7330,16 @@ window.CAL_DATA = {
    "genres": [
     "スポーツ"
    ],
+   "shop": "MTGリカバリーウエアのReD",
+   "time": "",
+   "tags": [],
+   "link": "entry1110.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "スポーツ"
+   ],
    "shop": "高反発のダイナゴルフ",
    "time": "0:00",
    "tags": [
@@ -7561,6 +7595,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry975.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "PC"
+   ],
+   "shop": "FRONTIER",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-01",
@@ -7985,6 +8029,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-02",
    "genres": [
+    "PC"
+   ],
+   "shop": "FRONTIER",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
     "ファッション"
    ],
    "shop": "パルクローゼット公式",
@@ -8024,6 +8078,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry878.html"
+  },
+  {
+   "date": "2027-01-03",
+   "genres": [
+    "PC"
+   ],
+   "shop": "FRONTIER",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-03",
