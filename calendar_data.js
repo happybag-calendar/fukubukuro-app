@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 09:09",
- "checked": "2026-12-25 09:09",
+ "updated": "2026-12-25 10:30",
+ "checked": "2026-12-25 10:30",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7267,6 +7267,18 @@ window.CAL_DATA = {
    "link": "entry294.html"
   },
   {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
+   "shop": "無印良品公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry92.html"
+  },
+  {
    "date": "2026-12-26",
    "genres": [
     "玩具",
@@ -7485,6 +7497,17 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry767.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "店舗",
+    "雑貨"
+   ],
+   "shop": "無印良品公式",
+   "time": "",
+   "tags": [],
+   "link": "entry92.html"
   },
   {
    "date": "2026-12-29",
