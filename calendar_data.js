@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 06:25",
- "checked": "2026-12-26 06:25",
+ "updated": "2026-12-26 08:55",
+ "checked": "2026-12-26 08:55",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7550,6 +7550,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "SUISOSUM（スイソサム）",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1038.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "ニールズヤードレメディース",
    "time": "10:00",
    "tags": [],
@@ -7594,6 +7604,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://www.asakuma.co.jp/"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "レビュー"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "13:00",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2026-12-27",
