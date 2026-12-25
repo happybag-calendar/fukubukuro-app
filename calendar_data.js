@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 21:19",
- "checked": "2026-12-25 21:19",
+ "updated": "2026-12-25 22:37",
+ "checked": "2026-12-25 22:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7297,26 +7297,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
-    "開催中"
-   ],
-   "shop": "サッカーショップKAMO",
-   "time": "",
-   "tags": [],
-   "link": "entry203.html"
-  },
-  {
-   "date": "2026-12-25",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "グランプラスチョコレート",
-   "time": "",
-   "tags": [],
-   "link": "entry711.html"
-  },
-  {
-   "date": "2026-12-25",
-   "genres": [
     "予告"
    ],
    "shop": "TABIO（靴下屋）楽天市場店",
@@ -7408,12 +7388,32 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "開催中"
+   ],
+   "shop": "アドミラル公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry919.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "スポーツ"
    ],
    "shop": "MTGリカバリーウエアのReD",
    "time": "",
    "tags": [],
    "link": "entry1110.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "WEGO公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry99.html"
   },
   {
    "date": "2026-12-26",
@@ -7480,16 +7480,6 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry843.html"
-  },
-  {
-   "date": "2026-12-26",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "WEGO公式",
-   "time": "10:00",
-   "tags": [],
-   "link": "entry99.html"
   },
   {
    "date": "2026-12-26",
@@ -7570,6 +7560,26 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://www.asakuma.co.jp/"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "サッカーショップKAMO",
+   "time": "",
+   "tags": [],
+   "link": "entry203.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "グランプラスチョコレート",
+   "time": "",
+   "tags": [],
+   "link": "entry711.html"
   },
   {
    "date": "2026-12-28",
