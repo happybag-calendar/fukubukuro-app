@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-25 12:25",
- "checked": "2026-12-25 12:25",
+ "updated": "2026-12-25 14:22",
+ "checked": "2026-12-25 14:22",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7029,6 +7029,42 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "PC"
+   ],
+   "shop": "エクスプライス楽天市場店",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "団体"
+   ],
+   "shop": "TCC 引退競走馬ファンクラブ",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "施設"
    ],
    "shop": "阪神甲子園球場公式",
@@ -7315,6 +7351,18 @@ window.CAL_DATA = {
    "link": "entry92.html"
   },
   {
+   "date": "2026-12-25",
+   "genres": [
+    "予告"
+   ],
+   "shop": "ANKER公式",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry1111.html"
+  },
+  {
    "date": "2026-12-26",
    "genres": [
     "玩具",
@@ -7599,6 +7647,18 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "家電"
+   ],
+   "shop": "ANKER公式",
+   "time": "11:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1111.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "PC"
    ],
    "shop": "FRONTIER",
@@ -7655,6 +7715,26 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry353.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ネイルの福袋一覧",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry967.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "富士フィルム公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry821.html"
   },
   {
    "date": "2027-01-01",
@@ -7912,16 +7992,6 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
-    "コスメ"
-   ],
-   "shop": "ネイルの福袋一覧",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry967.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
     "雑貨"
    ],
    "shop": "管理人Pic Up！ TOYOTA公式ランドクルーザー福袋",
@@ -8032,6 +8102,16 @@ window.CAL_DATA = {
     "PC"
    ],
    "shop": "FRONTIER",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "PC"
+   ],
+   "shop": "エクスプライス",
    "time": "12:00",
    "tags": [],
    "link": "entry151.html"
