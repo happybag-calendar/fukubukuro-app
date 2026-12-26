@@ -413,6 +413,18 @@ function renderSearch(){
 }
 $("brandSearch").addEventListener("input",renderSearch);
 renderMomo(); renderFilters(); renderDay(); renderGrid();
+// 日付が変わったら自動で再読み込み(0時をまたいで開きっぱなしでも今日の日程になる)
+(function(){
+  var startKey=todayKey;
+  function checkDay(){
+    var n=new Date(), k=key(n.getFullYear(),n.getMonth()+1,n.getDate());
+    if(k!==startKey){location.reload();}
+  }
+  var now=new Date(), next=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1,0,0,5);
+  setTimeout(checkDay,Math.max(1000,next-now));
+  setInterval(checkDay,60000);
+  document.addEventListener("visibilitychange",function(){if(!document.hidden)checkDay();});
+})();
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}
 </script>
 </body>
