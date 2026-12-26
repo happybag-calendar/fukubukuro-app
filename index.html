@@ -13,6 +13,10 @@ var fbMode=(window.matchMedia&&window.matchMedia('(display-mode: standalone)').m
 gtag('config','G-BQT3PHS5SP',{display_mode:fbMode});
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+// 背景は白(薄いクリーム)が最初。読者が選んだ白/黒を覚えておく。
+try{document.documentElement.setAttribute("data-theme",localStorage.getItem("fbTheme")==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}
+</script>
 <title>福袋カレンダー アプリ版|本日の福袋日程と月のカレンダー</title>
 <meta name="description" content="福袋カレンダー(happy-bag.biz)のアプリ版。本日の福袋の日程と、11月・12月の月のカレンダーをスマホで見やすく表示します。毎日自動で更新。使い方は福袋カレンダーのアプリ紹介ページへ。">
 <meta property="og:title" content="福袋カレンダー アプリ版">
@@ -37,17 +41,27 @@ gtag('config','G-BQT3PHS5SP',{display_mode:fbMode});
 :root{--bg:#fbf8f6;--fg:#241a18;--mute:#6c5f5b;--card:#ffffff;--line:#e6dcd8;--red:#b3261e;--red-fg:#ffffff;--gold:#b9831c;--today:#fde9e6;
 --g1:#1f6fb2;--g2:#2e7d4f;--g3:#7a4fb0;--g4:#c2410c;--g5:#0f766e;--g6:#a1357a;--g7:#b45309;--g8:#4f46e5;--g9:#be123c;--g10:#0e7490;--g11:#65a30d;--g12:#9333ea;--g-other:#6c5f5b;
 --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a1413;--fg:#f3eae7;--mute:#b3a29d;--card:#251c1a;--line:#3d302d;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
---g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g7:#f5b35c;--g8:#9ea2ff;--g9:#ff8aa0;--g10:#5fd0e0;--g11:#a3e635;--g12:#d8b4fe;--g-other:#b3a29d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#1a1413;--fg:#f3eae7;--mute:#b3a29d;--card:#251c1a;--line:#3d302d;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
+:root[data-theme="dark"]{--bg:#000000;--fg:#f7f1ee;--mute:#c4b3ad;--card:#171212;--line:#453633;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
 --g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g7:#f5b35c;--g8:#9ea2ff;--g9:#ff8aa0;--g10:#5fd0e0;--g11:#a3e635;--g12:#d8b4fe;--g-other:#b3a29d;color-scheme:dark}
 [hidden]{display:none!important}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px;line-height:1.55;
 padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-h1{font-size:24px;margin:0;letter-spacing:.02em}
+header{display:flex;flex-direction:column;gap:10px}
+.hrow{display:flex;align-items:center;gap:14px}
+.owl{flex:none;width:72px;height:72px;border-radius:16px}
+.htitle{min-width:0;display:flex;flex-direction:column;gap:2px}
+h1{font-size:26px;margin:0;letter-spacing:.02em;line-height:1.25}
+.themebar{display:flex;width:100%;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+.themebar button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:5px 0;min-height:32px;border:0;background:transparent;color:var(--mute);cursor:pointer}
+.themebar button[aria-pressed="true"]{background:var(--red);color:var(--red-fg)}
+.themebar button:focus-visible{outline:3px solid var(--fg);outline-offset:-3px}
+.search{display:flex;flex-direction:column;gap:10px}
+.search label{font-size:17px;font-weight:700}
+.search input{font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--fg);width:100%;box-sizing:border-box;min-height:52px}
+.search input:focus-visible{outline:3px solid var(--red);outline-offset:1px;border-color:var(--red)}
+.sdate{font-size:15px;font-weight:700;color:var(--mute);margin:6px 0 0}
 .upd{font-size:13px;color:var(--mute)}
 .demo{font-size:13px;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:2px 10px}
 h2{font-size:20px;margin:0}
@@ -127,7 +141,10 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 </style></head>
 <body>
 <main>
-<header><h1>福袋カレンダー</h1><a class="toplink" href="https://happy-bag.biz/#4" target="_blank" rel="noopener">WEB版カレンダーを見る ↗</a><span class="upd" id="upd"></span></header>
+<header>
+<div class="hrow"><img class="owl" src="icons/icon-192.png" alt="ふくろう君"><div class="htitle"><h1>福袋カレンダー</h1><a class="toplink" href="https://happy-bag.biz/#4" target="_blank" rel="noopener">WEB版カレンダーを見る ↗</a><span class="upd" id="upd"></span></div></div>
+<div class="themebar" role="group" aria-label="背景の色を選ぶ"><button type="button" id="themeLight" aria-pressed="true">白</button><button type="button" id="themeDark" aria-pressed="false">黒</button></div>
+</header>
 
 <section class="momo" id="momoBox" aria-labelledby="momoTitle" hidden>
   <div class="mh">
@@ -145,6 +162,11 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <section class="ad" aria-label="広告">
 <a href="https://hb.afl.rakuten.co.jp/hsc/4209ca49.3e14d221.14e1269b.ee5d5f7f/?link_type=pict&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiI0NCIsImJhbiI6Mjc5NDg1OCwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener"><img src="https://hbb.afl.rakuten.co.jp/hsb/4209ca49.3e14d221.14e1269b.ee5d5f7f/?me_id=1&me_adv_id=2794858&t=pict" width="468" height="60" alt="楽天市場" title=""></a>
 <p class="adnote">PR </p>
+</section>
+<section class="search" aria-label="ブランド名で探す">
+<label for="brandSearch">ブランド名で探す</label>
+<input id="brandSearch" type="search" placeholder="例:ジェラピケ、ケンタ、マクド" autocomplete="off">
+<div id="searchResults" aria-live="polite"></div>
 </section>
 <section class="panel" aria-live="polite">
   <div class="dayhead"><h2 id="dayTitle">本日の日程</h2><span class="sub" id="daySub"></span></div>
@@ -316,6 +338,76 @@ function renderMomo(){
   $("momoClose").onclick=function(){$("momoBox").hidden=true;try{localStorage.setItem(KEY,sig);}catch(e){}};
   $("momoBox").hidden=false;
 }
+
+// 背景の白/黒切り替え(選んだ方を覚える)
+function setTheme(t){document.documentElement.setAttribute("data-theme",t);
+  $("themeLight").setAttribute("aria-pressed",String(t!=="dark"));
+  $("themeDark").setAttribute("aria-pressed",String(t==="dark"));
+  try{localStorage.setItem("fbTheme",t);}catch(e){}}
+$("themeLight").onclick=function(){setTheme("light")};
+$("themeDark").onclick=function(){setTheme("dark")};
+setTheme(document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light");
+// ブランド検索(略語・表記ゆれ対応)
+var ALIASES={
+"ジェラピケ":["ジェラートピケ","gelatopique"],"ジェラートピケ":["gelatopique"],"gelatopique":["ジェラートピケ"],
+"ケンタ":["ケンタッキー","kfc"],"kfc":["ケンタッキー"],
+"マクド":["マクドナルド"],"マック":["マクドナルド"],"mcdonalds":["マクドナルド"],
+"ミスド":["ミスタードーナツ"],"スタバ":["スターバックス"],"starbucks":["スターバックス"],
+"無印":["無印良品","muji"],"muji":["無印良品"],
+"ココイチ":["coco壱番屋","ココイチバンヤ"],"coco壱番屋":["ココイチ"],
+"バスキン":["サーティワン"],"サーティワン":["バスキンロビンス"],
+"カルディ":["カルディコーヒーファーム","kaldi"],"kaldi":["カルディ"],
+"ポケセン":["ポケモンセンター"],"ポケモン":["ポケモンセンター"],
+"コスデコ":["コスメデコルテ","decorte"],"decorte":["コスメデコルテ"],
+"エスケーツー":["sk-ii","sk2"],"sk2":["sk-ii"],"sk-ii":["エスケーツー"],
+"ysl":["イヴサンローラン","サンローラン"],"イヴサンローラン":["ysl"],
+"shiseido":["資生堂"],"資生堂":["shiseido"],
+"アマゾン":["amazon"],"amazon":["アマゾン"],
+"ヤフー":["yahoo"],"yahoo":["ヤフー"],
+"モス":["モスバーガー"],"ロッテリア":["ゼッテリア"],"ゼッテリア":["ロッテリア"],
+"ビック":["ビックカメラ"],"ヨドバシ":["ヨドバシカメラ"],
+"アフタヌーンティー":["afternoontea"],"afternoontea":["アフタヌーンティー"],
+"ロクシタン":["loccitane"],"loccitane":["ロクシタン"],
+"スナイデル":["snidel"],"snidel":["スナイデル"],
+"リリーブラウン":["lilybrown"],"lilybrown":["リリーブラウン"],
+"ユニクロ":["uniqlo"],"uniqlo":["ユニクロ"],
+"しまむら":["shimamura"],"ドトール":["doutor"],"タリーズ":["tullys"],
+"サンリオ":["sanrio"],"ディズニー":["disney"],"楽天":["rakuten"],"rakuten":["楽天"]
+};
+function normSearch(x){return String(x||"").toLowerCase()
+  .replace(/[ぁ-ん]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+0x60);})
+  .replace(/[\s　・･\-ー~〜'’`]/g,"");}
+function searchTerms(q){var n=normSearch(q),out=[n];
+  Object.keys(ALIASES).forEach(function(k){var nk=normSearch(k);
+    if(nk===n||nk.indexOf(n)===0||n.indexOf(nk)===0){ALIASES[k].forEach(function(v){var nv=normSearch(v);if(out.indexOf(nv)<0)out.push(nv);});}});
+  return out.filter(Boolean);}
+function renderSearch(){
+  var q=$("brandSearch").value.trim(), box=$("searchResults"); box.innerHTML="";
+  if(!q)return;
+  var terms=searchTerms(q);
+  var rows=ENTRIES.filter(function(r){var shop=normSearch(r.shop);
+    return terms.some(function(t){return shop.indexOf(t)>=0;});})
+    .sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:(a.time||"99:99").localeCompare(b.time||"99:99");});
+  if(!rows.length){var e=document.createElement("p");e.className="empty";
+    e.textContent="「"+q+"」の福袋は見つかりませんでした。";box.appendChild(e);return;}
+  var ul=document.createElement("ul");ul.className="list";var lastDate="";
+  rows.slice(0,60).forEach(function(r){
+    if(r.date!==lastDate){lastDate=r.date;var p=r.date.split("-").map(Number);
+      var h=document.createElement("li");h.className="sdate";
+      h.textContent=p[1]+"月"+p[2]+"日("+DOW[new Date(p[0],p[1]-1,p[2]).getDay()]+")";ul.appendChild(h);}
+    var li=document.createElement("li"),a=document.createElement("a");
+    a.className="item";a.href=/^https?:/.test(r.link)?r.link:BASE+r.link;a.target="_blank";
+    a.rel=/^https?:/.test(r.link)?"nofollow sponsored noopener":"noopener";
+    var t=document.createElement("span");t.className="time";t.textContent=r.time||"";
+    var b=document.createElement("span");b.className="body";
+    var s=document.createElement("span");s.className="shop";s.textContent=r.shop;
+    b.appendChild(s);a.appendChild(t);a.appendChild(b);li.appendChild(a);ul.appendChild(li);
+  });
+  box.appendChild(ul);
+  if(rows.length>60){var more=document.createElement("p");more.className="note";
+    more.textContent="ほかにも"+(rows.length-60)+"件あります。名前を長くすると絞れます。";box.appendChild(more);}
+}
+$("brandSearch").addEventListener("input",renderSearch);
 renderMomo(); renderFilters(); renderDay(); renderGrid();
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}
 </script>
