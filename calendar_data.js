@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 09:34",
- "checked": "2026-12-26 09:34",
+ "updated": "2026-12-26 10:37",
+ "checked": "2026-12-26 10:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7365,6 +7365,56 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry1111.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "飲料",
+    "注目"
+   ],
+   "shop": "ブルーボトルコーヒー公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry982.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "キールズ公式通販",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry524.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "食品"
+   ],
+   "shop": "Befco（お煎餅のばかうけ）",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://befco-shop.jp/item.asp?id=451"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "その他"
+   ],
+   "shop": "京王百貨店公式",
+   "time": "10:00",
+   "tags": [
+    "速報",
+    "抽選"
+   ],
+   "link": "entry39.html"
   },
   {
    "date": "2026-12-26",
