@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 14:44",
- "checked": "2026-12-26 14:44",
+ "updated": "2026-12-26 21:54",
+ "checked": "2026-12-26 21:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7963,12 +7963,32 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "harapeco公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "https://harapeco-store.net/news/6b2cbe8a09582466a63186ba"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "レディース"
    ],
    "shop": "イーザッカマニア",
    "time": "0:00",
    "tags": [],
    "link": "entry353.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグ　いわきFC",
+   "time": "19:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-01",
