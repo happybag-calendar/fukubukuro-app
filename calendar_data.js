@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 10:37",
- "checked": "2026-12-26 10:37",
+ "updated": "2026-12-26 14:44",
+ "checked": "2026-12-26 14:44",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6736,6 +6736,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-23",
    "genres": [
+    "着物"
+   ],
+   "shop": "京都着物友禅",
+   "time": "",
+   "tags": [],
+   "link": "entry916.html"
+  },
+  {
+   "date": "2026-12-23",
+   "genres": [
     "食品"
    ],
    "shop": "Rakuten グルメ館",
@@ -7369,6 +7379,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "サボン公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry464.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "飲料",
     "注目"
    ],
@@ -7390,6 +7410,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry524.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "VENEX公式",
+   "time": "14:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1115.html"
   },
   {
    "date": "2026-12-26",
@@ -7445,6 +7477,18 @@ window.CAL_DATA = {
    "shop": "Jリーグ　アビスパ福岡",
    "time": "12:00",
    "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "その他"
+   ],
+   "shop": "Jリーグ　ジュビロ磐田",
+   "time": "12:00",
+   "tags": [
+    "抽選"
+   ],
    "link": "entry241.html"
   },
   {
@@ -8248,6 +8292,38 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry939.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "足立音右衛門公式",
+   "time": "12:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry462.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "京都祇園ににぎ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry966.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグ　アルビレックス新潟",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-01",
