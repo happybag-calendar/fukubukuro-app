@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 08:55",
- "checked": "2026-12-26 08:55",
+ "updated": "2026-12-26 09:34",
+ "checked": "2026-12-26 09:34",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7488,6 +7488,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "食品"
+   ],
+   "shop": "TastyTable FOOD",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry951.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "レディース"
    ],
    "shop": "SHOPLIST",
@@ -8158,6 +8168,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry556.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "寝具"
+   ],
+   "shop": "ふとんのタナカじぶんまくら",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry864.html"
   },
   {
    "date": "2027-01-01",
