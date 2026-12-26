@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 22:04",
- "checked": "2026-12-26 22:05",
+ "updated": "2026-12-27 03:01",
+ "checked": "2026-12-27 03:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7280,6 +7280,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "ジョンマスターオーガニック",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry550.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "ネイルの福袋一覧",
    "time": "12:00",
    "tags": [],
@@ -7379,6 +7389,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "玩具"
+   ],
+   "shop": "おままごと知育のウッディプッディ",
+   "time": "19:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry343.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "スポーツ"
    ],
    "shop": "マイプロテイン公式",
@@ -7397,6 +7419,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry464.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ジョンマスターオーガニック楽天市場店",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry550.html"
   },
   {
    "date": "2026-12-26",
@@ -7961,6 +7993,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "ストライプクラブ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry406.html"
   },
   {
    "date": "2027-01-01",
