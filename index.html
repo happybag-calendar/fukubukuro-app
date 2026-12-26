@@ -110,7 +110,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .news a:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .momo{position:relative;border:2px solid var(--red);border-radius:14px;padding:14px 16px;background:var(--card);display:flex;flex-direction:column;gap:10px}
 .momo .mh{display:flex;gap:10px;align-items:center}
-.momo img{flex:none;width:44px;height:44px;border-radius:10px}
+.momo .bubble{flex:none;width:44px;height:44px;color:var(--red)}
 .momo h2{font-size:clamp(14px,4.1vw,16px);color:var(--red);margin:0;line-height:1.4}
 .momo h2 .q{display:inline-block}
 .momo .md{font-size:13px;color:var(--mute)}
@@ -148,7 +148,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 
 <section class="momo" id="momoBox" aria-labelledby="momoTitle" hidden>
   <div class="mh">
-    <img src="icons/icon-192.png" alt="">
+    <svg class="bubble" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 6h32a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H22l-10 8v-8H8a6 6 0 0 1-6-6V12a6 6 0 0 1 6-6z"/><circle cx="15" cy="22" r="3" fill="var(--card)"/><circle cx="24" cy="22" r="3" fill="var(--card)"/><circle cx="33" cy="22" r="3" fill="var(--card)"/></svg>
     <div>
       <h2 id="momoTitle">モモGの<span class="q">「ちょっとちょっと得してチョ♪」</span></h2>
       <span class="md" id="momoDate"></span>
