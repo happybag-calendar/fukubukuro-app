@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-26 21:54",
- "checked": "2026-12-26 21:54",
+ "updated": "2026-12-26 22:04",
+ "checked": "2026-12-26 22:04",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7379,6 +7379,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "マイプロテイン公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1009.html"
+  },
+  {
+   "date": "2026-12-26",
+   "genres": [
     "コスメ"
    ],
    "shop": "サボン公式",
@@ -7987,6 +7999,16 @@ window.CAL_DATA = {
    ],
    "shop": "Jリーグ　いわきFC",
    "time": "19:00",
+   "tags": [],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグ　京都サンガFC",
+   "time": "18:00",
    "tags": [],
    "link": "entry241.html"
   },
