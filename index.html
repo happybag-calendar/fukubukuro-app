@@ -49,10 +49,13 @@ body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:17px
 padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
 header{display:flex;flex-direction:column;gap:10px}
-.hrow{display:flex;align-items:center;gap:14px}
-.owl{flex:none;width:72px;height:72px;border-radius:16px}
-.htitle{min-width:0;display:flex;flex-direction:column;gap:2px}
-h1{font-size:26px;margin:0;letter-spacing:.02em;line-height:1.25}
+.hrow{display:flex;align-items:flex-start;gap:14px}
+.owl{flex:none;width:112px;height:112px;border-radius:20px}
+.htitle{min-width:0;height:112px;display:flex;flex-direction:column;justify-content:space-between}
+h1{font-size:clamp(21px,6.8vw,26px);margin:0;letter-spacing:.02em;line-height:1.2;white-space:nowrap}
+.tagline{color:var(--gold);font-weight:700;font-size:clamp(16px,5vw,19px);line-height:1.25;white-space:nowrap}
+.trademark{font-size:12.5px;color:var(--mute);line-height:1.3;white-space:nowrap}
+.hupd{padding-left:126px;margin-top:-4px}
 .themebar{display:flex;width:100%;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
 .themebar button{flex:1;font:inherit;font-size:15px;font-weight:700;padding:5px 0;min-height:32px;border:0;background:transparent;color:var(--mute);cursor:pointer}
 .themebar button[aria-pressed="true"]{background:var(--red);color:var(--red-fg)}
@@ -134,7 +137,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .gl a{font-size:15px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--fg);text-decoration:none;min-height:40px;display:inline-flex;align-items:center;word-break:keep-all}
 .gl a:hover{border-color:var(--red)}
 .gl a:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
-.toplink{font-size:14px;color:var(--red);text-underline-offset:3px}
+.toplink{font-size:clamp(13px,4vw,14px);white-space:nowrap;color:var(--red);text-underline-offset:3px}
 .ad{text-align:center}
 .ad img{display:block;margin:0 auto;max-width:100%;height:auto;border:0}
 .adnote{margin:6px 0 0;font-size:12px;color:var(--mute);text-align:left}
@@ -142,7 +145,8 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <body>
 <main>
 <header>
-<div class="hrow"><img class="owl" src="icons/icon-192.png" alt="ふくろう君"><div class="htitle"><h1>福袋カレンダー</h1><a class="toplink" href="https://happy-bag.biz/#4" target="_blank" rel="noopener">WEB版カレンダーを見る ↗</a><span class="upd" id="upd"></span></div></div>
+<div class="hrow"><img class="owl" src="icons/icon-192.png" alt="ふくろう君"><div class="htitle"><h1>福袋カレンダー</h1><span class="tagline">365日チェック！</span><span class="trademark">登録商標 6169687号</span><a class="toplink" href="https://happy-bag.biz/#4" target="_blank" rel="noopener">WEB版カレンダーを見る ↗</a></div></div>
+<div class="hupd"><span class="upd" id="upd"></span></div>
 <div class="themebar" role="group" aria-label="背景の色を選ぶ"><button type="button" id="themeLight" aria-pressed="true">白</button><button type="button" id="themeDark" aria-pressed="false">黒</button></div>
 </header>
 
