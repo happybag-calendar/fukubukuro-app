@@ -38,10 +38,10 @@ try{document.documentElement.setAttribute("data-theme",localStorage.getItem("fbT
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
 /* 配置: 上に「本日の日程」、下に「月のカレンダー」。日付を押すと、その日の福袋が上に出る。 */
-:root{--bg:#fbf8f6;--fg:#241a18;--mute:#6c5f5b;--card:#ffffff;--line:#e6dcd8;--red:#b3261e;--red-fg:#ffffff;--gold:#b9831c;--today:#fde9e6;
+:root{--bg:#fbf8f6;--fg:#241a18;--mute:#6c5f5b;--card:#ffffff;--line:#e6dcd8;--red:#b3261e;--red-fg:#ffffff;--news-bg:#b3261e;--news-fg:#ffffff;--gold:#b9831c;--today:#fde9e6;
 --g1:#1f6fb2;--g2:#2e7d4f;--g3:#7a4fb0;--g4:#c2410c;--g5:#0f766e;--g6:#a1357a;--g7:#b45309;--g8:#4f46e5;--g9:#be123c;--g10:#0e7490;--g11:#65a30d;--g12:#9333ea;--g-other:#6c5f5b;
 --font:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif}
-:root[data-theme="dark"]{--bg:#000000;--fg:#f7f1ee;--mute:#c4b3ad;--card:#171212;--line:#453633;--red:#ff8a80;--red-fg:#2a0f0c;--gold:#e0ac4a;--today:#3a1f1c;
+:root[data-theme="dark"]{--bg:#000000;--fg:#f7f1ee;--mute:#c4b3ad;--card:#171212;--line:#453633;--red:#ff8a80;--red-fg:#2a0f0c;--news-bg:#ffd400;--news-fg:#2a2000;--gold:#e0ac4a;--today:#3a1f1c;
 --g1:#6fb4ee;--g2:#6fcf94;--g3:#bf9cf0;--g4:#ff9a62;--g5:#5fd0c4;--g6:#f08bc8;--g7:#f5b35c;--g8:#9ea2ff;--g9:#ff8aa0;--g10:#5fd0e0;--g11:#a3e635;--g12:#d8b4fe;--g-other:#b3a29d;color-scheme:dark}
 [hidden]{display:none!important}
 html,body{margin:0}
@@ -75,7 +75,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .item{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none;color:inherit;min-height:56px}
 .item:hover{border-color:var(--red)}
 .time{flex:none;width:72px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--red)}
-.time.news{background:var(--red);color:var(--red-fg);border-radius:6px;text-align:center;padding:4px 0;display:flex;flex-direction:column;line-height:1.2}
+.time.news{background:var(--news-bg);color:var(--news-fg);border-radius:6px;text-align:center;padding:4px 0;display:flex;flex-direction:column;line-height:1.2}
 .time.news small{font-size:12px;font-weight:500}
 .time.unknown{color:var(--mute);font-size:14px}
 .time.open{color:#1f7a3a;font-size:15px}
