@@ -320,6 +320,9 @@ if(window.CAL_DATA&&window.CAL_DATA.updated){var D=window.CAL_DATA,ck=D.checked|
 function renderMomo(){
   // モモＧからのお知らせ(momo.js)。「×」で閉じた人には、同じ文章は二度出さない。文章を変えると、また出る。
   var m=window.MOMO; if(!m||!m.text)return;
+  // 日付が今日でない文章は出さない(日をまたいだら自動で空になる)
+  var dm=/(\d+)月(\d+)日/.exec(m.date||"");
+  if(dm&&(Number(dm[1])!==today.getMonth()+1||Number(dm[2])!==today.getDate()))return;
   var sig=(m.date||"")+"|"+m.text, KEY="momoClosed";
   try{if(localStorage.getItem(KEY)===sig)return;}catch(e){}
   if(m.title){var t=$("momoTitle"),i=m.title.indexOf("「");t.textContent=i>0?m.title.slice(0,i):m.title;
