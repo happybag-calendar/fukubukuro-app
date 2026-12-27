@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 03:01",
- "checked": "2026-12-27 06:43",
+ "updated": "2026-12-27 10:26",
+ "checked": "2026-12-27 10:26",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7458,18 +7458,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
-    "開催中"
-   ],
-   "shop": "VENEX公式",
-   "time": "14:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry1115.html"
-  },
-  {
-   "date": "2026-12-26",
-   "genres": [
     "食品"
    ],
    "shop": "Befco（お煎餅のばかうけ）",
@@ -7538,16 +7526,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-26",
    "genres": [
-    "開催中"
-   ],
-   "shop": "アドミラル公式通販",
-   "time": "",
-   "tags": [],
-   "link": "entry919.html"
-  },
-  {
-   "date": "2026-12-26",
-   "genres": [
     "スポーツ"
    ],
    "shop": "MTGリカバリーウエアのReD",
@@ -7612,16 +7590,6 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry921.html"
-  },
-  {
-   "date": "2026-12-26",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "チョコレートのカファレル公式",
-   "time": "",
-   "tags": [],
-   "link": "entry672.html"
   },
   {
    "date": "2026-12-26",
@@ -7754,14 +7722,24 @@ window.CAL_DATA = {
    "link": "https://www.asakuma.co.jp/"
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "genres": [
-    "レビュー"
+    "総合"
    ],
-   "shop": "アマノフーズ公式",
-   "time": "13:00",
+   "shop": "オンラインPARCO公式",
+   "time": "10:00",
    "tags": [],
-   "link": "entry593.html"
+   "link": "entry179.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry83.html"
   },
   {
    "date": "2026-12-27",
@@ -7778,10 +7756,60 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
+   "shop": "マイプロテイン公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1009.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "レビュー"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "13:00",
+   "tags": [],
+   "link": "entry593.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "VENEX公式",
+   "time": "14:00",
+   "tags": [],
+   "link": "entry1115.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
    "shop": "グランプラスチョコレート",
    "time": "",
    "tags": [],
    "link": "entry711.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "アドミラル公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry919.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "チョコレートのカファレル公式",
+   "time": "",
+   "tags": [],
+   "link": "entry672.html"
   },
   {
    "date": "2026-12-28",
