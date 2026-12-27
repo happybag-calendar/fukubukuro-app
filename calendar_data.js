@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 10:26",
- "checked": "2026-12-27 10:27",
+ "updated": "2026-12-27 10:29",
+ "checked": "2026-12-27 10:29",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7767,7 +7767,7 @@ window.CAL_DATA = {
     "レビュー"
    ],
    "shop": "アマノフーズ公式",
-   "time": "13:00",
+   "time": "",
    "tags": [],
    "link": "entry593.html"
   },
@@ -7777,7 +7777,7 @@ window.CAL_DATA = {
     "開催中"
    ],
    "shop": "VENEX公式",
-   "time": "14:00",
+   "time": "",
    "tags": [],
    "link": "entry1115.html"
   },
