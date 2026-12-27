@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 17:44",
- "checked": "2026-12-28 01:05",
+ "updated": "2026-12-28 03:28",
+ "checked": "2026-12-28 03:28",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7790,26 +7790,6 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
-   "shop": "マイプロテイン公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1009.html"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
-    "レビュー"
-   ],
-   "shop": "アマノフーズ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry593.html"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
-    "開催中"
-   ],
    "shop": "VENEX公式",
    "time": "",
    "tags": [],
@@ -7868,6 +7848,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry438.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "塩石鹸ショップ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry560.html"
   },
   {
    "date": "2026-12-28",
@@ -7931,6 +7921,26 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry92.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "マイプロテイン公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1009.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "レビュー"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2026-12-29",
