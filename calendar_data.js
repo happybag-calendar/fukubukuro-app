@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 11:07",
- "checked": "2026-12-27 11:07",
+ "updated": "2026-12-27 11:54",
+ "checked": "2026-12-27 11:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7724,6 +7724,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-27",
    "genres": [
+    "社会貢献"
+   ],
+   "shop": "フードロス対策と社会貢献団体への寄付するKuradashi",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry763.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
     "雑貨"
    ],
    "shop": "京王百貨店公式",
@@ -7752,6 +7764,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "食品"
+   ],
+   "shop": "タイカレーでおなじみのヤマモリ公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry836.html"
   },
   {
    "date": "2026-12-27",
