@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 11:54",
- "checked": "2026-12-27 11:55",
+ "updated": "2026-12-27 17:44",
+ "checked": "2026-12-27 17:44",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7828,26 +7828,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-27",
    "genres": [
-    "開催中"
-   ],
-   "shop": "アドミラル公式通販",
-   "time": "",
-   "tags": [],
-   "link": "entry919.html"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "チョコレートのカファレル公式",
-   "time": "",
-   "tags": [],
-   "link": "entry672.html"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
     "予告"
    ],
    "shop": "メンズ下着　G-STATION",
@@ -7997,22 +7977,22 @@ window.CAL_DATA = {
   {
    "date": "2026-12-29",
    "genres": [
-    "元金担保型"
-   ],
-   "shop": "牛角焼肉食堂",
-   "time": "",
-   "tags": [],
-   "link": "entry875.html"
-  },
-  {
-   "date": "2026-12-30",
-   "genres": [
     "食品"
    ],
    "shop": "タイの台所",
    "time": "0:00",
    "tags": [],
    "link": "entry975.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "元金担保型"
+   ],
+   "shop": "牛角焼肉食堂",
+   "time": "",
+   "tags": [],
+   "link": "entry875.html"
   },
   {
    "date": "2027-01-01",
