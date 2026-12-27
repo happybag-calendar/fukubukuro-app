@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-27 10:29",
- "checked": "2026-12-27 10:29",
+ "updated": "2026-12-27 11:07",
+ "checked": "2026-12-27 11:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7724,6 +7724,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-27",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "京王百貨店公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry39.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
     "総合"
    ],
    "shop": "オンラインPARCO公式",
@@ -7810,6 +7822,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry672.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "予告"
+   ],
+   "shop": "メンズ下着　G-STATION",
+   "time": "",
+   "tags": [
+    "予告"
+   ],
+   "link": "entry921.html"
   },
   {
    "date": "2026-12-28",
@@ -8181,6 +8205,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry362.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "下着"
+   ],
+   "shop": "メンズ下着アジアンクローゼット",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry921.html"
   },
   {
    "date": "2027-01-01",
@@ -8561,6 +8595,16 @@ window.CAL_DATA = {
    ],
    "shop": "FRONTIER",
    "time": "12:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "店舗"
+   ],
+   "shop": "Apple Store",
+   "time": "",
    "tags": [],
    "link": "entry151.html"
   },
