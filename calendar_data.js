@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-28 19:29",
- "checked": "2026-12-28 19:29",
+ "updated": "2026-12-29 03:57",
+ "checked": "2026-12-29 03:57",
  "entries": [
   {
    "date": "2026-12-01",
@@ -6809,6 +6809,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-24",
    "genres": [
+    "家電"
+   ],
+   "shop": "シャオミ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-24",
+   "genres": [
     "スポーツ",
     "激戦"
    ],
@@ -7940,6 +7950,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "レディース"
+   ],
+   "shop": "パルクローゼット公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry418.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "子供服"
    ],
    "shop": "モンキーパンツ",
@@ -7999,6 +8019,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1114.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "パルクローゼット公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry418.html"
   },
   {
    "date": "2026-12-29",
@@ -8253,6 +8283,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "食品"
+   ],
+   "shop": "Beisia（ベイシア）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry211.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "レディース"
    ],
    "shop": "イーザッカマニア",
@@ -8369,6 +8409,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry362.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "Pierrot（ピエロ）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry133.html"
   },
   {
    "date": "2027-01-01",
@@ -8874,6 +8924,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry241.html"
+  },
+  {
+   "date": "2027-01-05",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ラ・カスタ公式",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry631.html"
   },
   {
    "date": "2027-01-05",
