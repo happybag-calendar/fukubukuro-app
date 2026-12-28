@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-28 05:37",
- "checked": "2026-12-28 09:59",
+ "updated": "2026-12-28 14:41",
+ "checked": "2026-12-28 14:41",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7820,6 +7820,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "PC"
+   ],
+   "shop": "ソースネクスト公式",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry219.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "ファッション",
     "激アツ"
    ],
@@ -8025,6 +8037,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "PC"
+   ],
+   "shop": "ソースネクスト公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry219.html"
   },
   {
    "date": "2027-01-01",
