@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-28 18:33",
- "checked": "2026-12-28 18:33",
+ "updated": "2026-12-28 19:29",
+ "checked": "2026-12-28 19:29",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7820,6 +7820,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "湘南ベルマーレ",
+   "time": "18:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry241.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "下着"
    ],
    "shop": "GUNZE公式通販",
@@ -7914,6 +7926,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry300.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ヤーマン公式",
+   "time": "19:00",
+   "tags": [],
+   "link": "entry96.html"
   },
   {
    "date": "2026-12-28",
@@ -8169,6 +8191,56 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "モータースポーツのTOM'S",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry846.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "飲料"
+   ],
+   "shop": "BASILUR TEA JAPAN",
+   "time": "20:00",
+   "tags": [],
+   "link": "entry944.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "DEAN & DELUCA",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry604.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "東京みやげHANAGATAYA",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry215.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "野菜をMOTTO",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry728.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "キッチン"
    ],
    "shop": "プロキッチン",
@@ -8407,16 +8479,6 @@ window.CAL_DATA = {
    "time": "8:00",
    "tags": [],
    "link": "entry678.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
-    "飲料"
-   ],
-   "shop": "BASILUR TEA JAPAN",
-   "time": "20:00",
-   "tags": [],
-   "link": "entry944.html"
   },
   {
    "date": "2027-01-01",
