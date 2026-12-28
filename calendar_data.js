@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-28 14:41",
- "checked": "2026-12-28 14:41",
+ "updated": "2026-12-28 17:01",
+ "checked": "2026-12-28 17:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8017,6 +8017,18 @@ window.CAL_DATA = {
    "link": "entry875.html"
   },
   {
+   "date": "2026-12-30",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "ダークエンジェル公式",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry68.html"
+  },
+  {
    "date": "2027-01-01",
    "genres": [
     "家電"
@@ -8106,7 +8118,7 @@ window.CAL_DATA = {
     "ファッション"
    ],
    "shop": "海外ブランドのモダンブルー",
-   "time": "20:00",
+   "time": "0:00",
    "tags": [],
    "link": "entry294.html"
   },
@@ -8119,6 +8131,38 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "https://harapeco-store.net/news/6b2cbe8a09582466a63186ba"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "お洒落レイングッズのWPC",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry1116.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "マタニティの犬印本舗",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1117.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "プロキッチン",
+   "time": "0:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry977.html"
   },
   {
    "date": "2027-01-01",
