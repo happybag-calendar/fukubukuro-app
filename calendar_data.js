@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-28 17:01",
- "checked": "2026-12-28 17:01",
+ "updated": "2026-12-28 18:33",
+ "checked": "2026-12-28 18:33",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7820,6 +7820,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-28",
    "genres": [
+    "下着"
+   ],
+   "shop": "GUNZE公式通販",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry106.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
     "PC"
    ],
    "shop": "ソースネクスト公式",
@@ -7850,6 +7862,18 @@ window.CAL_DATA = {
    "time": "21:00",
    "tags": [],
    "link": "entry603.html"
+  },
+  {
+   "date": "2026-12-28",
+   "genres": [
+    "団体"
+   ],
+   "shop": "ドローンスクール東京",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1011.html"
   },
   {
    "date": "2026-12-28",
@@ -7933,16 +7957,6 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry92.html"
-  },
-  {
-   "date": "2026-12-28",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "マイプロテイン公式",
-   "time": "",
-   "tags": [],
-   "link": "entry1009.html"
   },
   {
    "date": "2026-12-28",
@@ -8695,6 +8709,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "ベガルタ仙台",
+   "time": "8:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-02",
