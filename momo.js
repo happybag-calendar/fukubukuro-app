@@ -8,18 +8,7 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "12月30日",
-  text: "0時からダークエンジェル公式、エスティローダーの福袋がスタート！\n10時からはVTコスメの初売り福袋です^^",
-  links: { "ダークエンジェル公式": "entry68.html", "エスティローダー": "entry306.html", "VTコスメ": "entry568.html" },
+  text: "0時からダークエンジェル公式、エスティローダーの福袋がスタート！\n10時からはVTコスメの初売り福袋です^^\n\n又、昨日からSNIDEL HOMEがSHIROHATOから数量限定で発売されます",
+  links: { "ダークエンジェル公式": "entry68.html", "エスティローダー": "entry306.html", "VTコスメ": "entry568.html", "SNIDEL HOME": "https://item.rakuten.co.jp/shirohato/b52shfk265100/" },
   link: ""
 };
-
-// 12月29日中はテレビ出演のお知らせを残す（次回更新時にこのブロックは削除可）。
-if (Date.now() < new Date(2026, 11, 30).getTime()) {
-  window.MOMO = {
-    title: "モモGの「ちょっとちょっと得してチョ♪」",
-    date: "12月29日",
-    text: "間もなく”ふるさと納税”も最終日！福袋も販売されてますので時間がある時にご覧ください^^\n\n0時からパルクローゼット、富士ホーロー、タイの台所があります。\n店舗では牛角焼肉食堂が開始されます\n\n※今晩のTBSテレビ「令和に足りないテレビ」に声で登場予定です",
-    links: { "ふるさと納税": "entry521.html", "パルクローゼット": "entry418.html", "富士ホーロー": "entry1114.html", "タイの台所": "entry975.html", "牛角焼肉食堂": "entry875.html" },
-    link: ""
-  };
-}
