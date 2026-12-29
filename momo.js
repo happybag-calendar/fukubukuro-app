@@ -8,7 +8,7 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "12月30日",
-  text: "0時からダークエンジェル公式、エスティローダーの福袋がスタート！\n10時からはVTコスメの初売り福袋です^^\n\n又、昨日からSNIDEL HOMEがSHIROHATOから数量限定で発売されます",
-  links: { "ダークエンジェル公式": "entry68.html", "エスティローダー": "entry306.html", "VTコスメ": "entry568.html", "SNIDEL HOME": "entry942.html" },
+  text: "いよいよ明日まで！故郷納税で福袋！\n\n0時からダークエンジェル公式、エスティローダーの福袋がスタート！\n10時からはVTコスメの初売り福袋です^^\n\n又、昨日からSNIDEL HOMEがSHIROHATOから数量限定で発売されます",
+  links: { "ダークエンジェル公式": "entry68.html", "エスティローダー": "entry306.html", "VTコスメ": "entry568.html", "SNIDEL HOME": "entry942.html", "故郷納税で福袋": "entry521.html" },
   link: ""
 };
