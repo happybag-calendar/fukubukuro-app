@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-29 19:52",
- "checked": "2026-12-29 19:52",
+ "updated": "2026-12-29 20:04",
+ "checked": "2026-12-29 20:04",
  "entries": [
   {
    "date": "2026-12-21",
@@ -1684,7 +1684,7 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
-   "shop": "SHIROHATO公式",
+   "shop": "SHIROHATO公式　スナイデルHOME",
    "time": "19:00",
    "tags": [
     "速報"
