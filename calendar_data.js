@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-29 19:49",
- "checked": "2026-12-29 19:49",
+ "updated": "2026-12-29 19:52",
+ "checked": "2026-12-29 19:52",
  "entries": [
   {
    "date": "2026-12-21",
@@ -1678,6 +1678,18 @@ window.CAL_DATA = {
     "予告"
    ],
    "link": "entry921.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "SHIROHATO公式",
+   "time": "19:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry300.html"
   },
   {
    "date": "2026-12-29",
