@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-29 16:41",
- "checked": "2026-12-29 16:41",
+ "updated": "2026-12-29 18:35",
+ "checked": "2026-12-29 18:35",
  "entries": [
   {
    "date": "2026-12-21",
@@ -233,6 +233,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry501.html"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "食品"
+   ],
+   "shop": "味の素グループ公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry892.html"
   },
   {
    "date": "2026-12-22",
@@ -1471,6 +1481,16 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
+   "shop": "味の素グループ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry892.html"
+  },
+  {
+   "date": "2026-12-27",
+   "genres": [
+    "開催中"
+   ],
    "shop": "VENEX公式",
    "time": "",
    "tags": [],
@@ -1822,6 +1842,26 @@ window.CAL_DATA = {
    "link": "entry68.html"
   },
   {
+   "date": "2026-12-30",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "歯科医院専売品のデンタルフィット",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry911.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "いきなりステーキ",
+   "time": "",
+   "tags": [],
+   "link": "https://hb.afl.rakuten.co.jp/ichiba/1de64407.fa2aa7c4.1de64408.3a60dea7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fikinaristeak%2Ffuku2026-2%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
+  },
+  {
    "date": "2027-01-01",
    "genres": [
     "家電"
@@ -1984,6 +2024,16 @@ window.CAL_DATA = {
    "time": "20:00",
    "tags": [],
    "link": "entry944.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ご当地"
+   ],
+   "shop": "高知県の変わり種福袋",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1029.html"
   },
   {
    "date": "2027-01-01",
@@ -2390,6 +2440,36 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry556.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "手芸"
+   ],
+   "shop": "ユザワヤ公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry974.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "伊勢志摩の真珠専門店 IsowaPearl",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1093.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "作業服専門店ライオン",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1121.html"
   },
   {
    "date": "2027-01-01",
