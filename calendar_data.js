@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-29 18:35",
- "checked": "2026-12-29 18:35",
+ "updated": "2026-12-29 19:49",
+ "checked": "2026-12-29 19:49",
  "entries": [
   {
    "date": "2026-12-21",
@@ -164,6 +164,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://www.kairikiya.co.jp/"
+  },
+  {
+   "date": "2026-12-22",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "味の素グループ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry892.html"
   },
   {
    "date": "2026-12-22",
@@ -1481,16 +1491,6 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
-   "shop": "味の素グループ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry892.html"
-  },
-  {
-   "date": "2026-12-27",
-   "genres": [
-    "開催中"
-   ],
    "shop": "VENEX公式",
    "time": "",
    "tags": [],
@@ -1844,12 +1844,42 @@ window.CAL_DATA = {
   {
    "date": "2026-12-30",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "エスティローダー公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry306.html"
+  },
+  {
+   "date": "2026-12-30",
+   "genres": [
     "日用品"
    ],
    "shop": "歯科医院専売品のデンタルフィット",
    "time": "0:00",
    "tags": [],
    "link": "entry911.html"
+  },
+  {
+   "date": "2026-12-30",
+   "genres": [
+    "食品"
+   ],
+   "shop": "おつまみ専門 神戸伍魚福",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1033.html"
+  },
+  {
+   "date": "2026-12-30",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "味の素グループ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry892.html"
   },
   {
    "date": "2026-12-31",
@@ -2045,6 +2075,37 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry951.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品",
+    "小売店"
+   ],
+   "shop": "アマノフーズの福袋",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry593.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "牛乳・ヨーグルトの伊都物語",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry992.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "1日4千人が行列!うどん本陣山田家",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry883.html"
   },
   {
    "date": "2027-01-01",
