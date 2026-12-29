@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-29 06:17",
- "checked": "2026-12-29 06:19",
+ "updated": "2026-12-29 11:07",
+ "checked": "2026-12-29 11:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -4064,6 +4064,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "明太子の福袋",
+   "time": "",
+   "tags": [],
+   "link": "entry251.html"
+  },
+  {
+   "date": "2026-12-11",
+   "genres": [
+    "食品"
+   ],
    "shop": "セルフィユ軽井沢",
    "time": "10:00",
    "tags": [
@@ -8011,22 +8021,36 @@ window.CAL_DATA = {
   {
    "date": "2026-12-29",
    "genres": [
+    "開催中"
+   ],
+   "shop": "あられお煎餅のもち吉",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry603.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
+    "食品"
+   ],
+   "shop": "明太子の福袋”島本”",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry251.html"
+  },
+  {
+   "date": "2026-12-29",
+   "genres": [
     "キッチン"
    ],
    "shop": "キッチンメーカー富士ホーロー",
    "time": "0:00",
    "tags": [],
    "link": "entry1114.html"
-  },
-  {
-   "date": "2026-12-29",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "あられお煎餅のもち吉",
-   "time": "",
-   "tags": [],
-   "link": "entry603.html"
   },
   {
    "date": "2026-12-29",
@@ -8296,6 +8320,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry215.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "靴下"
+   ],
+   "shop": "モンゴル良品ショップ MON",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1118.html"
   },
   {
    "date": "2027-01-01",
@@ -8939,10 +8973,10 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
-   "shop": "アマノフーズ公式",
-   "time": "13:00",
+   "shop": "よつ葉乳業",
+   "time": "9:00",
    "tags": [],
-   "link": "entry593.html"
+   "link": "entry989.html"
   },
   {
    "date": "2027-01-04",
@@ -8963,6 +8997,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry241.html"
+  },
+  {
+   "date": "2027-01-05",
+   "genres": [
+    "食品"
+   ],
+   "shop": "アマノフーズ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry593.html"
   },
   {
    "date": "2027-01-05",
