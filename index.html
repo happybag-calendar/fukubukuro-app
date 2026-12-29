@@ -236,6 +236,7 @@ function renderDay(){
   // 速報は一番上。そのあとは時間の早い順(時間不明・予告は最後)
   var isNews=function(r){return r.tags.indexOf("速報")>=0};
   var isOpen=function(r){return r.genres.indexOf("開催中")>=0||r.tags.indexOf("開催中")>=0};
+  var isShop=function(r){return r.genres.indexOf("店舗")>=0||r.tags.indexOf("店舗")>=0};
   var isNov=function(r){return r.genres.concat(r.tags).some(function(x){return x.indexOf("ノベルティ")>=0})};
   var rows=byDay(sel).filter(ok).sort(function(a,b){
     var na=isNews(a)?0:1, nb=isNews(b)?0:1; if(na!==nb)return na-nb;
@@ -253,11 +254,12 @@ function renderDay(){
     else if(r.genres.indexOf("予告")>=0){t.textContent="予告";t.style.color="var(--gold)";}
     else if(isOpen(r)){t.textContent="開催中";t.classList.add("open");}
     else if(isNov(r)){t.textContent="ノベルティ";t.classList.add("nov");}
+    else if(isShop(r)){t.textContent="店舗";t.classList.add("tenpo");t.style.color=color("店舗");}
     else{t.textContent="時間不明";t.classList.add("unknown");}
     var b=document.createElement("span"); b.className="body";
     var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;
     var tg=document.createElement("span"); tg.className="tags";
-    r.genres.concat(r.tags.filter(function(t){return r.genres.indexOf(t)<0&&t!=="速報"})).filter(function(x){if(r.time||isNews(r))return true; if(x==="開催中")return false; if(x.indexOf("ノベルティ")>=0&&!isOpen(r))return false; return true;}).forEach(function(x){var e=document.createElement("span");e.className="tag";e.textContent=x;e.style.color=r.genres.indexOf(x)>=0?color(x):"var(--red)";tg.appendChild(e);});
+    r.genres.concat(r.tags.filter(function(t){return r.genres.indexOf(t)<0&&t!=="速報"})).filter(function(x){if(r.time||isNews(r))return true; if(x==="開催中")return false; if(x==="店舗"&&!isOpen(r)&&!isNov(r))return false; if(x.indexOf("ノベルティ")>=0&&!isOpen(r))return false; return true;}).forEach(function(x){var e=document.createElement("span");e.className="tag";e.textContent=x;e.style.color=r.genres.indexOf(x)>=0?color(x):"var(--red)";tg.appendChild(e);});
     b.appendChild(s); b.appendChild(tg); a.appendChild(t); a.appendChild(b); li.appendChild(a); ul.appendChild(li);
   });
 }
