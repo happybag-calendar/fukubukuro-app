@@ -127,6 +127,13 @@ def parse(html, today):
     return entries
 
 
+def keep_past(entries, old_entries, today):
+    """HPから消えた、終わった日の日程を、アプリには残す(HPに載っている一番古い日より前の分だけ)。"""
+    first = min(e["date"] for e in entries)
+    limit = min(first, today.isoformat())
+    return [e for e in old_entries if e["date"] < limit] + entries
+
+
 def main():
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     entries = parse(load_html(), today)
@@ -139,6 +146,7 @@ def main():
         try:
             old = OUT.read_text(encoding="utf-8")
             old = json.loads(old[old.index("{"):old.rindex("}") + 1])
+            entries = keep_past(entries, old.get("entries", []), today)
             if old.get("entries") == entries:
                 changed, same = old.get("updated", now), True
         except Exception:
