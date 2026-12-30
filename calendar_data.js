@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-30 18:19",
- "checked": "2026-12-30 18:19",
+ "updated": "2026-12-30 20:34",
+ "checked": "2026-12-30 20:34",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8442,6 +8442,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "蔵王チーズ公式",
+   "time": "9:00",
+   "tags": [],
+   "link": "entry898.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
    "shop": "足立音右衛門公式",
    "time": "12:00",
    "tags": [
@@ -8546,6 +8556,16 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
+   "shop": "海外ブランドのモダンブルー",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry294.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
    "shop": "AZULL BY MOUSSY公式",
    "time": "0:00",
    "tags": [],
@@ -8596,20 +8616,20 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
-   "shop": "海外ブランドのモダンブルー",
-   "time": "0:00",
-   "tags": [],
-   "link": "entry294.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
-    "ファッション"
-   ],
    "shop": "harapeco公式",
    "time": "12:00",
    "tags": [],
    "link": "https://harapeco-store.net/news/6b2cbe8a09582466a63186ba"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "子供"
+   ],
+   "shop": "フェフェ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry829.html"
   },
   {
    "date": "2027-01-01",
@@ -8951,6 +8971,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1002.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "日用品"
+   ],
+   "shop": "スチームクリーム公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry475.html"
   },
   {
    "date": "2027-01-01",
