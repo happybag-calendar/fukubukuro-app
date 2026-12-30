@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 07:01",
- "checked": "2026-12-31 07:01",
+ "updated": "2026-12-31 07:05",
+ "checked": "2026-12-31 07:05",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8239,9 +8239,19 @@ window.CAL_DATA = {
     "故郷"
    ],
    "shop": "ふるさと納税で福袋",
-   "time": "",
+   "time": "6:00",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "ご当地"
+   ],
+   "shop": "高知県の変わり種福袋",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1029.html"
   },
   {
    "date": "2026-12-31",
