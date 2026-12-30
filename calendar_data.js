@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-30 07:37",
- "checked": "2026-12-30 09:32",
+ "updated": "2026-12-30 14:18",
+ "checked": "2026-12-30 14:18",
  "entries": [
   {
    "date": "2026-12-21",
@@ -2091,6 +2091,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "美容健康"
+   ],
+   "shop": "CBDオイルのネイチャーカーン公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry587.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "食品"
    ],
    "shop": "京都祇園ににぎ",
@@ -2434,6 +2444,26 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "A BATHING APE",
+   "time": "",
+   "tags": [],
+   "link": "entry349.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "元町キタムラ公式",
+   "time": "",
+   "tags": [],
+   "link": "https://www.motomachi-kitamura.com/"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "メンズ"
    ],
    "shop": "高級シャツのCHOYA",
@@ -2510,6 +2540,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry575.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ジュリーク公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry579.html"
   },
   {
    "date": "2027-01-01",
@@ -2596,10 +2636,30 @@ window.CAL_DATA = {
    "genres": [
     "スポーツ"
    ],
+   "shop": "読売巨人軍",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry242.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
    "shop": "モータースポーツのTOM'S",
    "time": "0:00",
    "tags": [],
    "link": "entry846.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "名古屋グランパスエイト",
+   "time": "19:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-01",
@@ -2652,6 +2712,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry977.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "キッチン"
+   ],
+   "shop": "栗原はるみのゆとりの空間公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "https://www.yutori.co.jp/shop/e/eluckybag/"
   },
   {
    "date": "2027-01-01",
@@ -2934,6 +3004,16 @@ window.CAL_DATA = {
    "time": "15:00",
    "tags": [],
    "link": "entry523.html"
+  },
+  {
+   "date": "2027-01-03",
+   "genres": [
+    "総合"
+   ],
+   "shop": "高島屋百貨店",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry13.html"
   },
   {
    "date": "2027-01-04",
