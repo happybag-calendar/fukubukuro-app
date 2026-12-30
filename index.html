@@ -141,9 +141,6 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .gl a:hover{background:var(--c);color:#fff}
 .gl a:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .toplink{font-size:clamp(13px,4vw,14px);white-space:nowrap;color:var(--red);text-underline-offset:3px}
-.ad{text-align:center}
-.ad img{display:block;margin:0 auto;max-width:100%;height:auto;border:0}
-.adnote{margin:6px 0 0;font-size:12px;color:var(--mute);text-align:left}
 .endsec{border-top:2px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
 .endsec[hidden]{display:none}
 .endsec h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px}
@@ -216,6 +213,12 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .soon:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .endcal .edate .left{display:inline-block;margin-left:8px;background:var(--end);color:var(--end-fg);font-size:13px;border-radius:4px;padding:1px 8px}
 /* お気に入り(わたしの福袋) */
+.search{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px 14px}
+.search label{display:flex;align-items:center;gap:8px;line-height:1.4}
+.search label svg{flex:none;width:20px;height:20px;color:var(--mute);fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+.search input:not(:focus-visible){border-color:color-mix(in srgb,var(--mute) 55%,var(--card))}
+#searchResults:empty{display:none}
+.pr{display:inline-block;margin-left:6px;padding:0 5px;border:1px solid var(--mute);border-radius:4px;color:var(--mute);font-size:12px;font-weight:700;line-height:1.5;vertical-align:middle}
 :root{--fav:#8a5a00;--fav-on:#e0a000;--fav-band:#4a3426;--fav-band-fg:#ffffff}
 :root[data-theme="dark"]{--fav:#ffd65c;--fav-on:#ffd65c;--fav-band:#f3e2c4;--fav-band-fg:#2a1c10}
 li.rowf{position:relative}
@@ -267,13 +270,8 @@ li.rowf>.item{padding-right:56px}
   <a class="mlink" id="momoLink" target="_blank" rel="noopener" hidden>くわしく見る ↗</a>
   <button class="mx" id="momoClose" type="button" aria-label="このお知らせを閉じる">×</button>
 </section>
-<!-- 楽天アフィリエイト バナー(PR) -->
-<section class="ad" aria-label="広告">
-<a href="https://hb.afl.rakuten.co.jp/hsc/4209ca49.3e14d221.14e1269b.ee5d5f7f/?link_type=pict&ut=eyJwYWdlIjoic2hvcCIsInR5cGUiOiJwaWN0IiwiY29sIjoxLCJjYXQiOiI0NCIsImJhbiI6Mjc5NDg1OCwiYW1wIjpmYWxzZX0%3D" target="_blank" rel="nofollow sponsored noopener"><img src="https://hbb.afl.rakuten.co.jp/hsb/4209ca49.3e14d221.14e1269b.ee5d5f7f/?me_id=1&me_adv_id=2794858&t=pict" width="468" height="60" alt="楽天市場" title=""></a>
-<p class="adnote">PR </p>
-</section>
 <section class="search" aria-label="ブランド名で探す">
-<label for="brandSearch">ブランド名で探す</label>
+<label for="brandSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>ブランド名で探す</label>
 <input id="brandSearch" type="search" placeholder="例:ジェラピケ、ケンタ、マクド" autocomplete="off">
 <div id="searchResults" aria-live="polite"></div>
 </section>
@@ -370,6 +368,9 @@ function saveFavs(){
   renderFavs();
 }
 function dropFav(k){favs=favs.filter(function(f){return f.k!==k});saveFavs();document.querySelectorAll("li.rowf>.acts").forEach(function(x){x.remove()});}
+/* アフィリエイトリンクの店には、店名の横に「PR」を自動で付ける */
+var AFF=/^https?:\/\/([^\/]*\.)?(hb\.afl\.rakuten\.co\.jp|a\.r10\.to|a8\.net|moshimo\.com|valuecommerce\.com|valuecommerce\.ne\.jp|accesstrade\.net|linksynergy\.com|felmat\.net|afi-b\.com|amzn\.to)\/|^https?:\/\/([^\/]*\.)?amazon\.co\.jp\/.*[?&]tag=/i;
+function addPR(el,link){if(!AFF.test(link||""))return;var p=document.createElement("span");p.className="pr";p.textContent="PR";el.appendChild(p)}
 function addStar(li,r,kind){
   var k=fkey(r,kind), b=document.createElement("button"); li.className="rowf";
   b.type="button"; b.className="star"; b.dataset.k=k; b.innerHTML=STAR; b.setAttribute("aria-label",r.shop+"をわたしの福袋に入れる"); b.setAttribute("aria-pressed",String(isFav(k)));
@@ -416,7 +417,7 @@ function renderFavs(){
     li.className="fi"+(x.old?" x":end?" e":""); l.className="lab";
     if(x.old){l.textContent=f.kind==="end"?"終了":"開始済み";}
     else{sm.textContent=end?"締切":"開始";l.appendChild(sm);l.appendChild(document.createTextNode(n===0?"今日":n===1?"明日":"あと"+n+"日"));}
-    a.href=/^https?:/.test(f.link)?f.link:BASE+f.link;a.target="_blank";a.rel=/^https?:/.test(f.link)?"nofollow sponsored noopener":"noopener";a.textContent=f.shop;
+    a.href=/^https?:/.test(f.link)?f.link:BASE+f.link;a.target="_blank";a.rel=/^https?:/.test(f.link)?"nofollow sponsored noopener":"noopener";a.textContent=f.shop;addPR(a,f.link);
     var w={kind:end||f.kind==="end"?"end":"start",date:v.date,time:v.time};
     d.textContent=whenText(w)+(!end&&x.e?" / 締切 "+md(x.e.date)+(x.e.time?" "+x.e.time:""):"");a.appendChild(d);
     li.appendChild(l);li.appendChild(a);li.appendChild(acts({k:f.k,kind:w.kind,date:v.date,time:v.time||"",shop:f.shop,link:f.link}));ul.appendChild(li);
@@ -451,7 +452,7 @@ function endRow(r){
   var t=document.createElement("span"); t.className="time end";
   if(r.time){t.textContent=r.time;var m=document.createElement("small");m.textContent="まで";t.appendChild(m);}else{t.textContent="終日";}
   var b=document.createElement("span"); b.className="body";
-  var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop; b.appendChild(s);
+  var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;addPR(s,r.link); b.appendChild(s);
   if(r.note){var n=document.createElement("span"); n.className="enote"; n.textContent=r.note; b.appendChild(n);}
   a.appendChild(t); a.appendChild(b); li.appendChild(a); addStar(li,r,"end"); return li;
 }
@@ -499,7 +500,7 @@ function renderDay(){
     var hh=parseInt(r.time,10);
     a.className="item slot "+(isNews(r)?"s-news":r.time&&!isNaN(hh)?(hh<10?"s-night":hh<12?"s-am":hh<18?"s-pm":"s-eve"):r.genres.indexOf("予告")>=0?"s-notice":isOpen(r)?"s-open":isShop(r)&&!isNov(r)?"s-shop":"s-none");
     var b=document.createElement("span"); b.className="body";
-    var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;
+    var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;addPR(s,r.link);
     var tg=document.createElement("span"); tg.className="tags";
     r.genres.concat(r.tags.filter(function(t){return r.genres.indexOf(t)<0&&t!=="速報"})).filter(function(x){if(r.time||isNews(r))return true; if(x==="開催中")return false; if(x==="店舗"&&!isOpen(r)&&!isNov(r))return false; if(x.indexOf("ノベルティ")>=0&&!isOpen(r))return false; return true;}).forEach(function(x){var e=document.createElement("span");e.className="tag";e.textContent=x;e.style.color=r.genres.indexOf(x)>=0?color(x):"var(--red)";tg.appendChild(e);});
     b.appendChild(s); b.appendChild(tg); a.appendChild(t); a.appendChild(b); li.appendChild(a); addStar(li,r,"start"); ul.appendChild(li);
@@ -688,7 +689,7 @@ function renderSearch(){
     a.rel=/^https?:/.test(r.link)?"nofollow sponsored noopener":"noopener";
     var t=document.createElement("span");t.className="time";t.textContent=r.time||"";
     var b=document.createElement("span");b.className="body";
-    var s=document.createElement("span");s.className="shop";s.textContent=r.shop;
+    var s=document.createElement("span");s.className="shop";s.textContent=r.shop;addPR(s,r.link);
     b.appendChild(s);a.appendChild(t);a.appendChild(b);li.appendChild(a);addStar(li,r,"start");ul.appendChild(li);
   });
   if(pastRows.length){
@@ -698,7 +699,7 @@ function renderSearch(){
       a.className="item";a.href=BASE+r.link;a.target="_blank";a.rel="noopener";
       var t=document.createElement("span");t.className="time past";t.textContent=p[1]+"/"+p[2];
       var b=document.createElement("span");b.className="body";
-      var s=document.createElement("span");s.className="shop";s.textContent=r.shop;b.appendChild(s);
+      var s=document.createElement("span");s.className="shop";s.textContent=r.shop;addPR(s,r.link);b.appendChild(s);
       var tg=document.createElement("span");tg.className="tags";var g=document.createElement("span");g.className="tag";g.style.color="var(--mute)";
       var hm=r.time?r.time.split(":"):null;
       g.textContent="開始済み"+(hm?"・"+Number(hm[0])+"時"+(hm[1]!=="00"?hm[1]+"分":""):"");tg.appendChild(g);b.appendChild(tg);
