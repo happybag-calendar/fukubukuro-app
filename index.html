@@ -141,6 +141,15 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .ad{text-align:center}
 .ad img{display:block;margin:0 auto;max-width:100%;height:auto;border:0}
 .adnote{margin:6px 0 0;font-size:12px;color:var(--mute);text-align:left}
+.endsec{border-top:2px dashed var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.endsec[hidden]{display:none}
+.endsec h3{margin:0;font-size:17px;display:flex;align-items:center;gap:8px}
+.endsec h3 .bdg{background:var(--fg);color:var(--bg);font-size:12px;border-radius:4px;padding:2px 7px}
+.endsec .item{min-height:48px;padding:8px 12px}
+.time.end{color:var(--fg);font-size:15px}
+.time.end small{display:block;font-size:11px;color:var(--mute);font-weight:500}
+.endsec .enote{font-size:13px;color:var(--mute)}
+.endsec .more{font-size:14px;color:var(--red);font-weight:700;text-underline-offset:3px}
 </style></head>
 <body>
 <main>
@@ -176,6 +185,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
   <div class="dayhead"><h2 id="dayTitle">本日の日程</h2><span class="sub" id="daySub"></span></div>
   <div class="filters" id="filters" role="group" aria-label="ジャンルで絞る"></div>
   <ul class="list" id="list"></ul>
+  <div class="endsec" id="endSec" hidden><h3><span class="bdg">終了</span>この日で終わる福袋</h3><ul class="list" id="endList"></ul><a class="more" id="endMore" href="https://happy-bag.biz/entry1122.html" target="_blank" rel="noopener">終了日カレンダーを見る ›</a></div>
 </section>
 
 <section class="cal">
@@ -198,6 +208,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <script src="calendar_data.js"></script>
 <script src="momo.js"></script>
 <script src="genres_data.js"></script>
+<script src="end_data.js"></script>
 <script>
 var BASE="https://happy-bag.biz/";
 var PAL=["--g1","--g2","--g3","--g4","--g5","--g6","--g7","--g8","--g9","--g10","--g11","--g12"];
@@ -229,7 +240,27 @@ function renderFilters(){
     f.appendChild(b);
   });
 }
+function renderEnd(){
+  var all=(window.END_DATA&&window.END_DATA.entries)||[];
+  var rows=all.filter(function(r){return r.date===sel}).sort(function(a,b){return (a.time||"00:00").localeCompare(b.time||"00:00")});
+  var box=$("endSec"), ul=$("endList"); ul.innerHTML="";
+  if(!rows.length){box.hidden=true;return;}
+  box.hidden=false;
+  rows.slice(0,5).forEach(function(r){
+    var li=document.createElement("li"), a=document.createElement("a");
+    var ext=/^https?:/.test(r.link);
+    a.className="item"; a.href=ext?r.link:BASE+r.link; a.target="_blank"; a.rel="noopener";
+    var t=document.createElement("span"); t.className="time end";
+    if(r.time){t.textContent=r.time;var m=document.createElement("small");m.textContent="まで";t.appendChild(m);}else{t.textContent="終日";}
+    var b=document.createElement("span"); b.className="body";
+    var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop; b.appendChild(s);
+    if(r.note){var n=document.createElement("span"); n.className="enote"; n.textContent=r.note; b.appendChild(n);}
+    a.appendChild(t); a.appendChild(b); li.appendChild(a); ul.appendChild(li);
+  });
+  $("endMore").textContent=(rows.length>5?"ほか"+(rows.length-5)+"件・":"")+"終了日カレンダーを見る ›";
+}
 function renderDay(){
+  renderEnd();
   var p=sel.split("-").map(Number), dt=new Date(p[0],p[1]-1,p[2]);
   $("dayTitle").textContent=sel===todayKey?"本日の日程":p[1]+"月"+p[2]+"日の日程";
   $("daySub").textContent=p[1]+"月"+p[2]+"日("+DOW[dt.getDay()]+")";
