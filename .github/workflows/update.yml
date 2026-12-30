@@ -19,11 +19,13 @@ jobs:
         run: python build_genres.py || true
       - name: 検索用の一覧も更新する(失敗しても、日程の更新は続ける)
         run: python build_index.py || true
+      - name: すでに始まった福袋の一覧も更新する(失敗しても、日程の更新は続ける)
+        run: python build_past.py || true
       - name: 変わっていたら保存する
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add calendar_data.js genres_data.js search_index.js
+          for f in calendar_data.js genres_data.js search_index.js past_data.js; do if [ -f "$f" ]; then git add "$f"; fi; done
           if ! git diff --cached --quiet; then
             git commit -m "福袋カレンダーのデータを更新"
             git push
