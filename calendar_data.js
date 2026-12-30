@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-30 14:18",
- "checked": "2026-12-30 14:23",
+ "updated": "2026-12-30 16:51",
+ "checked": "2026-12-30 16:51",
  "entries": [
   {
    "date": "2026-12-21",
@@ -2650,6 +2650,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry846.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "Jリーグ　ヴィッセル神戸",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-01",
