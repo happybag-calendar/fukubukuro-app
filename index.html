@@ -436,7 +436,7 @@ function renderSearch(){
   var idx=(window.SEARCH_INDEX&&window.SEARCH_INDEX.items)||[], seenL={};
   var pages=idx.filter(function(p){if(seenL[p.l]||!hit(p.n))return false;seenL[p.l]=1;return true;});
   var past=(window.PAST_DATA&&window.PAST_DATA.entries)||[], seenP={};
-  var pastRows=past.filter(function(r){return r.date<todayKey&&(hit(r.shop)||(r.alt&&hit(r.alt)));})
+  var pastRows=past.filter(function(r){return r.date<todayKey&&(hit(r.shop)||(r.alt&&hit(r.alt)))&&!rows.some(function(x){return x.link===r.link;});})
     .filter(function(r){if(seenP[r.link])return false;seenP[r.link]=1;return true;}).slice(0,5);
   if(!rows.length&&!pages.length&&!pastRows.length){var e=document.createElement("p");e.className="empty";
     e.textContent="「"+q+"」の福袋は見つかりませんでした。";box.appendChild(e);return;}
