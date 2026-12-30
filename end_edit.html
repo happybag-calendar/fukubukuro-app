@@ -30,7 +30,7 @@ button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:12px 18px
 </style></head><body><main>
 <h1>終了日カレンダー かんたん入力</h1>
 <section class="box"><h2><label for="in">1. 福袋を足す</label></h2>
-<p class="hint">店の名前と終わる日を書くだけです。1行に1つ、何行でもまとめて入ります。</p>
+<p class="hint">店の名前と終わる日を書くだけです。名前と日付は、2行に分けても大丈夫です。いくつでもまとめて入ります。</p>
 <textarea id="in" aria-describedby="msg" placeholder="蔵王チーズ　1月3日17時まで&#10;八天堂　1月3日23:59（楽天市場店）"></textarea>
 <p style="margin:10px 0 0"><button class="red" id="add" type="button">足す</button></p>
 <p class="msg" id="msg" aria-live="polite"></p></section>
@@ -90,10 +90,17 @@ function parse(line){
   if(!shop)return{err:"店の名前がありません"};
   return{r:{date:date,time:time,shop:shop,link:findLink(shop),note:note}};
 }
+/* 店の名前と日付を2行に分けて書いたときは、1行につなげる */
+function pair(a){
+  var o=[],D="日付がありません",S="店の名前がありません";
+  for(var i=0;i<a.length;i++){var x=parse(a[i]).err,y=i+1<a.length?parse(a[i+1]).err:"";
+    if((x===D&&y===S)||(x===S&&y===D)){o.push(a[i].trim()+"　"+a[i+1].trim());i++}else o.push(a[i])}
+  return o;
+}
 function jp(k){var p=k.split("-").map(Number);return p[1]+"月"+p[2]+"日（"+DOW[new Date(p[0],p[1]-1,p[2]).getDay()]+(p[0]===2027&&p[1]===1&&p[2]===11?"・祝":"")+"）"}
 function say(el,t,c){el.textContent=t;el.className="msg "+c}
 $("add").onclick=function(){
-  var lines=$("in").value.split(/\n/).filter(function(x){return x.trim()}),bad=[],msg=[],o={add:[],del:[]};
+  var lines=pair($("in").value.split(/\n/).filter(function(x){return x.trim()})),bad=[],msg=[],o={add:[],del:[]};
   if(!lines.length){say($("msg"),"店の名前と終わる日を書いてください","ng");return}
   var have=current();
   lines.forEach(function(l){
