@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>終了日カレンダー かんたん入力</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f8;color:#1f2a33;font:17px/1.6 "Hiragino Sans","Yu Gothic UI","Noto Sans JP",Meiryo,sans-serif;padding:16px 12px 60px}
+main{max-width:760px;margin:0 auto}
+h1{font-size:23px;margin:0 0 14px}
+h2{font-size:19px;margin:0 0 8px}
+.box{background:#fff;border:1px solid #d5dde3;border-radius:10px;padding:16px;margin-bottom:16px}
+textarea,input{width:100%;font:inherit;padding:10px;border:2px solid #9fb0bd;border-radius:8px;background:#fff;color:inherit}
+textarea{min-height:104px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible{outline:3px solid #7fb2ff;outline-offset:1px}
+button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:12px 18px;cursor:pointer;min-height:48px}
+.red{background:#c8102e;color:#fff}.navy{background:#263746;color:#fff}.plain{background:#e4eaee;color:#1f2a33}
+.big{width:100%;font-size:20px;padding:16px}
+.small{padding:6px 14px;min-height:40px;font-size:15px}
+.hint{font-size:15px;color:#4d5b66;margin:6px 0 10px}
+.msg{margin:10px 0 0;font-weight:700;min-height:1.6em;white-space:pre-line}.ok{color:#17713a}.ng{color:#b3001b}
+.day{border:1px solid #d5dde3;border-radius:8px;overflow:hidden;margin-top:12px;background:#fff}
+.day h3{margin:0;background:#263746;color:#fff;font-size:16px;padding:6px 12px}
+.row{display:flex;align-items:center;gap:10px;padding:8px 12px;border-top:1px solid #e6ebef;flex-wrap:wrap}
+.row.new{background:#fff6cf}
+.t{min-width:52px;color:#c8102e;font-weight:700}.t.no{color:#6b7780;font-weight:400}
+.s{flex:1 1 200px;min-width:0;overflow-wrap:anywhere}.s small{display:block;color:#5b6872;font-size:13px}
+.warn{color:#b3001b}
+.edit{flex:1 1 100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:6px 0}
+.edit label{font-size:14px;font-weight:700}.edit .w{grid-column:1/-1}
+</style></head><body><main>
+<h1>終了日カレンダー かんたん入力</h1>
+<section class="box"><h2><label for="in">1. 福袋を足す</label></h2>
+<p class="hint">店の名前と終わる日を書くだけです。1行に1つ、何行でもまとめて入ります。</p>
+<textarea id="in" aria-describedby="msg" placeholder="蔵王チーズ　1月3日17時まで&#10;八天堂　1月3日23:59（楽天市場店）"></textarea>
+<p style="margin:10px 0 0"><button class="red" id="add" type="button">足す</button></p>
+<p class="msg" id="msg" aria-live="polite"></p></section>
+<section class="box"><h2>2. コピーして、SIRIUS2に貼る</h2>
+<p class="hint">終わった日は自動で消えます。前のカレンダーと、丸ごと入れ替えてください。</p>
+<button class="navy big" id="copy" type="button">全部コピー</button>
+<p class="msg" id="cmsg" aria-live="polite"></p>
+<textarea id="out" readonly hidden aria-label="コピー用のHTML"></textarea></section>
+<section class="box"><h2>今の一覧 <span id="n"></span></h2>
+<label for="q" class="hint">店の名前で探す</label><input id="q" type="search">
+<div id="list"></div>
+<p style="margin:16px 0 0"><button class="plain small" id="undo" type="button">今の変更を1つ戻す</button></p></section>
+</main>
+<script src="end_data.js"></script><script src="search_index.js"></script>
+<script>
+var $=function(i){return document.getElementById(i)},KEY="endEdit1",DOW="日月火水木金土";
+var base=((window.END_DATA||{}).entries||[]).slice(),IDX=((window.SEARCH_INDEX||{}).items||[]);
+var ops=load(),editing=null;
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ops))}catch(e){}}
+function id(r){return [r.date,r.time,r.shop,r.note].join("|")}
+function pad(n){return(n<10?"0":"")+n}
+var now=new Date(),today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+/* 変更は「足した・消した」の記録で持つ。サイトの内容が新しくなっても、上に重ねるだけで済む */
+function current(){
+  var m={};base.forEach(function(r){m[id(r)]=r});
+  ops.forEach(function(o){(o.del||[]).forEach(function(k){delete m[k]});(o.add||[]).forEach(function(r){m[id(r)]=r})});
+  return Object.keys(m).map(function(k){return m[k]}).filter(function(r){return r.date>=today})
+    .sort(function(a,b){return a.date.localeCompare(b.date)||(a.time||"").localeCompare(b.time||"")});
+}
+function half(s){return s.replace(/[０-９：／]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0xFEE0)})}
+function valid(y,m,d){var x=new Date(y,m-1,d);return x.getMonth()===m-1&&x.getDate()===d}
+function dateOf(m,d){
+  var y=now.getFullYear(),x=new Date(y,m-1,d);
+  if(now-x>60*864e5)y++;           // 2か月より前の日付は、来年のこととみなす
+  return valid(y,m,d)?y+"-"+pad(m)+"-"+pad(d):null;
+}
+function norm(s){return s.toLowerCase().replace(/【[^】]*】/g,"").replace(/(公式通販|公式オンライン|公式|楽天市場店|楽天|福袋|オンラインストア|オンライン)/g,"").replace(/[\s　・（）()\-]/g,"")}
+function findLink(shop){
+  var k=norm(shop);if(!k)return"";
+  var b=base.filter(function(r){return norm(r.shop)===k})[0];if(b)return b.link;
+  var e=IDX.filter(function(x){return norm(x.n)===k})[0];
+  if(!e&&k.length>=3){var c=IDX.filter(function(x){var n=norm(x.n);return n.length>=3&&(n.indexOf(k)>=0||k.indexOf(n)>=0)});if(c.length===1)e=c[0]}
+  return e?e.l:"";
+}
+function parse(line){
+  var s=half(line).replace(/^[\s　*＊・●\-]+/,"").trim();
+  var d=s.match(/(?:20\d\d年)?(\d{1,2})月(\d{1,2})日(?:\s*[（(][日月火水木金土祝・]+[）)])?/)||s.match(/(\d{1,2})\/(\d{1,2})(?:\s*[（(][日月火水木金土祝・]+[）)])?/);
+  if(!d)return{err:"日付がありません"};
+  var date=dateOf(+d[1],+d[2]);if(!date)return{err:"日付が正しくありません"};
+  s=s.replace(d[0]," ");
+  var t=s.match(/(\d{1,2}):(\d{2})/)||s.match(/(\d{1,2})時(?:(\d{1,2})分|(半))?/),time="";
+  if(t){var h=+t[1],mi=t[3]?30:+(t[2]||0);if(h>29||mi>59)return{err:"時間が正しくありません"};time=pad(h)+":"+pad(mi);s=s.replace(t[0]," ")}
+  var note="",p=s.match(/[（(]([^（）()]*)[）)]\s*(?:まで)?\s*$/);
+  if(p){note=p[1].trim();s=s.replace(p[0]," ")}
+  var shop=s.replace(/まで(?=[\s　]|$)/g," ").replace(/[\s　]+/g," ").trim();
+  if(!shop)return{err:"店の名前がありません"};
+  return{r:{date:date,time:time,shop:shop,link:findLink(shop),note:note}};
+}
+function jp(k){var p=k.split("-").map(Number);return p[1]+"月"+p[2]+"日（"+DOW[new Date(p[0],p[1]-1,p[2]).getDay()]+(p[0]===2027&&p[1]===1&&p[2]===11?"・祝":"")+"）"}
+function say(el,t,c){el.textContent=t;el.className="msg "+c}
+$("add").onclick=function(){
+  var lines=$("in").value.split(/\n/).filter(function(x){return x.trim()}),bad=[],msg=[],o={add:[],del:[]};
+  if(!lines.length){say($("msg"),"店の名前と終わる日を書いてください","ng");return}
+  var have=current();
+  lines.forEach(function(l){
+    var p=parse(l);
+    if(p.err){bad.push(l);msg.push("入りませんでした: "+l.trim()+"（"+p.err+"）");return}
+    if(p.r.date<today){bad.push(l);msg.push("もう終わった日です: "+l.trim());return}
+    if(have.concat(o.add).some(function(x){return x.date===p.r.date&&x.time===p.r.time&&x.shop===p.r.shop&&x.note===p.r.note})){msg.push("もう入っています: "+p.r.shop);return}
+    o.add.push(p.r);
+  });
+  if(o.add.length){ops.push(o);save();
+    msg.unshift(o.add.map(function(r){return"入りました: "+r.shop+"　"+jp(r.date)+(r.time?" "+r.time:"")+"まで"+(r.link?"":"　※リンクなし。下の「直す」で入れられます")}).join("\n"))}
+  $("in").value=bad.join("\n");say($("msg"),msg.join("\n"),bad.length?"ng":"ok");say($("cmsg"),"","");draw();
+};
+$("undo").onclick=function(){if(ops.length){ops.pop();save();editing=null;say($("cmsg"),"","");draw();say($("msg"),"1つ戻しました","ok")}else say($("msg"),"戻す変更はありません","ng")};
+$("q").oninput=draw;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function draw(){
+  var all=current(),q=$("q").value.trim().toLowerCase(),L=$("list"),day="",box,bk={};base.forEach(function(r){bk[id(r)]=1});
+  $("n").textContent="（"+all.length+"件）";$("out").hidden=true;L.textContent="";$("undo").hidden=!ops.length;
+  all.filter(function(r){return!q||(r.shop+r.note).toLowerCase().indexOf(q)>=0}).forEach(function(r){
+    if(r.date!==day){day=r.date;box=el("div","day");box.appendChild(el("h3","",jp(day)+" まで"));L.appendChild(box)}
+    var w=el("div","row"+(bk[id(r)]?"":" new"));
+    w.appendChild(el("span","t"+(r.time?"":" no"),r.time||"終日"));
+    var s=el("span","s",r.shop);if(r.note)s.appendChild(el("small","",r.note));if(!r.link)s.appendChild(el("small","warn","リンクなし"));w.appendChild(s);
+    var a=el("button","plain small","直す");a.type="button";a.setAttribute("aria-label",r.shop+"を直す");a.onclick=function(){editing=editing===id(r)?null:id(r);draw()};
+    var b=el("button","plain small","消す");b.type="button";b.setAttribute("aria-label",r.shop+"を消す");b.onclick=function(){ops.push({del:[id(r)]});save();draw();say($("cmsg"),"","");say($("msg"),"消しました: "+r.shop+"（間違えたら、一番下の「1つ戻す」）","ok")};
+    w.appendChild(a);w.appendChild(b);if(editing===id(r))w.appendChild(form(r));box.appendChild(w);
+  });
+}
+function form(r){
+  var f=el("div","edit"),v={};
+  [["shop","店の名前","w"],["day","終わる日（例 1月3日）",""],["time","時間（なければ空っぽ）",""],["note","ひとこと（例 楽天市場店）","w"],["link","リンク（例 entry898.html）","w"]].forEach(function(x){
+    var l=el("label",x[2],x[1]),i=el("input");i.value=x[0]==="day"?jp(r.date).replace(/（.*/,""):r[x[0]];l.appendChild(i);f.appendChild(l);v[x[0]]=i});
+  var e=el("p","msg w"),g=el("button","red small","これで直す");e.setAttribute("aria-live","polite");g.type="button";
+  g.onclick=function(){
+    var p=parse("店 "+v.day.value+" "+v.time.value);
+    if(p.err||!v.shop.value.trim()||(v.time.value.trim()&&!p.r.time)){say(e,p.err||(v.shop.value.trim()?"時間は 17:00 のように書いてください":"店の名前がありません"),"ng");return}
+    var k=v.link.value.trim().replace(/^https?:\/\/(www\.)?happy-bag\.biz\//,"").replace(/^\.\//,"");
+    if(k&&!/^(https?:\/\/|entry\d+\.html)/.test(k)){say(e,"リンクは entry898.html か https:// で始まる形です","ng");return}
+    ops.push({del:[id(r)],add:[{date:p.r.date,time:p.r.time,shop:v.shop.value.trim(),link:k,note:v.note.value.trim()}]});save();editing=null;say($("cmsg"),"","");draw();say($("msg"),"直しました: "+v.shop.value.trim(),"ok")};
+  f.appendChild(g);f.appendChild(e);return f;
+}
+/* SIRIUS2(Shift_JIS)で「?」に化ける文字は、番号の書き方に変える */
+var SJ=null;
+function sj(){if(SJ)return SJ;SJ={};try{var d=new TextDecoder("shift_jis");for(var a=0x81;a<=0xFC;a++){if(a>0x9F&&a<0xE0)continue;for(var b=0x40;b<=0xFC;b++){if(b!==0x7F)SJ[d.decode(new Uint8Array([a,b]))]=1}}}catch(e){SJ=null}return SJ}
+function esc(s){var t=sj();return Array.from(s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")).map(function(c){var n=c.codePointAt(0);return n<128||(n>=0xFF61&&n<=0xFF9F)||(t&&t[c])?c:"&#"+n+";"}).join("")}
+function html(){
+  var o="",day="",i=0;
+  current().forEach(function(r){
+    if(r.date!==day){if(day)o+="</div>";day=r.date;i=0;o+='<div style="margin-bottom:12px;border:1px solid #DDDDDD;border-radius:8px;overflow:hidden;"><div style="background-color:#263746;color:#FFFFFF;font-weight:bold;font-size:15px;padding:6px 10px;">'+jp(day)+' まで</div>'}
+    var n="<b>"+esc(r.shop)+"</b>",l=r.link&&(/^https?:/.test(r.link)?r.link:"./"+r.link);
+    o+='<div style="background-color:'+(i++%2?"#F3F6F8":"#FFFFFF")+';padding:8px 10px;font-size:15px;line-height:1.5;"><span style="display:inline-block;min-width:44px;'+(r.time?'color:#E60033;font-weight:bold;">'+r.time:'color:#888888;">終日')+"</span>"+(l?'<a href="'+esc(l)+'">'+n+"</a>":n)+(r.note?'<span style="display:block;font-size:12px;color:#666666;margin-left:48px;">'+esc(r.note)+"</span>":"")+"</div>"});
+  return day?o+"</div>":"";
+}
+$("copy").onclick=function(){
+  var h=html(),n=current().length,ok=function(){say($("cmsg"),"コピーしました（"+n+"件）。SIRIUS2に貼ってください","ok")};
+  var old=function(){var t=$("out");t.hidden=false;t.value=h;t.focus();t.select();var y=false;try{y=document.execCommand("copy")}catch(e){}if(y){t.hidden=true;ok()}else say($("cmsg"),"下の枠の文字を全部選んで、コピーしてください","ng")};
+  if(!h){say($("cmsg"),"コピーするものがありません","ng");return}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(h).then(ok,old);else old();
+};
+draw();
+</script></body></html>
