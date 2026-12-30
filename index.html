@@ -186,6 +186,35 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .panel{padding-inline:8px}
 .dayhead,.filters{margin-inline:-8px;padding-inline:12px}
 @media (max-width:680px){.panel{margin-inline:-8px}}
+/* 2つのカレンダーの見出し(開始日=赤 / 受付最終日=紺) */
+:root{--end:#263f6b;--end-fg:#ffffff;--end-bg:#e8eef9}
+:root[data-theme="dark"]{--end:#8db4f5;--end-fg:#0d1a30;--end-bg:#1b2740}
+.calband{margin:0;background:var(--red);color:var(--red-fg);border-radius:10px;padding:10px 14px;font-size:18px;line-height:1.4}
+.calband small{display:block;font-size:13px;font-weight:500}
+.endcal[hidden]{display:none}
+.endcal .calband{background:var(--end);color:var(--end-fg)}
+.endcal .cell.has{background:var(--end-bg)}
+.endcal .cell.has .count{color:var(--fg);font-weight:700}
+.endcal .cell.today{border-color:var(--end);background:var(--card)}
+.endcal .cell.today.has{background:var(--end-bg)}
+.endcal .cell[aria-pressed="true"]{outline-color:var(--end)}
+.endcal .edate{margin:6px 0 0;font-size:17px;color:var(--fg)}
+.endcal .item{min-height:48px;padding:8px 12px}
+.endcal .item:hover{border-color:var(--end)}
+.endcal .enote{font-size:13px;color:var(--mute)}
+.endcal .time{color:var(--end)}
+.endcal .more{font-size:14px;color:var(--end);font-weight:700;text-underline-offset:3px}
+/* まもなく終わる福袋(今日から1週間) */
+.soon{font:inherit;display:grid;grid-template-columns:82px minmax(0,1fr) auto;gap:12px;align-items:stretch;width:100%;padding:0 12px 0 0;border:1px solid var(--end);border-radius:10px;overflow:hidden;background:var(--card);color:var(--fg);text-align:left;cursor:pointer}
+.soon .left{background:var(--end);color:var(--end-fg);font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.soon.near .left{background:var(--news-bg);color:var(--news-fg)}
+.soon.near{border-color:var(--news-bg)}
+.soon .mid{padding:9px 0;display:flex;flex-direction:column;gap:2px;min-width:0}
+.soon .mid b{font-size:16px}
+.soon .mid span{font-size:13px;line-height:1.5;color:var(--mute)}
+.soon .go{align-self:center;font-size:20px;color:var(--end)}
+.soon:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.endcal .edate .left{display:inline-block;margin-left:8px;background:var(--end);color:var(--end-fg);font-size:13px;border-radius:4px;padding:1px 8px}
 </style></head>
 <body>
 <main>
@@ -221,10 +250,11 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
   <div class="dayhead"><h2 id="dayTitle">本日の日程</h2><span class="sub" id="daySub"></span></div>
   <div class="filters" id="filters" role="group" aria-label="ジャンルで絞る"></div>
   <ul class="list" id="list"></ul>
-  <div class="endsec" id="endSec" hidden><h3><span class="bdg">終了</span>この日で終わる福袋</h3><ul class="list" id="endList"></ul><a class="more" id="endMore" href="https://happy-bag.biz/entry1122.html" target="_blank" rel="noopener">終了日カレンダーを見る ›</a></div>
+  <div class="endsec" id="endSec" hidden><h3><span class="bdg" id="endBdg">終了</span><span id="endTitle">この日で終わる福袋</span></h3><ul class="list" id="endList"></ul><a class="more" id="endMore" href="https://happy-bag.biz/entry1122.html" target="_blank" rel="noopener">終了日カレンダーを見る ›</a></div>
 </section>
 
-<section class="cal">
+<section class="cal" aria-labelledby="startCalTitle">
+  <h2 class="calband" id="startCalTitle">福袋の開始日カレンダー<small>この日に予約・発売が始まる福袋</small></h2>
   <div class="calhead">
     <button class="nav" id="prev" type="button" aria-label="前の月">‹</button>
     <h2 id="monthTitle"></h2>
@@ -232,6 +262,19 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
   </div>
   <div class="grid" id="grid"></div>
   <div class="note">日付を押すと、その日の福袋が上に出ます。点の色はジャンルです。</div>
+</section>
+<section class="cal endcal" id="endCal" aria-labelledby="endCalTitle" hidden>
+  <h2 class="calband" id="endCalTitle">福袋の受付最終日カレンダー<small>この日で予約・販売・抽選の受付が終わる福袋</small></h2>
+  <div class="calhead">
+    <button class="nav" id="ePrev" type="button" aria-label="受付最終日の前の月">‹</button>
+    <h2 id="eMonth"></h2>
+    <button class="nav" id="eNext" type="button" aria-label="受付最終日の次の月">›</button>
+  </div>
+  <div class="grid" id="eGrid"></div>
+  <div class="note">日付を押すと、その日で終わる福袋が下に出ます。先に売り切れることもあります。</div>
+  <h3 class="edate" id="eDate" aria-live="polite"></h3>
+  <ul class="list" id="eList"></ul>
+  <a class="more" href="https://happy-bag.biz/entry1122.html" target="_blank" rel="noopener">終了日カレンダー(サイト)を見る ›</a>
 </section>
 <section class="genres" id="genres" aria-labelledby="gtitle">
   <h2 id="gtitle" class="band">楽天・Yahoo!・Amazon</h2>
@@ -280,23 +323,49 @@ function renderFilters(){
     f.appendChild(b);
   });
 }
+// あと何日か(今日まで・明日まで・あと3日)
+function leftDays(k){var p=k.split("-").map(Number);return Math.round((new Date(p[0],p[1]-1,p[2])-new Date(today.getFullYear(),today.getMonth(),today.getDate()))/864e5)}
+function leftText(n){return n===0?"今日まで":n===1?"明日まで":"あと"+n+"日"}
+// まもなく終わる福袋: 今日から1週間以内に終わる分を、日ごとに1行で出す。押すと、下の受付最終日カレンダーでその日を開く
+function renderSoon(all,ul){
+  var now=new Date(), hm=("0"+now.getHours()).slice(-2)+":"+("0"+now.getMinutes()).slice(-2), days={};
+  all.forEach(function(r){var n=leftDays(r.date);if(n<0||n>7||(n===0&&r.time&&r.time<hm))return;(days[r.date]=days[r.date]||[]).push(r);});
+  Object.keys(days).sort().forEach(function(k){
+    var p=k.split("-").map(Number), n=leftDays(k), v=days[k], names=[];
+    v.forEach(function(r){if(names.indexOf(r.shop)<0)names.push(r.shop)});
+    var li=document.createElement("li"), b=document.createElement("button"), l=document.createElement("span"), m=document.createElement("span"), t=document.createElement("b"), s=document.createElement("span"), g=document.createElement("span");
+    b.type="button"; b.className="soon"+(n<=1?" near":"");
+    l.className="left"; l.textContent=leftText(n); m.className="mid";
+    t.textContent=p[1]+"月"+p[2]+"日("+DOW[new Date(p[0],p[1]-1,p[2]).getDay()]+")まで "+v.length+"件";
+    s.textContent=names.slice(0,3).join("、")+(names.length>3?" ほか":""); g.className="go"; g.textContent="›"; g.setAttribute("aria-hidden","true");
+    m.appendChild(t); m.appendChild(s); b.appendChild(l); b.appendChild(m); b.appendChild(g);
+    b.onclick=function(){eSel=k;eView={y:p[0],m:p[1]};renderEndCal();$("eDate").scrollIntoView({block:"start",behavior:"smooth"});};
+    li.appendChild(b); ul.appendChild(li);
+  });
+  return Object.keys(days).length;
+}
+// 終わる福袋の1行(「本日の日程」の下と、受付最終日のカレンダーで使う)
+function endRow(r){
+  var li=document.createElement("li"), a=document.createElement("a");
+  var ext=/^https?:/.test(r.link);
+  a.className="item"; a.href=ext?r.link:BASE+r.link; a.target="_blank"; a.rel="noopener";
+  var t=document.createElement("span"); t.className="time end";
+  if(r.time){t.textContent=r.time;var m=document.createElement("small");m.textContent="まで";t.appendChild(m);}else{t.textContent="終日";}
+  var b=document.createElement("span"); b.className="body";
+  var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop; b.appendChild(s);
+  if(r.note){var n=document.createElement("span"); n.className="enote"; n.textContent=r.note; b.appendChild(n);}
+  a.appendChild(t); a.appendChild(b); li.appendChild(a); return li;
+}
 function renderEnd(){
   var all=(window.END_DATA&&window.END_DATA.entries)||[];
   var rows=all.filter(function(r){return r.date===sel}).sort(function(a,b){return (a.time||"00:00").localeCompare(b.time||"00:00")});
   var box=$("endSec"), ul=$("endList"); ul.innerHTML="";
+  var soon=sel===todayKey; $("endTitle").textContent=soon?"1週間以内に終わる福袋":"この日で終わる福袋"; $("endBdg").textContent=soon?"締切間近":"終了";
+  $("endMore").href=soon?"#endCal":"https://happy-bag.biz/entry1122.html"; $("endMore").target=soon?"":"_blank";
+  if(soon){box.hidden=!renderSoon(all,ul);$("endMore").textContent="受付最終日カレンダーを見る ›";return;}
   if(!rows.length){box.hidden=true;return;}
   box.hidden=false;
-  rows.slice(0,5).forEach(function(r){
-    var li=document.createElement("li"), a=document.createElement("a");
-    var ext=/^https?:/.test(r.link);
-    a.className="item"; a.href=ext?r.link:BASE+r.link; a.target="_blank"; a.rel="noopener";
-    var t=document.createElement("span"); t.className="time end";
-    if(r.time){t.textContent=r.time;var m=document.createElement("small");m.textContent="まで";t.appendChild(m);}else{t.textContent="終日";}
-    var b=document.createElement("span"); b.className="body";
-    var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop; b.appendChild(s);
-    if(r.note){var n=document.createElement("span"); n.className="enote"; n.textContent=r.note; b.appendChild(n);}
-    a.appendChild(t); a.appendChild(b); li.appendChild(a); ul.appendChild(li);
-  });
+  rows.slice(0,5).forEach(function(r){ul.appendChild(endRow(r))});
   $("endMore").textContent=(rows.length>5?"ほか"+(rows.length-5)+"件・":"")+"終了日カレンダーを見る ›";
 }
 function renderDay(){
@@ -357,6 +426,37 @@ function renderGrid(){
   })(d);}
 }
 function shift(n){view.m+=n;if(view.m<1){view.m=12;view.y--;}if(view.m>12){view.m=1;view.y++;}renderGrid();}
+// 受付最終日のカレンダー(end_data.js)。最初は、今日から一番近い最終日を選んでおく
+var ENDS=(window.END_DATA&&window.END_DATA.entries)||[], eSel="", eView=null;
+function endOn(k){return ENDS.filter(function(r){return r.date===k}).sort(function(a,b){return (a.time||"").localeCompare(b.time||"")})}
+function renderEndCal(){
+  if(!ENDS.length)return;
+  if(!eView){
+    var ds=ENDS.map(function(r){return r.date}).sort();
+    eSel=ds.filter(function(d){return d>=todayKey})[0]||ds[ds.length-1];
+    eView={y:Number(eSel.slice(0,4)),m:Number(eSel.slice(5,7))};
+  }
+  $("endCal").hidden=false; $("eMonth").textContent=eView.y+"年"+eView.m+"月";
+  var g=$("eGrid"); g.innerHTML="";
+  DOW.forEach(function(d){var e=document.createElement("div");e.className="dow";e.textContent=d;g.appendChild(e);});
+  var first=new Date(eView.y,eView.m-1,1).getDay(), days=new Date(eView.y,eView.m,0).getDate();
+  for(var i=0;i<first;i++){var bl=document.createElement("div");bl.className="cell blank";g.appendChild(bl);}
+  for(var d=1;d<=days;d++){(function(d){
+    var k=key(eView.y,eView.m,d), c=document.createElement("button"), n=document.createElement("span"), ct=document.createElement("span"), len=endOn(k).length;
+    c.type="button"; c.className="cell"+(len?" has":"")+(k===todayKey?" today":"");
+    c.setAttribute("aria-pressed",String(k===eSel)); c.setAttribute("aria-label",eView.m+"月"+d+"日 受付最終日の福袋 "+len+"件");
+    n.className="num"; n.textContent=d; ct.className="count"; ct.textContent=len?len+"件":""; c.appendChild(n); c.appendChild(ct);
+    c.onclick=function(){eSel=k;renderEndCal();$("eDate").scrollIntoView({block:"nearest",behavior:"smooth"});var b=$("eGrid").querySelector('[aria-pressed="true"]');if(b)b.focus({preventScroll:true});};
+    g.appendChild(c);
+  })(d);}
+  var p=eSel.split("-").map(Number), rows=endOn(eSel), ul=$("eList"); ul.innerHTML="";
+  $("eDate").textContent=p[1]+"月"+p[2]+"日("+DOW[new Date(p[0],p[1]-1,p[2]).getDay()]+")が最終日の福袋 "+rows.length+"件";
+  var ln=leftDays(eSel); if(ln>=0){var lb=document.createElement("span");lb.className="left";lb.textContent=leftText(ln);$("eDate").appendChild(lb);}
+  if(!rows.length){var li=document.createElement("li");li.className="empty";li.textContent="この日で終わる福袋の予定は、まだありません。";ul.appendChild(li);}
+  rows.forEach(function(r){ul.appendChild(endRow(r))});
+}
+function eShift(n){eView.m+=n;if(eView.m<1){eView.m=12;eView.y--;}if(eView.m>12){eView.m=1;eView.y++;}renderEndCal();}
+$("ePrev").onclick=function(){eShift(-1)}; $("eNext").onclick=function(){eShift(1)};
 var GROUPS=[
 ["ファッション",["メンズ","レディース","キッズ・ベビー","バッグ・小物","靴・シューズ","時計・腕時計","インナー・靴下"]],
 ["食品・飲み物",["食品","スイーツ・お菓子","水・お茶・紅茶","ワイン・ビール・洋酒","日本酒・焼酎"]],
@@ -521,7 +621,7 @@ function renderSearch(){
     more.textContent="ほかにも"+(rows.length-60)+"件あります。名前を長くすると絞れます。";box.appendChild(more);}
 }
 $("brandSearch").addEventListener("input",renderSearch);
-renderMomo(); renderFilters(); renderDay(); renderGrid();
+renderMomo(); renderFilters(); renderDay(); renderGrid(); renderEndCal();
 // 日付が変わったら自動で再読み込み(0時をまたいで開きっぱなしでも今日の日程になる)
 (function(){
   var startKey=todayKey;
