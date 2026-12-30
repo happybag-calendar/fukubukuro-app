@@ -13,7 +13,6 @@ window.END_DATA={"entries":[
 {"date": "2027-01-04", "time": "23:59", "shop": "東洋オリーブ", "link": "entry964.html", "note": ""},
 {"date": "2027-01-05", "time": "", "shop": "天下一品", "link": "https://www.tenkaippin.co.jp/", "note": "店頭・1,500円の福袋"},
 {"date": "2027-01-05", "time": "", "shop": "OWNDAYS", "link": "entry1083.html", "note": "オンライン・店舗"},
-{"date": "2027-01-05", "time": "", "shop": "三越・伊勢丹", "link": "entry619.html", "note": "福袋の予約（お楽しみ袋は1月11日まで）"},
 {"date": "2027-01-05", "time": "", "shop": "タイの台所", "link": "entry975.html", "note": "楽天市場店"},
 {"date": "2027-01-05", "time": "", "shop": "ORIHICA", "link": "https://www.mec-markis.jp/katsushika-kanamachi/event-campaign/3508/", "note": "MARK IS 葛飾かなまち店"},
 {"date": "2027-01-05", "time": "", "shop": "ビアードパパ", "link": "https://news.infoseek.co.jp/article/prtimes_000000447_000007024/", "note": "店舗"},
