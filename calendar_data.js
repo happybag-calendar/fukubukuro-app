@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-30 16:51",
- "checked": "2026-12-30 17:42",
+ "updated": "2026-12-30 18:19",
+ "checked": "2026-12-30 18:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8148,6 +8148,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry875.html"
+  },
+  {
+   "date": "2026-12-30",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "沖縄時間オリオンビール",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry933.html"
   },
   {
    "date": "2026-12-30",
