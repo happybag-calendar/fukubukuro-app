@@ -216,10 +216,12 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <script>
 var BASE="https://happy-bag.biz/";
 var PAL=["--g1","--g2","--g3","--g4","--g5","--g6","--g7","--g8","--g9","--g10","--g11","--g12"];
-var ENTRIES=(window.CAL_DATA&&window.CAL_DATA.entries)||[];
+var CAL_ENTRIES=(window.CAL_DATA&&window.CAL_DATA.entries)||[];
+// 年間予約日程(1月〜)の日程も、カレンダーに出す(トップページの日程より前の日の分だけ)
+var ENTRIES=CAL_ENTRIES.concat((function(){var y=(window.YEAR_DATA&&window.YEAR_DATA.entries)||[];if(!CAL_ENTRIES.length)return y;var first=CAL_ENTRIES.reduce(function(m,r){return r.date<m?r.date:m;},"9999-99-99");return y.filter(function(r){return r.date<first;});})());
 var $=function(id){return document.getElementById(id)};
 // ジャンル: 件数の多い順に6つまで色を付け、それ以外は「その他」にまとめる
-var counts={}; ENTRIES.forEach(function(r){r.genres.forEach(function(g){if(g!=="予告")counts[g]=(counts[g]||0)+1;});});
+var counts={}; CAL_ENTRIES.forEach(function(r){r.genres.forEach(function(g){if(g!=="予告")counts[g]=(counts[g]||0)+1;});});
 var TOP=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]}).slice(0,6);
 // 件数が少なくても、いつもボタンを出すジャンル(データにあるときだけ)
 var ALWAYS=["店舗","故郷","キッチン","寝具","玩具","日用品"];
@@ -430,13 +432,13 @@ function renderSearch(){
   if(!q)return;
   var terms=searchTerms(q);
   var hit=function(name){var s=normSearch(name);return terms.some(function(t){return s.indexOf(t)>=0;});};
-  var rows=ENTRIES.filter(function(r){return hit(r.shop);})
+  var rows=ENTRIES.filter(function(r){return r.date>=todayKey&&hit(r.shop);})
     .sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:(a.time||"99:99").localeCompare(b.time||"99:99");});
   // 日程に無くても、サイトの記事ページ(店名とリンクだけ)から探す
   var idx=(window.SEARCH_INDEX&&window.SEARCH_INDEX.items)||[], seenL={};
   var pages=idx.filter(function(p){if(seenL[p.l]||!hit(p.n))return false;seenL[p.l]=1;return true;});
   var past=(window.PAST_DATA&&window.PAST_DATA.entries)||[], seenP={};
-  var pastRows=past.filter(function(r){return r.date<todayKey&&(hit(r.shop)||(r.alt&&hit(r.alt)))&&!rows.some(function(x){return x.link===r.link;});})
+  var pastRows=past.filter(function(r){return r.date<todayKey&&(hit(r.shop)||(r.alt&&hit(r.alt)));})
     .filter(function(r){if(seenP[r.link])return false;seenP[r.link]=1;return true;}).slice(0,5);
   if(!rows.length&&!pages.length&&!pastRows.length){var e=document.createElement("p");e.className="empty";
     e.textContent="「"+q+"」の福袋は見つかりませんでした。";box.appendChild(e);return;}

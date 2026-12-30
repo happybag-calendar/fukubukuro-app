@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """福袋カレンダーの「年間予約日程」(category1)の月別ページを読み取って、
-アプリの検索用の past_data.js(すでに始まった福袋の、お店ごとの一番新しい日程)を作ります。
+アプリ用の past_data.js を作ります(検索用: お店ごとの一番新しい日程 / カレンダー用: 年間の日程すべて)。
 うまく読み取れなかったときは、今の past_data.js をそのまま残します(アプリは壊れません)。"""
 import datetime as dt
 import json
@@ -14,6 +14,7 @@ BASE = Path(__file__).resolve().parent
 SITE = "https://happy-bag.biz/"
 INDEX_URL = SITE + "category1/"
 OUT = BASE / "past_data.js"
+STATUS_WORDS = ["速報", "予告", "更新", "変更", "延期", "中止", "終了", "完売", "抽選", "先着", "人気"]
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; HappyBagCalendarOwner)"}
 
 
@@ -82,7 +83,16 @@ def parse_month(html, year, month):
             date = dt.date(year, month, day).isoformat()
         except ValueError:
             continue
-        out.append({"date": date, "time": time, "shop": shop,
+        genres = re.findall(r"【([^】]+)】", head)
+        tags = [w for w in STATUS_WORDS if w in after]
+        for w in list(genres):
+            if w in STATUS_WORDS:
+                genres.remove(w)
+                if w not in tags:
+                    tags.append(w)
+        if not genres:
+            genres = ["予告"] if "予告" in tags else ["その他"]
+        out.append({"date": date, "time": time, "shop": shop, "genres": genres, "tags": tags,
                     "link": re.search(r"(entry\d+\.html)", a["href"]).group(1)})
     return out
 
@@ -98,7 +108,15 @@ def main():
     except Exception as e:      # 読み取れなくても、今のファイルを残して終わる
         print("年間予約日程を読み取れませんでした:", e)
         return 0
-    rows = [r for r in rows if r["date"] < today.isoformat()]
+    # カレンダー用: 年間の日程をすべて(同じ日・同じ店・同じ時刻は1つに)
+    year, seen = [], set()
+    for r in sorted(rows, key=lambda r: (r["date"], r["time"] or "99:99")):
+        k = (r["date"], r["shop"], r["time"])
+        if k in seen:
+            continue
+        seen.add(k)
+        year.append({"date": r["date"], "genres": r["genres"], "shop": r["shop"], "time": r["time"], "tags": r["tags"], "link": r["link"]})
+    rows = [{"date": r["date"], "time": r["time"], "shop": r["shop"], "link": r["link"]} for r in rows if r["date"] < today.isoformat()]
     if len(rows) < 200:
         print(f"件数が想定外({len(rows)}件)なので、今のファイルを残します")
         return 0
@@ -120,14 +138,24 @@ def main():
     old = None
     if OUT.exists():
         try:
-            old = json.loads(OUT.read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";")).get("entries")
+            old = json.loads(OUT.read_text(encoding="utf-8").splitlines()[0].split("=", 1)[1].rstrip().rstrip(";")).get("entries")
         except Exception:
             old = None
-    if old == entries:
+    old_year = None
+    if OUT.exists():
+        try:
+            m = re.search(r"window\.YEAR_DATA = (.*);\s*$", OUT.read_text(encoding="utf-8"), re.S)
+            old_year = json.loads(m.group(1)).get("entries") if m else None
+        except Exception:
+            old_year = None
+    if old == entries and old_year == year:
         print(f"すでに始まった福袋の一覧は変わっていません({len(entries)}件)")
         return 0
-    payload = {"updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M"), "entries": entries}
-    OUT.write_text("window.PAST_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M")
+    payload = {"updated": now, "entries": entries}
+    OUT.write_text("window.PAST_DATA = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"
+                   + "window.YEAR_DATA = " + json.dumps({"updated": now, "entries": year}, ensure_ascii=False, separators=(",", ":")) + ";\n",
+                   encoding="utf-8")
     print(f"すでに始まった福袋の一覧を更新しました({len(entries)}件)")
     return 0
 
