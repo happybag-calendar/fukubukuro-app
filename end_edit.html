@@ -35,7 +35,7 @@ button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:12px 18px
 <p style="margin:10px 0 0"><button class="red" id="add" type="button">足す</button></p>
 <p class="msg" id="msg" aria-live="polite"></p></section>
 <section class="box"><h2>2. コピーして、SIRIUS2に貼る</h2>
-<p class="hint">終わった日は自動で消えます。前のカレンダーと、丸ごと入れ替えてください。</p>
+<p class="hint">SIRIUS2の「記事本文」の枠の中を1回押して、Ctrl+A(全部選ぶ)、Ctrl+V(貼る)で入れ替わります。赤い見出しも入っています。終わった日は自動で消えます。</p>
 <button class="navy big" id="copy" type="button">全部コピー</button>
 <p class="msg" id="cmsg" aria-live="polite"></p>
 <textarea id="out" readonly hidden aria-label="コピー用のHTML"></textarea></section>
@@ -147,13 +147,15 @@ function form(r){
 var SJ=null;
 function sj(){if(SJ)return SJ;SJ={};try{var d=new TextDecoder("shift_jis");for(var a=0x81;a<=0xFC;a++){if(a>0x9F&&a<0xE0)continue;for(var b=0x40;b<=0xFC;b++){if(b!==0x7F)SJ[d.decode(new Uint8Array([a,b]))]=1}}}catch(e){SJ=null}return SJ}
 function esc(s){var t=sj();return Array.from(s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")).map(function(c){var n=c.codePointAt(0);return n<128||(n>=0xFF61&&n<=0xFF9F)||(t&&t[c])?c:"&#"+n+";"}).join("")}
+/* 赤い見出しも一緒にコピーする(記事本文の枠を、丸ごと入れ替えられるように) */
+var HEAD='<div  style="color:#FAE71C;background-color:#FC0022;border:solid 3px #F085A3;padding:8px;" class="usrbox">\n<p style="text-align:center;"><span style="font-size:20px;"><b>2027年福袋カレンダー</b></span></p>\n</div>\n';
 function html(){
   var o="",day="",i=0;
   current().forEach(function(r){
     if(r.date!==day){if(day)o+="</div>";day=r.date;i=0;o+='<div style="margin-bottom:12px;border:1px solid #DDDDDD;border-radius:8px;overflow:hidden;"><div style="background-color:#263746;color:#FFFFFF;font-weight:bold;font-size:15px;padding:6px 10px;">'+jp(day)+' まで</div>'}
     var n="<b>"+esc(r.shop)+"</b>",l=r.link&&(/^https?:/.test(r.link)?r.link:"./"+r.link);
     o+='<div style="background-color:'+(i++%2?"#F3F6F8":"#FFFFFF")+';padding:8px 10px;font-size:15px;line-height:1.5;"><span style="display:inline-block;min-width:44px;'+(r.time?'color:#E60033;font-weight:bold;">'+r.time:'color:#888888;">終日')+"</span>"+(l?'<a href="'+esc(l)+'">'+n+"</a>":n)+(r.note?'<span style="display:block;font-size:12px;color:#666666;margin-left:48px;">'+esc(r.note)+"</span>":"")+"</div>"});
-  return day?o+"</div>":"";
+  return day?HEAD+o+"</div>":"";
 }
 $("copy").onclick=function(){
   var h=html(),n=current().length,ok=function(){say($("cmsg"),"コピーしました（"+n+"件）。SIRIUS2に貼ってください","ok")};
