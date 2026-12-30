@@ -81,6 +81,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-31", "time": "", "shop": "エバラ食品", "link": "entry706.html", "note": ""},
 {"date": "2027-01-31", "time": "", "shop": "マキアレイベル", "link": "entry1103.html", "note": ""},
 {"date": "2027-01-31", "time": "", "shop": "CLARINS", "link": "entry1002.html", "note": "楽天市場店"},
+{"date": "2027-01-31", "time": "", "shop": "高島屋", "link": "entry13.html", "note": ""},
 {"date": "2027-01-31", "time": "09:59", "shop": "ネイルタウン", "link": "https://nailtown.jp/campaign/fukubukuro/2027/2027happybag.html", "note": "公式"},
 {"date": "2027-01-31", "time": "10:59", "shop": "アンダーアーマー", "link": "entry425.html", "note": ""},
 {"date": "2027-01-31", "time": "23:59", "shop": "よなよなエール", "link": "entry565.html", "note": ""},
