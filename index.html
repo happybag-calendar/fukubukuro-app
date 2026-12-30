@@ -155,6 +155,37 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .endsec .more{font-size:14px;color:var(--red);font-weight:700;text-underline-offset:3px}
 .time.past{color:var(--mute);font-size:15px}
 .time.page{color:var(--mute);font-size:14px}
+/* 本日の日程の見出しを赤い帯にする */
+.panel{border:2px solid var(--red);overflow:hidden}
+.dayhead{background:var(--red);color:var(--red-fg);margin:-16px -16px 0;padding:11px 16px}
+.dayhead .sub{color:inherit;font-weight:700}
+.filters{background:var(--today);margin:-12px -16px 0;padding:12px 16px}
+.filters .chip{background:var(--card)}
+.filters .chip[aria-pressed="true"]{background:var(--red)}
+/* 時間帯ごとの色分け(--c が時間帯の色、--cf がその上の文字色) */
+.slot{--c:#5f5a58;--cf:#ffffff;border-color:var(--c);background:color-mix(in srgb,var(--c) 9%,var(--card));padding:0 12px 0 0;align-items:stretch;overflow:hidden}
+.slot .time,.slot .time.news{width:82px;background:var(--c);color:var(--cf)!important;border:0;box-sizing:border-box;border-radius:0;padding:4px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.slot .body{padding:10px 0;justify-content:center}
+.slot .tag{background:var(--card)}
+.slot.s-night{--c:#2b4c8c}.slot.s-am{--c:#b84a00}.slot.s-pm{--c:#25713f}.slot.s-eve{--c:#6b3fa0}
+.slot.s-news{--c:var(--news-bg);--cf:var(--news-fg)}.slot.s-notice{--c:#8a5a00}.slot.s-shop{--c:#0f6b78}.slot.s-open{--c:#a1357a}
+:root[data-theme="dark"] .slot{--c:#b3a29d;--cf:#1a1210;background:color-mix(in srgb,var(--c) 16%,var(--card))}
+:root[data-theme="dark"] .slot.s-night{--c:#8db4f5}:root[data-theme="dark"] .slot.s-am{--c:#ff9a62}:root[data-theme="dark"] .slot.s-pm{--c:#6fcf94}:root[data-theme="dark"] .slot.s-eve{--c:#c9a8f5}
+:root[data-theme="dark"] .slot.s-news{--c:var(--news-bg);--cf:var(--news-fg)}:root[data-theme="dark"] .slot.s-notice{--c:#e0ac4a}:root[data-theme="dark"] .slot.s-shop{--c:#5fd0e0}:root[data-theme="dark"] .slot.s-open{--c:#f08bc8}
+/* 控えめ版: 行は白のまま、時間の欄だけ薄い色+濃い文字。速報だけ濃い赤 */
+.slot,:root[data-theme="dark"] .slot{background:var(--card);border-color:var(--line)}
+.slot .time{background:color-mix(in srgb,var(--c) 15%,var(--card));color:var(--c)!important}
+.slot.s-open,.slot.s-none{--c:#5f5a58}
+:root[data-theme="dark"] .slot.s-open{--c:#b3a29d}
+.slot .time.news{background:var(--c);color:var(--cf)!important}
+.filters{background:none;padding-bottom:0}
+.filters .chip{background:var(--bg)}
+/* モモGの見出しだけ色を付ける */
+@media (max-width:520px){.momo h2 .q{display:block}}
+.momo{overflow:hidden;border-color:#e0a81e}
+.momo .mh{background:#ffd65c;margin:-14px -16px 0;padding:10px 16px}
+.momo h2,.momo .md,.momo .bubble,.momo .mx{color:#4a1a10}
+.momo .bubble circle{fill:#ffd65c}
 </style></head>
 <body>
 <main>
@@ -296,6 +327,9 @@ function renderDay(){
     else if(isNov(r)){t.textContent="ノベルティ";t.classList.add("nov");}
     else if(isShop(r)){t.textContent="店舗";t.classList.add("tenpo");t.style.color=color("店舗");}
     else{t.textContent="時間不明";t.classList.add("unknown");}
+    // 時間帯の色: 0-9時台=紺 / 10-11時台=オレンジ / 12-17時台=緑 / 18時以降=紫
+    var hh=parseInt(r.time,10);
+    a.className="item slot "+(isNews(r)?"s-news":r.time&&!isNaN(hh)?(hh<10?"s-night":hh<12?"s-am":hh<18?"s-pm":"s-eve"):r.genres.indexOf("予告")>=0?"s-notice":isOpen(r)?"s-open":isShop(r)&&!isNov(r)?"s-shop":"s-none");
     var b=document.createElement("span"); b.className="body";
     var s=document.createElement("span"); s.className="shop"; s.textContent=r.shop;
     var tg=document.createElement("span"); tg.className="tags";
