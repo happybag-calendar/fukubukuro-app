@@ -6,6 +6,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-03", "time": "", "shop": "とんかつ和幸", "link": "https://entla.co.jp/wako/", "note": "店舗"},
 {"date": "2027-01-03", "time": "08:30", "shop": "サイボク", "link": "entry647.html", "note": "楽天市場店"},
 {"date": "2027-01-03", "time": "17:00", "shop": "ジュビロ磐田", "link": "entry241.html#34", "note": "抽選の締切"},
+{"date": "2027-01-03", "time": "17:00", "shop": "蔵王チーズ", "link": "entry898.html", "note": ""},
 {"date": "2027-01-03", "time": "23:59", "shop": "アビスパ福岡", "link": "entry241.html#19", "note": ""},
 {"date": "2027-01-03", "time": "23:59", "shop": "八天堂", "link": "entry710.html", "note": ""},
 {"date": "2027-01-03", "time": "23:59", "shop": "京都サンガF.C.", "link": "entry241.html#13", "note": "2027 HAPPY BOX"},
