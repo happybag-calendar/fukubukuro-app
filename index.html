@@ -150,6 +150,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 .time.end small{display:block;font-size:11px;color:var(--mute);font-weight:500}
 .endsec .enote{font-size:13px;color:var(--mute)}
 .endsec .more{font-size:14px;color:var(--red);font-weight:700;text-underline-offset:3px}
+.time.past{color:var(--mute);font-size:15px}
 .time.page{color:var(--mute);font-size:14px}
 </style></head>
 <body>
@@ -211,6 +212,7 @@ ul.list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;ga
 <script src="genres_data.js"></script>
 <script src="end_data.js"></script>
 <script src="search_index.js"></script>
+<script src="past_data.js"></script>
 <script>
 var BASE="https://happy-bag.biz/";
 var PAL=["--g1","--g2","--g3","--g4","--g5","--g6","--g7","--g8","--g9","--g10","--g11","--g12"];
@@ -433,7 +435,10 @@ function renderSearch(){
   // 日程に無くても、サイトの記事ページ(店名とリンクだけ)から探す
   var idx=(window.SEARCH_INDEX&&window.SEARCH_INDEX.items)||[], seenL={};
   var pages=idx.filter(function(p){if(seenL[p.l]||!hit(p.n))return false;seenL[p.l]=1;return true;});
-  if(!rows.length&&!pages.length){var e=document.createElement("p");e.className="empty";
+  var past=(window.PAST_DATA&&window.PAST_DATA.entries)||[], seenP={};
+  var pastRows=past.filter(function(r){return r.date<todayKey&&(hit(r.shop)||(r.alt&&hit(r.alt)));})
+    .filter(function(r){if(seenP[r.link])return false;seenP[r.link]=1;return true;}).slice(0,5);
+  if(!rows.length&&!pages.length&&!pastRows.length){var e=document.createElement("p");e.className="empty";
     e.textContent="「"+q+"」の福袋は見つかりませんでした。";box.appendChild(e);return;}
   var ul=document.createElement("ul");ul.className="list";var lastDate="";
   rows.slice(0,60).forEach(function(r){
@@ -448,6 +453,19 @@ function renderSearch(){
     var s=document.createElement("span");s.className="shop";s.textContent=r.shop;
     b.appendChild(s);a.appendChild(t);a.appendChild(b);li.appendChild(a);ul.appendChild(li);
   });
+  if(pastRows.length){
+    var pph=document.createElement("li");pph.className="sdate";pph.textContent="すでに始まった福袋（最近の日程）";ul.appendChild(pph);
+    pastRows.forEach(function(r){var p=r.date.split("-").map(Number);
+      var li=document.createElement("li"),a=document.createElement("a");
+      a.className="item";a.href=BASE+r.link;a.target="_blank";a.rel="noopener";
+      var t=document.createElement("span");t.className="time past";t.textContent=p[1]+"/"+p[2];
+      var b=document.createElement("span");b.className="body";
+      var s=document.createElement("span");s.className="shop";s.textContent=r.shop;b.appendChild(s);
+      var tg=document.createElement("span");tg.className="tags";var g=document.createElement("span");g.className="tag";g.style.color="var(--mute)";
+      var hm=r.time?r.time.split(":"):null;
+      g.textContent="開始済み"+(hm?"・"+Number(hm[0])+"時"+(hm[1]!=="00"?hm[1]+"分":""):"");tg.appendChild(g);b.appendChild(tg);
+      a.appendChild(t);a.appendChild(b);li.appendChild(a);ul.appendChild(li);});
+  }
   if(pages.length){
     var ph=document.createElement("li");ph.className="sdate";ph.textContent="福袋のページ";ul.appendChild(ph);
     pages.slice(0,10).forEach(function(p){
