@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 07:05",
- "checked": "2026-12-31 07:05",
+ "updated": "2026-12-31 07:55",
+ "checked": "2026-12-31 07:55",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8284,16 +8284,6 @@ window.CAL_DATA = {
    "link": "entry219.html"
   },
   {
-   "date": "2026-12-31",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "いきなりステーキ",
-   "time": "",
-   "tags": [],
-   "link": "https://hb.afl.rakuten.co.jp/ichiba/1de64407.fa2aa7c4.1de64408.3a60dea7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fikinaristeak%2Ffuku2026-2%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjQwMHg0MDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9"
-  },
-  {
    "date": "2027-01-01",
    "genres": [
     "家電"
@@ -9525,6 +9515,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry71.html"
+  },
+  {
+   "date": "2027-01-05",
+   "genres": [
+    "寝具"
+   ],
+   "shop": "ふとんのタナカじぶんまくら公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry864.html"
   }
  ]
 };

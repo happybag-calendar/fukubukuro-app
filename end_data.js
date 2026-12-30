@@ -1,5 +1,6 @@
 /* 終了日カレンダー(entry1122)と同じ内容。福袋が終わる日 */
 window.END_DATA={"entries":[
+{"date": "2026-12-31", "time": "", "shop": "ソースネクストセキュリティ対策福袋", "link": "entry219.html", "note": ""},
 {"date": "2027-01-02", "time": "", "shop": "ベガルタ仙台", "link": "entry241.html#23", "note": "エスパル仙台・会場での抽選エントリー"},
 {"date": "2027-01-03", "time": "", "shop": "ラーメン魁力屋", "link": "https://www.kairikiya.co.jp/", "note": "店舗・2,000円の福袋"},
 {"date": "2027-01-03", "time": "", "shop": "ブルーボトルコーヒー", "link": "entry982.html", "note": "楽天市場店"},
@@ -17,6 +18,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-05", "time": "", "shop": "タイの台所", "link": "entry975.html", "note": "楽天市場店"},
 {"date": "2027-01-05", "time": "", "shop": "ORIHICA", "link": "https://www.mec-markis.jp/katsushika-kanamachi/event-campaign/3508/", "note": "MARK IS 葛飾かなまち店"},
 {"date": "2027-01-05", "time": "", "shop": "ビアードパパ", "link": "https://news.infoseek.co.jp/article/prtimes_000000447_000007024/", "note": "店舗"},
+{"date": "2027-01-05", "time": "", "shop": "靴下屋", "link": "entry247.html", "note": ""},
 {"date": "2027-01-05", "time": "09:59", "shop": "utatane／ニコアンティーク", "link": "entry539.html", "note": ""},
 {"date": "2027-01-05", "time": "23:59", "shop": "とうしょう窯", "link": "entry1106.html", "note": ""},
 {"date": "2027-01-05", "time": "23:59", "shop": "足立音右衛門", "link": "https://search.rakuten.co.jp/search/mall/%E8%B6%B3%E7%AB%8B%E9%9F%B3%E8%A1%9B%E9%96%80+%E7%A6%8F%E8%A2%8B/", "note": "楽天公式店"},
