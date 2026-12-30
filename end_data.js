@@ -68,6 +68,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-16", "time": "01:59", "shop": "味の素グループ公式", "link": "entry892.html", "note": ""},
 {"date": "2027-01-16", "time": "08:00", "shop": "リンツ", "link": "entry678.html", "note": "楽天市場店"},
 {"date": "2027-01-16", "time": "09:59", "shop": "テンピュール 楽天", "link": "entry822.html", "note": ""},
+{"date": "2027-01-16", "time": "23:59", "shop": "ネイチャーカン公式", "link": "entry587.html", "note": "CBDオイル"},
 {"date": "2027-01-17", "time": "09:59", "shop": "VT COSMETICS", "link": "entry568.html", "note": "初売り福袋"},
 {"date": "2027-01-17", "time": "23:59", "shop": "IsowaPearl", "link": "entry1093.html", "note": "25万円福袋"},
 {"date": "2027-01-17", "time": "23:59", "shop": "澤井珈琲", "link": "entry984.html", "note": ""},
