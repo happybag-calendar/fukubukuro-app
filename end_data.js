@@ -45,6 +45,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-11", "time": "23:59", "shop": "ジュランツ（高須クリニック）", "link": "entry335.html", "note": ""},
 {"date": "2027-01-11", "time": "23:59", "shop": "くら寿司", "link": "entry818.html", "note": "楽天市場店"},
 {"date": "2027-01-12", "time": "", "shop": "BIRKENSTOCK", "link": "https://www.birkenstock.com/jp/lucky-bags/", "note": ""},
+{"date": "2027-01-12", "time": "10:00", "shop": "大丸松坂屋 寝具福袋", "link": "entry134.html", "note": ""},
 {"date": "2027-01-12", "time": "11:59", "shop": "イーザッカマニア", "link": "entry353.html", "note": "2027年新春福袋コーデセット"},
 {"date": "2027-01-12", "time": "11:59", "shop": "エクスプライス", "link": "https://www.xprice.co.jp/b4.php?id=84195&slug=campaign", "note": "XPRICE本店"},
 {"date": "2027-01-12", "time": "16:00", "shop": "ReD公式オンライン", "link": "entry1110.html", "note": ""},

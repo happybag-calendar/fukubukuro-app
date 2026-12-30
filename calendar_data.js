@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-30 20:34",
- "checked": "2026-12-30 20:59",
+ "updated": "2026-12-31 00:12",
+ "checked": "2026-12-31 00:12",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8226,6 +8226,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-30",
    "genres": [
+    "故郷"
+   ],
+   "shop": "ふるさと納税で福袋",
+   "time": "",
+   "tags": [],
+   "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
     "開催中"
    ],
    "shop": "味の素グループ公式",
@@ -8234,7 +8244,7 @@ window.CAL_DATA = {
    "link": "entry892.html"
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "genres": [
     "開催中"
    ],
@@ -8244,17 +8254,7 @@ window.CAL_DATA = {
    "link": "entry247.html"
   },
   {
-   "date": "2026-12-30",
-   "genres": [
-    "故郷"
-   ],
-   "shop": "ふるさと納税で福袋",
-   "time": "",
-   "tags": [],
-   "link": "entry521.html"
-  },
-  {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "genres": [
     "開催中"
    ],
@@ -8346,6 +8346,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "総合"
+   ],
+   "shop": "西武・そごう百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry21.html"
   },
   {
    "date": "2027-01-01",
@@ -9007,6 +9017,16 @@ window.CAL_DATA = {
    "genres": [
     "コスメ"
    ],
+   "shop": "イオンスタイル",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry37.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
    "shop": "コスメキッチン公式",
    "time": "10:00",
    "tags": [],
@@ -9415,6 +9435,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry13.html"
+  },
+  {
+   "date": "2027-01-04",
+   "genres": [
+    "総合"
+   ],
+   "shop": "西武・そごう百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry21.html"
   },
   {
    "date": "2027-01-04",
