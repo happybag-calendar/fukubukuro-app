@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 07:55",
- "checked": "2026-12-31 07:55",
+ "updated": "2026-12-31 10:37",
+ "checked": "2026-12-31 10:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -7079,6 +7079,16 @@ window.CAL_DATA = {
   {
    "date": "2026-12-25",
    "genres": [
+    "PC"
+   ],
+   "shop": "レノボ公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-25",
+   "genres": [
     "食品"
    ],
    "shop": "チョコレートのカファレル公式",
@@ -8232,6 +8242,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry521.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "パルクローゼット公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry418.html"
   },
   {
    "date": "2026-12-31",

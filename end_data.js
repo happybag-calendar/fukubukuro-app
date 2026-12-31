@@ -52,6 +52,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-12", "time": "11:59", "shop": "エクスプライス", "link": "https://www.xprice.co.jp/b4.php?id=84195&slug=campaign", "note": "XPRICE本店"},
 {"date": "2027-01-12", "time": "16:00", "shop": "ReD公式オンライン", "link": "entry1110.html", "note": ""},
 {"date": "2027-01-13", "time": "11:00", "shop": "Coleman", "link": "https://ec.coleman.co.jp/category/LUCKY_BAG", "note": "公式オンライン"},
+{"date": "2027-01-14", "time": "", "shop": "レノボ", "link": "entry151.html", "note": ""},
 {"date": "2027-01-14", "time": "09:59", "shop": "すき家（ゼンショーネットストア）", "link": "entry595.html", "note": ""},
 {"date": "2027-01-14", "time": "23:59", "shop": "モダンブルー", "link": "entry294.html", "note": "楽天市場店"},
 {"date": "2027-01-15", "time": "", "shop": "HUAWEI JAPAN", "link": "entry808.html", "note": ""},
