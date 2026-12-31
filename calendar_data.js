@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 17:52",
- "checked": "2026-12-31 17:52",
+ "updated": "2026-12-31 19:42",
+ "checked": "2026-12-31 19:42",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8414,6 +8414,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "ハンズ（旧東急ハンズ）公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry191.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "食品"
    ],
    "shop": "イトーヨーカドー公式",
@@ -8460,6 +8470,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry892.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "おいもや公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry794.html"
   },
   {
    "date": "2027-01-01",
@@ -9285,6 +9305,16 @@ window.CAL_DATA = {
    "time": "12:00",
    "tags": [],
    "link": "entry241.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "マイプロテイン公式",
+   "time": "",
+   "tags": [],
+   "link": "entry1009.html"
   },
   {
    "date": "2027-01-01",
