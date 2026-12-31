@@ -148,7 +148,7 @@ var SJ=null;
 function sj(){if(SJ)return SJ;SJ={};try{var d=new TextDecoder("shift_jis");for(var a=0x81;a<=0xFC;a++){if(a>0x9F&&a<0xE0)continue;for(var b=0x40;b<=0xFC;b++){if(b!==0x7F)SJ[d.decode(new Uint8Array([a,b]))]=1}}}catch(e){SJ=null}return SJ}
 function esc(s){var t=sj();return Array.from(s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")).map(function(c){var n=c.codePointAt(0);return n<128||(n>=0xFF61&&n<=0xFF9F)||(t&&t[c])?c:"&#"+n+";"}).join("")}
 /* 赤い見出しも一緒にコピーする(記事本文の枠を、丸ごと入れ替えられるように) */
-var HEAD='<div  style="color:#FAE71C;background-color:#FC0022;border:solid 3px #F085A3;padding:8px;" class="usrbox">\n<p style="text-align:center;"><span style="font-size:20px;"><b>2027年福袋カレンダー</b></span></p>\n</div>\n';
+var HEAD='<div  style="color:#FAE71C;background-color:#FC0022;border:solid 3px #F085A3;padding:8px;" class="usrbox">\n<p style="text-align:center;"><span style="font-size:20px;"><b>2027年福袋終了日カレンダー</b></span></p>\n</div>\n<div class="border1">&nbsp;</div>\n';
 function html(){
   var o="",day="",i=0;
   current().forEach(function(r){
