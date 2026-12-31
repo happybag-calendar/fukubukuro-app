@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 00:54",
- "checked": "2027-01-01 03:39",
+ "updated": "2027-01-01 08:04",
+ "checked": "2027-01-01 08:04",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8316,6 +8316,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry219.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ITOKIN公式通販",
+   "time": "7:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry144.html"
   },
   {
    "date": "2027-01-01",
