@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 10:37",
- "checked": "2026-12-31 10:37",
+ "updated": "2026-12-31 11:35",
+ "checked": "2026-12-31 11:35",
  "entries": [
   {
    "date": "2026-12-01",
@@ -9091,6 +9091,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry846.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "サイクリング用品のGORIX",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry207.html"
   },
   {
    "date": "2027-01-01",
