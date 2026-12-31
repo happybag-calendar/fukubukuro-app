@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 08:04",
- "checked": "2027-01-01 08:04",
+ "updated": "2027-01-01 08:19",
+ "checked": "2027-01-01 08:19",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8352,6 +8352,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1111.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "コジマ電気公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-01",
