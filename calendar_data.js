@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 11:35",
- "checked": "2026-12-31 11:35",
+ "updated": "2026-12-31 15:16",
+ "checked": "2026-12-31 15:16",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8248,10 +8248,32 @@ window.CAL_DATA = {
    "genres": [
     "ファッション"
    ],
+   "shop": "ZOZOTOWN公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry194.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "ファッション"
+   ],
    "shop": "パルクローゼット公式",
    "time": "10:00",
    "tags": [],
    "link": "entry418.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "酒類"
+   ],
+   "shop": "酒くじ一覧",
+   "time": "17:00",
+   "tags": [],
+   "link": "entry715.html"
   },
   {
    "date": "2026-12-31",
@@ -8386,6 +8408,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry21.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "イトーヨーカドー公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry413.html"
   },
   {
    "date": "2027-01-01",
@@ -8624,6 +8656,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "ZOZOTOWN公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry194.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "靴下"
    ],
    "shop": "モンゴル良品ショップ MON",
@@ -8781,6 +8823,26 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1093.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "子供"
+   ],
+   "shop": "にんじゃがキッズ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry515.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ピカデリーサーカス",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry701.html"
   },
   {
    "date": "2027-01-01",
@@ -9095,6 +9157,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "団体"
+   ],
+   "shop": "プロレス団体NOAH公式",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry1011.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "スポーツ"
    ],
    "shop": "サイクリング用品のGORIX",
@@ -9225,6 +9297,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry556.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "雑貨"
+   ],
+   "shop": "にじさんじ公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "https://lp.shop.nijisanji.jp/s/nijilp/page/shinshunnijisanji2027?ima=4332"
   },
   {
    "date": "2027-01-01",
@@ -9491,6 +9573,16 @@ window.CAL_DATA = {
    "genres": [
     "食品"
    ],
+   "shop": "紀ノ国屋公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry720.html"
+  },
+  {
+   "date": "2027-01-04",
+   "genres": [
+    "食品"
+   ],
    "shop": "よつ葉乳業",
    "time": "9:00",
    "tags": [],
@@ -9535,6 +9627,16 @@ window.CAL_DATA = {
    "time": "11:00",
    "tags": [],
    "link": "entry631.html"
+  },
+  {
+   "date": "2027-01-05",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ステラおばさんのクッキー",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry501.html"
   },
   {
    "date": "2027-01-05",
