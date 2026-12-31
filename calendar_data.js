@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 19:42",
- "checked": "2026-12-31 19:42",
+ "updated": "2027-01-01 00:54",
+ "checked": "2027-01-01 00:54",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,6 +8320,18 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "玩具"
+   ],
+   "shop": "トイザらス・ベビーザらス公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry173.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "家電"
    ],
    "shop": "ANKER公式",
@@ -8404,6 +8416,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "ファッション"
+   ],
+   "shop": "楽天ラッキーバッグストア",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry62.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "総合"
    ],
    "shop": "西武・そごう百貨店公式",
@@ -8434,12 +8456,42 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "コスメ"
+   ],
+   "shop": "ルミネ公式通販",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry18.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "総合"
    ],
    "shop": "藤巻百貨店公式",
    "time": "11:00",
    "tags": [],
    "link": "entry142.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "マルイ公式通販",
+   "time": "",
+   "tags": [],
+   "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ZOZOTOWN公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry194.html"
   },
   {
    "date": "2027-01-01",
@@ -8480,6 +8532,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry794.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "フランス菓子工房ラ・ファミーユ福袋",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1032.html"
   },
   {
    "date": "2027-01-01",
@@ -8540,6 +8602,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry736.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ラスクの神戸モリーママ",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry991.html"
   },
   {
    "date": "2027-01-01",
@@ -8688,22 +8760,12 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
-    "ファッション"
+    "下着"
    ],
-   "shop": "マルイ公式通販",
-   "time": "",
+   "shop": "ワコール公式通販",
+   "time": "0:00",
    "tags": [],
-   "link": "entry83.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
-    "ファッション"
-   ],
-   "shop": "ZOZOTOWN公式",
-   "time": "12:00",
-   "tags": [],
-   "link": "entry194.html"
+   "link": "entry88.html"
   },
   {
    "date": "2027-01-01",
@@ -8734,6 +8796,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry632.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "下着"
+   ],
+   "shop": "ヘヴンジャパン",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry614.html"
   },
   {
    "date": "2027-01-01",
@@ -8945,6 +9017,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry133.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "スーツケースとランドセルの協和",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry591.html"
   },
   {
    "date": "2027-01-01",
@@ -9751,6 +9833,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry864.html"
+  },
+  {
+   "date": "2027-01-08",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "MARY QUANT",
+   "time": "",
+   "tags": [],
+   "link": "entry988.html"
   }
  ]
 };
