@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 17:22",
- "checked": "2026-12-31 17:22",
+ "updated": "2026-12-31 17:52",
+ "checked": "2026-12-31 17:52",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8246,18 +8246,6 @@ window.CAL_DATA = {
   {
    "date": "2026-12-31",
    "genres": [
-    "ファッション"
-   ],
-   "shop": "ZOZOTOWN公式",
-   "time": "12:00",
-   "tags": [
-    "速報"
-   ],
-   "link": "entry194.html"
-  },
-  {
-   "date": "2026-12-31",
-   "genres": [
     "家電"
    ],
    "shop": "ノジマ電気公式",
@@ -8266,6 +8254,18 @@ window.CAL_DATA = {
     "速報"
    ],
    "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "ZOZOTOWN公式",
+   "time": "12:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry194.html"
   },
   {
    "date": "2026-12-31",
@@ -8312,26 +8312,6 @@ window.CAL_DATA = {
    "genres": [
     "開催中"
    ],
-   "shop": "味の素グループ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry892.html"
-  },
-  {
-   "date": "2026-12-31",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "TABIO（靴下屋）楽天市場店",
-   "time": "",
-   "tags": [],
-   "link": "entry247.html"
-  },
-  {
-   "date": "2026-12-31",
-   "genres": [
-    "開催中"
-   ],
    "shop": "ソースネクスト公式",
    "time": "",
    "tags": [],
@@ -8348,6 +8328,16 @@ window.CAL_DATA = {
     "人気"
    ],
    "link": "entry1111.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ノジマ電気公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-01",
@@ -8464,6 +8454,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "開催中"
+   ],
+   "shop": "味の素グループ公式",
+   "time": "",
+   "tags": [],
+   "link": "entry892.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "食品"
    ],
    "shop": "野菜をMOTTO",
@@ -8500,6 +8500,16 @@ window.CAL_DATA = {
    "time": "8:00",
    "tags": [],
    "link": "entry678.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "ありあけのハーバー公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry662.html"
   },
   {
    "date": "2027-01-01",
@@ -8684,6 +8694,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1118.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "TABIO（靴下屋）楽天市場店",
+   "time": "",
+   "tags": [],
+   "link": "entry247.html"
   },
   {
    "date": "2027-01-01",
