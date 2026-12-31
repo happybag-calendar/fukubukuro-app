@@ -60,6 +60,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-14", "time": "", "shop": "レノボ", "link": "entry151.html", "note": ""},
 {"date": "2027-01-14", "time": "09:59", "shop": "すき家（ゼンショーネットストア）", "link": "entry595.html", "note": ""},
 {"date": "2027-01-14", "time": "23:59", "shop": "モダンブルー", "link": "entry294.html", "note": "楽天市場店"},
+{"date": "2027-01-14", "time": "23:59", "shop": "ファミリーマート", "link": "entry867.html", "note": ""},
 {"date": "2027-01-15", "time": "", "shop": "HUAWEI JAPAN", "link": "entry808.html", "note": ""},
 {"date": "2027-01-15", "time": "", "shop": "甲羅組", "link": "entry1102.html", "note": ""},
 {"date": "2027-01-15", "time": "", "shop": "モロッカンオイル", "link": "entry820.html", "note": ""},

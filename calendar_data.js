@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2026-12-31 15:16",
- "checked": "2026-12-31 15:16",
+ "updated": "2026-12-31 17:22",
+ "checked": "2026-12-31 17:22",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8258,6 +8258,18 @@ window.CAL_DATA = {
   {
    "date": "2026-12-31",
    "genres": [
+    "家電"
+   ],
+   "shop": "ノジマ電気公式",
+   "time": "17:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2026-12-31",
+   "genres": [
     "ファッション"
    ],
    "shop": "パルクローゼット公式",
@@ -8947,6 +8959,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "開催中"
+   ],
+   "shop": "クロスプラス（ATSURO TAYAMA　）",
+   "time": "",
+   "tags": [],
+   "link": "entry583.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "メンズ"
    ],
    "shop": "高級シャツのCHOYA",
@@ -9173,6 +9195,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry207.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "浦和レッズ",
+   "time": "18:00",
+   "tags": [],
+   "link": "entry241.html"
   },
   {
    "date": "2027-01-01",
@@ -9547,6 +9579,18 @@ window.CAL_DATA = {
    "time": "15:00",
    "tags": [],
    "link": "entry523.html"
+  },
+  {
+   "date": "2027-01-03",
+   "genres": [
+    "食品"
+   ],
+   "shop": "三越伊勢丹（サロン・デュ・ショコラ）",
+   "time": "10:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry619.html"
   },
   {
    "date": "2027-01-03",
