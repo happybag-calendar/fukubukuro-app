@@ -27,7 +27,11 @@ def load_html():
 
 def full_date(month, day, today):
     d = dt.date(today.year, month, day)
-    return d.replace(year=today.year + 1) if (today - d).days > 60 else d
+    if (today - d).days > 60:   # 2か月より前なら、来年のこと
+        return d.replace(year=today.year + 1)
+    if (d - today).days > 180:  # 半年より先なら、終わった去年のこと(年明けに残った12月の分)
+        return d.replace(year=today.year - 1)
+    return d
 
 
 def parse(html, today):

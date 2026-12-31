@@ -66,6 +66,7 @@ function valid(y,m,d){var x=new Date(y,m-1,d);return x.getMonth()===m-1&&x.getDa
 function dateOf(m,d){
   var y=now.getFullYear(),x=new Date(y,m-1,d);
   if(now-x>60*864e5)y++;           // 2か月より前の日付は、来年のこととみなす
+  else if(x-now>180*864e5)y--;     // 半年より先の日付は、終わった去年のこととみなす
   return valid(y,m,d)?y+"-"+pad(m)+"-"+pad(d):null;
 }
 function norm(s){return s.toLowerCase().replace(/【[^】]*】/g,"").replace(/(公式通販|公式オンライン|公式|楽天市場店|楽天|福袋|オンラインストア|オンライン)/g,"").replace(/[\s　・（）()\-]/g,"")}

@@ -116,6 +116,5 @@ window.END_DATA={"entries":[
 {"date": "2027-02-19", "time": "", "shop": "大阪王将 公式通販", "link": "entry543.html", "note": ""},
 {"date": "2027-02-28", "time": "", "shop": "珈琲館", "link": "https://www.kohikan.jp/", "note": "店舗"},
 {"date": "2027-02-28", "time": "", "shop": "松屋・松のや", "link": "entry31.html", "note": "懸賞付き福袋"},
-{"date": "2027-02-28", "time": "23:59", "shop": "LEGOストア公式", "link": "entry744.html", "note": "楽天市場店"},
-{"date": "2027-12-31", "time": "", "shop": "ソースネクストセキュリティ対策福袋", "link": "entry219.html", "note": ""}
+{"date": "2027-02-28", "time": "23:59", "shop": "LEGOストア公式", "link": "entry744.html", "note": "楽天市場店"}
 ]};
