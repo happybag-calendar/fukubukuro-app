@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 10:00",
- "checked": "2027-01-01 10:00",
+ "updated": "2027-01-01 10:36",
+ "checked": "2027-01-01 10:36",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,6 +8320,18 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "スポーツ"
+   ],
+   "shop": "有賀園ゴルフ公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry380.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "食品"
    ],
    "shop": "花畑牧場公式",
@@ -8408,6 +8420,26 @@ window.CAL_DATA = {
    ],
    "shop": "コジマ電気公式",
    "time": "0:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "エディオン",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ジョーシン電機",
+   "time": "10:00",
    "tags": [],
    "link": "entry151.html"
   },
@@ -9067,6 +9099,26 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry691.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "アジアンカジュアルマーライ公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry386.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "ナチュラン公式",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry60.html"
   },
   {
    "date": "2027-01-01",
