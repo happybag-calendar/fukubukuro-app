@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 08:19",
- "checked": "2027-01-01 08:19",
+ "updated": "2027-01-01 09:17",
+ "checked": "2027-01-01 09:17",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,6 +8320,30 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "雑貨"
+   ],
+   "shop": "Apple Watchバンド専門店BELTIES（直接ジャンプ）",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://belties.shop/ja-jp/pages/fukubukuro-2027"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "TRANSIC公式",
+   "time": "8:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry861.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "ファッション"
    ],
    "shop": "ITOKIN公式通販",
@@ -8828,6 +8852,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry614.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "子供服"
+   ],
+   "shop": "ペアマノン公式",
+   "time": "12:00",
+   "tags": [],
+   "link": "entry385.html"
   },
   {
    "date": "2027-01-01",
