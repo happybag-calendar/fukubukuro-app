@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 10:54",
- "checked": "2027-01-01 10:54",
+ "updated": "2027-01-01 11:10",
+ "checked": "2027-01-01 11:10",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,6 +8320,19 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "ファッション",
+    "注目"
+   ],
+   "shop": "世界のジーンズLEVI’S公式（リーバイス）",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry305.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "玩具"
    ],
    "shop": "マザーガーデン",
@@ -8596,6 +8609,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry83.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション"
+   ],
+   "shop": "オンラインパルコ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry179.html"
   },
   {
    "date": "2027-01-01",
