@@ -8,7 +8,7 @@
 window.MOMO = {
   title: "モモGの「ちょっとちょっと得してチョ♪」",
   date: "1月2日",
-  text: "本日の見どころ　　0時：パルクローゼット、8時：ベガルタ仙台、10：00にケーズデンキ、12時にPCのFRONTIERなどがあります。店舗ではステーキハウス　ブロンコビリー福袋やAppleの初売りが始まります",
-  links: { "パルクローゼット": "entry418.html", "ベガルタ仙台": "entry241.html", "ケーズデンキ": "entry151.html", "FRONTIER": "entry151.html", "ステーキハウス　ブロンコビリー": "entry878.html", "Apple": "entry151.html" },
+  text: "本日の見どころ　　0時：パルクローゼット、8時：ベガルタ仙台、10：00にケーズデンキ、12時にPCのFRONTIERなどがあります。店舗ではステーキハウス　ブロンコビリー福袋やAppleの初売りが始まります\n\n※明日の1月3日より販売終了の福袋が出てきますので今のうちにご確認ください",
+  links: { "パルクローゼット": "entry418.html", "ベガルタ仙台": "entry241.html", "ケーズデンキ": "entry151.html", "FRONTIER": "entry151.html", "ステーキハウス　ブロンコビリー": "entry878.html", "Apple": "entry151.html", "販売終了の福袋": "entry1122.html" },
   link: ""
 };
