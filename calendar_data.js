@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-02 01:37",
- "checked": "2027-01-02 01:37",
+ "updated": "2027-01-02 07:41",
+ "checked": "2027-01-02 07:41",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8737,16 +8737,6 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
-    "開催中"
-   ],
-   "shop": "味の素グループ公式",
-   "time": "",
-   "tags": [],
-   "link": "entry892.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
     "食品"
    ],
    "shop": "おいもや公式",
@@ -9008,16 +8998,6 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry1118.html"
-  },
-  {
-   "date": "2027-01-01",
-   "genres": [
-    "開催中"
-   ],
-   "shop": "TABIO（靴下屋）楽天市場店",
-   "time": "",
-   "tags": [],
-   "link": "entry247.html"
   },
   {
    "date": "2027-01-01",
@@ -9934,6 +9914,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-02",
    "genres": [
+    "開催中"
+   ],
+   "shop": "リンツチョコレート公式",
+   "time": "",
+   "tags": [],
+   "link": "entry678.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
     "スポーツ"
    ],
    "shop": "ベガルタ仙台",
@@ -9950,6 +9940,26 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry418.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "AZULL BY MOUSSY公式",
+   "time": "",
+   "tags": [],
+   "link": "entry213.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "開催中"
+   ],
+   "shop": "TABIO（靴下屋）楽天市場店",
+   "time": "",
+   "tags": [],
+   "link": "entry247.html"
   },
   {
    "date": "2027-01-02",

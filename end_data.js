@@ -94,6 +94,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-17", "time": "23:59", "shop": "西武・そごう e.デパート", "link": "entry21.html", "note": "福袋大市2027"},
 {"date": "2027-01-17", "time": "23:59", "shop": "TRANSIC", "link": "entry861.html", "note": ""},
 {"date": "2027-01-18", "time": "12:00", "shop": "読売巨人軍", "link": "entry242.html#6", "note": "公式オンラインストア"},
+{"date": "2027-01-18", "time": "12:59", "shop": "日本HP", "link": "entry151.html", "note": ""},
 {"date": "2027-01-18", "time": "13:59", "shop": "うなぎ屋かわすい", "link": "entry1004.html", "note": ""},
 {"date": "2027-01-18", "time": "23:59", "shop": "ミキハウス", "link": "entry329.html", "note": "楽天市場店"},
 {"date": "2027-01-18", "time": "24:59", "shop": "KURAND 酒ガチャ", "link": "entry696.html", "note": "19日の0:59まで"},
