@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 11:34",
- "checked": "2027-01-01 11:34",
+ "updated": "2027-01-01 12:01",
+ "checked": "2027-01-01 12:01",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8324,10 +8324,8 @@ window.CAL_DATA = {
     "注目"
    ],
    "shop": "世界のジーンズLEVI’S公式（リーバイス）",
-   "time": "",
-   "tags": [
-    "速報"
-   ],
+   "time": "11:50",
+   "tags": [],
    "link": "entry305.html"
   },
   {
