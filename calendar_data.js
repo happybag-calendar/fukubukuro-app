@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 12:01",
- "checked": "2027-01-01 12:01",
+ "updated": "2027-01-01 13:07",
+ "checked": "2027-01-01 13:07",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,13 +8320,14 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
-    "メンズ",
-    "注目"
+    "酒類"
    ],
-   "shop": "世界のジーンズLEVI’S公式（リーバイス）",
-   "time": "11:50",
-   "tags": [],
-   "link": "entry305.html"
+   "shop": "チョーヤの梅酒公式",
+   "time": "10:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "https://www.choya-an.jp/page/otoshidama"
   },
   {
    "date": "2027-01-01",
@@ -8891,6 +8892,17 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry213.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "ファッション",
+    "注目"
+   ],
+   "shop": "世界のジーンズLEVI’S公式（リーバイス）",
+   "time": "11:00",
+   "tags": [],
+   "link": "entry305.html"
   },
   {
    "date": "2027-01-01",
@@ -9773,6 +9785,16 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "https://pique-cafe.com/"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "総合"
+   ],
+   "shop": "小田急百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry17.html"
   },
   {
    "date": "2027-01-02",
