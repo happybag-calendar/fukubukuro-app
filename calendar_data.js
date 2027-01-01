@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 09:17",
- "checked": "2027-01-01 09:26",
+ "updated": "2027-01-01 10:00",
+ "checked": "2027-01-01 10:00",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8316,6 +8316,30 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry219.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "花畑牧場公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry618.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "コスメ"
+   ],
+   "shop": "ビューティーパーク公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1123.html"
   },
   {
    "date": "2027-01-01",

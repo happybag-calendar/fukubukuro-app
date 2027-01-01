@@ -115,6 +115,7 @@ window.END_DATA={"entries":[
 {"date": "2027-01-31", "time": "23:59", "shop": "犬印本舗", "link": "entry1117.html", "note": "楽天市場店"},
 {"date": "2027-01-31", "time": "23:59", "shop": "手芸の店ギンガム", "link": "entry939.html", "note": "楽天市場店"},
 {"date": "2027-01-31", "time": "23:59", "shop": "野菜をMOTTO", "link": "entry728.html", "note": "楽天市場店"},
+{"date": "2027-01-31", "time": "23:59", "shop": "ビューティーパーク", "link": "entry1123.html", "note": ""},
 {"date": "2027-02-01", "time": "09:59", "shop": "パーフェクトワン", "link": "entry307.html", "note": "新日本製薬"},
 {"date": "2027-02-19", "time": "", "shop": "大阪王将 公式通販", "link": "entry543.html", "note": ""},
 {"date": "2027-02-28", "time": "", "shop": "珈琲館", "link": "https://www.kohikan.jp/", "note": "店舗"},
