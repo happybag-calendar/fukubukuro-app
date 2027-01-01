@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 17:10",
- "checked": "2027-01-01 17:10",
+ "updated": "2027-01-01 18:45",
+ "checked": "2027-01-01 18:45",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8320,6 +8320,54 @@ window.CAL_DATA = {
   {
    "date": "2027-01-01",
    "genres": [
+    "家電"
+   ],
+   "shop": "ビックカメラ公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ヨドバシカメラ公式",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ソフマップ",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry151.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "スポーツ"
+   ],
+   "shop": "卓球 Rallys（ラリーズ）",
+   "time": "",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry1055.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
     "スポーツ"
    ],
    "shop": "西武ライオンズ",
@@ -9830,6 +9878,16 @@ window.CAL_DATA = {
    "time": "10:00",
    "tags": [],
    "link": "entry17.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "家電"
+   ],
+   "shop": "ケーズデンキ",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry151.html"
   },
   {
    "date": "2027-01-02",
