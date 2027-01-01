@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-01 18:45",
- "checked": "2027-01-01 18:45",
+ "updated": "2027-01-02 01:37",
+ "checked": "2027-01-02 01:37",
  "entries": [
   {
    "date": "2026-12-01",
@@ -8316,6 +8316,18 @@ window.CAL_DATA = {
    "time": "",
    "tags": [],
    "link": "entry219.html"
+  },
+  {
+   "date": "2027-01-01",
+   "genres": [
+    "食品"
+   ],
+   "shop": "博多久松公式",
+   "time": "22:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry735.html"
   },
   {
    "date": "2027-01-01",
