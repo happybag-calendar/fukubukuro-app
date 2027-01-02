@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-02 07:41",
- "checked": "2027-01-02 07:41",
+ "updated": "2027-01-02 09:55",
+ "checked": "2027-01-02 09:55",
  "entries": [
   {
    "date": "2026-12-01",
@@ -9894,6 +9894,28 @@ window.CAL_DATA = {
   {
    "date": "2027-01-02",
    "genres": [
+    "総合"
+   ],
+   "shop": "東急百貨店公式",
+   "time": "10:00",
+   "tags": [],
+   "link": "entry15.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
+    "レディース"
+   ],
+   "shop": "ルミネ公式通販",
+   "time": "0:00",
+   "tags": [
+    "速報"
+   ],
+   "link": "entry18.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
     "店舗"
    ],
    "shop": "Apple Store",
@@ -10135,6 +10157,16 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry864.html"
+  },
+  {
+   "date": "2027-01-07",
+   "genres": [
+    "ご当地"
+   ],
+   "shop": "道の駅おかべ（深谷ネギ）",
+   "time": "0:00",
+   "tags": [],
+   "link": "entry1029.html"
   },
   {
    "date": "2027-01-08",
