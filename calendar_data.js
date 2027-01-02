@@ -1,6 +1,6 @@
 window.CAL_DATA = {
- "updated": "2027-01-02 09:55",
- "checked": "2027-01-02 12:24",
+ "updated": "2027-01-02 20:23",
+ "checked": "2027-01-02 20:23",
  "entries": [
   {
    "date": "2026-12-01",
@@ -9864,6 +9864,16 @@ window.CAL_DATA = {
   {
    "date": "2027-01-02",
    "genres": [
+    "開催中"
+   ],
+   "shop": "博多久松公式",
+   "time": "",
+   "tags": [],
+   "link": "entry735.html"
+  },
+  {
+   "date": "2027-01-02",
+   "genres": [
     "総合"
    ],
    "shop": "小田急百貨店公式",
@@ -10157,6 +10167,18 @@ window.CAL_DATA = {
    "time": "0:00",
    "tags": [],
    "link": "entry864.html"
+  },
+  {
+   "date": "2027-01-06",
+   "genres": [
+    "食品"
+   ],
+   "shop": "おやつの部屋",
+   "time": "20:00",
+   "tags": [
+    "人気"
+   ],
+   "link": "entry1014.html"
   },
   {
    "date": "2027-01-07",
